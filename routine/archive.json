@@ -2355,6 +2355,83 @@
   },
   "archived": "2026-11-15"
  },
+ "pbakaus/impeccable": {
+  "EN": {
+   "and": [
+    "It does not run on a phone; the coding agent runs on a computer."
+   ],
+   "bani": "When AI builds a page, the same old tells show up: the same font, purple gradients, cards inside cards. This project gave the agent design words and a reviewer.",
+   "job": "Frontend developers, designers, freelancers, founders.",
+   "kahan": "Web agencies, startups, product teams.",
+   "kya": "Gives a coding agent a design vocabulary: 24 commands like `polish`, `bolder`, `critique` and `audit`, plus 62 rules that catch 'generic AI-looking design'.",
+   "need": "If you tell an agent 'make it pop', it guesses. Example: `/impeccable bolder the pricing cards` gives the agent one clear job.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because none of questions 1-5 raised an issue. Still, it adds a hook (an automatic helper) that scans files the agent edits, so read the README before you install.",
+   "type": "A set of design skills (for coding agents)",
+   "win": [
+    "`npx impeccable install`",
+    "Reload your coding tool, then run `/impeccable init` in the agent."
+   ]
+  },
+  "R": {
+   "and": [
+    "Phone par nahi; coding agent computer par chalta hai."
+   ],
+   "bani": "AI se page banwao to har jagah wahi purane tells dikhte hain: same font, purple gradient, cards ke andar cards. Is project ne agent ko design ka vocabulary aur reviewer diya.",
+   "job": "Frontend developers, designers, freelancers, founders.",
+   "kahan": "Web agencies, startups, product teams.",
+   "kya": "Coding agent ko design ki bhasha deta hai: `polish`, `bolder`, `critique`, `audit` jaise 24 commands, aur 62 rules jo 'AI jaisa generic design' pakadte hain.",
+   "lang": [
+    [
+     "Rust",
+     32.3
+    ],
+    [
+     "JavaScript",
+     29.0
+    ],
+    [
+     "HTML",
+     27.4
+    ],
+    [
+     "TypeScript",
+     6.3
+    ],
+    [
+     "Other",
+     5.0
+    ]
+   ],
+   "need": "Agent ko 'make it pop' kehne se wo guess karta hai. Example: `/impeccable bolder the pricing cards` se agent ko ek clear kaam milta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki isme koi sawaal 1-5 wala issue nahi mila. Phir bhi ye hook lagata hai jo agent ki edit ki hui files scan karta hai, isliye install se pehle README padh lein.",
+   "t": "agent",
+   "type": "Design skills ka set (coding agent ke liye)",
+   "win": [
+    "`npx impeccable install`",
+    "Coding tool reload karein, phir agent mein `/impeccable init` chalayein."
+   ]
+  },
+  "archived": "2026-11-30"
+ },
  "pookjw/HermesEnabler": {
   "EN": {
    "and": [

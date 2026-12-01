@@ -1,7 +1,7 @@
 name: Pull daily data
 
-# The daily job can only write to the data repo (trends-data). This workflow lives here, where the
-# daily job has no access: it takes the data, checks it with this repo's own rules, and publishes it.
+# The daily job writes only to the branch claude/data. This workflow always runs from main:
+# it takes the data of that branch, checks it with main's own rules, and publishes it.
 # Times are UTC: 9:25, 9:55, 10:40, 12:40 and 20:40 India time. Extra runs are the catch-up; they do nothing when done.
 on:
   schedule:
@@ -33,7 +33,7 @@ jobs:
           fetch-depth: 1
       - name: Get the data (read only, no login)
         run: |
-          git -c core.symlinks=false -c core.hooksPath=/dev/null clone -q --depth 1 --single-branch --branch main --no-recurse-submodules https://github.com/Tushar-Chabra/trends-data "$RUNNER_TEMP/data"
+          git -c core.symlinks=false -c core.hooksPath=/dev/null clone -q --depth 1 --single-branch --branch claude/data --no-recurse-submodules https://github.com/Tushar-Chabra/trends "$RUNNER_TEMP/data"
       - name: Check the data and write it into the page
         run: |
           python3 -I routine/pull_daily.py "$RUNNER_TEMP/data" | tee "$RUNNER_TEMP/out.txt"

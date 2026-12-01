@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Runs ONLY in the page repo (Tushar-Chabra/trends) on GitHub, never in the daily job.
+"""Runs ONLY from the main branch on GitHub, never in the daily job.
 
-Takes the DATA of the day from the data repo, checks it with THIS repo's own rules, and writes it into
-THIS repo's own page design. Nothing from the data repo is ever run. Design, scripts, guard and old
-archive days can not be changed from the data repo.
+Takes the DATA of the day from the data branch, checks it with the main branch's own rules, and writes it into
+the main branch's own page design. Nothing from the data branch is ever run. Design, scripts, guard and old
+archive days can not be changed from the data branch.
 
-Usage: python3 -I routine/pull_daily.py <folder with the data repo>
+Usage: python3 -I routine/pull_daily.py <folder with the data branch>
 Prints NOTHING NEW, REFUSED (exit 1) or READY <date>.
 """
 import datetime
@@ -117,10 +117,10 @@ def link_errors(d):
 
 def main():
     if len(sys.argv) != 2:
-        refuse(["usage: pull_daily.py <data repo folder>"])
+        refuse(["usage: pull_daily.py <data branch folder>"])
     src = os.path.join(sys.argv[1], "index.html")
     if os.path.islink(src) or not os.path.isfile(src) or os.path.getsize(src) > MAX_BYTES:
-        refuse(["index.html in the data repo is missing, a link, or too big"])
+        refuse(["index.html in the data branch is missing, a link, or too big"])
     tool = load_tool()
     page, a, b, cur = tool.read_page()
     try:

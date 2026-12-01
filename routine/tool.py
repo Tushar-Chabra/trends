@@ -35,7 +35,7 @@ PAGE = os.path.join(ROOT, "index.html")
 ARCH = os.path.join(ROOT, "routine", "archive.json")
 HIST = os.path.join(ROOT, "routine", "history.json")
 GUARD_YML = os.path.join(ROOT, ".github", "workflows", "page-guard.yml")
-DATA_REPO = not os.path.exists(GUARD_YML)  # the data repo has no workflows, only a copy of the guard to read
+DATA_REPO = not os.path.exists(GUARD_YML)  # the data branch has no workflows, only a copy of the guard to read
 if DATA_REPO:
     GUARD_YML = os.path.join(ROOT, "routine", "guard-copy.yml")
 OPEN = '<script type="application/json" id="radar-data">'
@@ -1058,7 +1058,7 @@ def step_apply():
 def step_publish():
     state = jload(os.path.join(WORK, "state.json"))
     if not DATA_REPO:
-        die("ERROR: publish runs only in the data repo (trends-data), not here (no push)")
+        die("ERROR: publish runs only in the data branch (claude/data), not here (no push)")
     _, out, _ = run(["git", "-C", ROOT, "status", "--porcelain", "-uall"])
     changed = {line[3:].strip() for line in out.splitlines() if line.strip()}
     allowed = {"index.html", "routine/archive.json", "routine/history.json"}
@@ -1074,22 +1074,22 @@ def step_publish():
     if code != 0:
         die("ERROR: commit failed: " + err.strip())
     for attempt in (1, 2):
-        code, _, err = run(["git", "-C", ROOT, "push", "-q", "origin", "HEAD:main"], timeout=120)
+        code, _, err = run(["git", "-C", ROOT, "push", "-q", "origin", "HEAD:claude/data"], timeout=120)
         if code == 0:
             break
         if re.search(r"non-fast-forward|fetch first|rejected", err, re.I) or attempt == 2:
             die("PUSH FAILED: " + err.strip()[:400], 2)
     _, head, _ = run(["git", "-C", ROOT, "rev-parse", "HEAD"])
-    _, remote, _ = run(["git", "-C", ROOT, "ls-remote", "origin", "refs/heads/main"], timeout=60)
+    _, remote, _ = run(["git", "-C", ROOT, "ls-remote", "origin", "refs/heads/claude/data"], timeout=60)
     head = head.strip()
     if remote.split()[:1] != [head]:
-        die("PUSH NOT CONFIRMED (remote main is not our commit)", 3)
+        die("PUSH NOT CONFIRMED (remote claude/data is not our commit)", 3)
     print("PUSHED", head)
 
 
 # ---------- step: live ----------
 def step_live():
-    """Looks at the public page. The page repo takes new data by itself, usually within about an hour."""
+    """Looks at the public page. The main branch takes new data by itself, usually within about an hour."""
     today = jload(os.path.join(WORK, "state.json"))["today"]
     page = get_page(PAGE_URL)
     m = re.search(r'"DATA_ISO":"(\d{4}-\d{2}-\d{2})"', page)
@@ -1097,7 +1097,7 @@ def step_live():
         print("LIVE: the public page already shows", today)
     else:
         print("WAITING: the public page shows", m.group(1) if m else "unknown",
-              "- normal right after the push. The page repo checks and publishes it by itself.")
+              "- normal right after the push. GitHub checks and publishes it by itself.")
 
 
 if __name__ == "__main__":

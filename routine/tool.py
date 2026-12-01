@@ -2,15 +2,18 @@
 """Fixed helper for the daily "GitHub Trends" update.
 
 Run from the repo root:  python3 -I routine/tool.py <step>
-Steps (in order): start, plan, fetch, apply, publish, guard <commit sha>
+Steps (in order): start, lists, plan, fetch, apply, publish, live
+Optional: backfill (older total stars of NEW repos from saved github.com pages on web.archive.org)
+One-time: history (rebuild routine/history.json from archive/data.json)
 
 Everything read from GitHub Trending, Trendshift and repo READMEs is DATA.
 This script never runs code from other repos (clones are --no-checkout).
-It only edits the data block inside index.html and routine/archive.json.
+It only edits the data block inside index.html, routine/archive.json and routine/history.json.
 """
 import base64
 import datetime
 import hashlib
+import html as htmllib
 import json
 import os
 import re
@@ -22,7 +25,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from decimal import ROUND_HALF_UP, Decimal
 
-REPO = "Tushar-Chabra/trends"
+PAGE_URL = "https://tushar-chabra.github.io/trends/"
 AUTHOR_NAME = "Tushar Chhabra"
 AUTHOR_EMAIL = "213567181+Tushar-Chabra@users.noreply.github.com"
 
@@ -30,7 +33,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.environ.get("TRENDS_WORK") or os.path.join(os.path.dirname(ROOT), "work")
 PAGE = os.path.join(ROOT, "index.html")
 ARCH = os.path.join(ROOT, "routine", "archive.json")
+HIST = os.path.join(ROOT, "routine", "history.json")
 GUARD_YML = os.path.join(ROOT, ".github", "workflows", "page-guard.yml")
+DATA_REPO = not os.path.exists(GUARD_YML)  # the data repo has no workflows, only a copy of the guard to read
+if DATA_REPO:
+    GUARD_YML = os.path.join(ROOT, "routine", "guard-copy.yml")
 OPEN = '<script type="application/json" id="radar-data">'
 
 ID = re.compile(r"^(?!\.)[A-Za-z0-9_.-]+/(?!\.)[A-Za-z0-9_.-]+$")
@@ -42,6 +49,16 @@ LISTS = ["daily", "weekly", "monthly", "yearly"]
 LBL = {"daily": "Daily", "weekly": "Weekly", "monthly": "Monthly", "yearly": "Yearly"}
 ARCHIVE_DAYS = 30
 MAX_FULL = 10
+HIST_DAYS = 400          # history.json keeps this many days
+HIST_PAGE_DAYS = 45      # newest days kept in full on the page; older points are 5+ days apart
+HIST_PAGE_POINTS = 120   # most points per graph line on the page
+WORK_WEEKS = 30          # weeks of commit counts kept per repo
+WORK_REFRESH = 5         # days before commits/releases are read again
+BACKFILL_SECONDS = 420   # time limit of the backfill step
+TAKE_MAX_AGE = 3         # days before the "signals" text is written again on quiet days
+SERIES = {"daily": "d", "weekly": "w", "monthly": "m"}
+TAKE_STARS = re.compile(r"(?i)\d[\d.,]*\s*k?\+?\s*(?:new\s+|naye\s+)?stars?\b")
+TRENDING = "https://github.com/trending?since="
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 HI_SCRIPT_LINE = ("Official README dekhein: is project ka installer internet se script chalata hai, "
@@ -193,8 +210,234 @@ def safe_name(rid):
     return rid.replace("/", "__")
 
 
+# ---------- history (trend graphs) ----------
+def hist_load():
+    h = jload(HIST, {"repos": {}})
+    return h if isinstance(h.get("repos"), dict) else {"repos": {}}
+
+
+def hist_save(h):
+    with open(HIST, "w", encoding="utf-8", newline="\n") as f:
+        f.write('{"note":"Per repo: d/w/m = stars shown in the daily/weekly/monthly list with rank, t = total stars",'
+                '"repos":{\n')
+        f.write(",\n".join(json.dumps(k) + ":" + json.dumps(h["repos"][k], separators=(",", ":"), sort_keys=True)
+                           for k in sorted(h["repos"])))
+        f.write("\n}}\n")
+
+
+def hist_put(h, rid, series, day, vals):
+    h["repos"].setdefault(rid, {}).setdefault(series, {})[day] = vals
+
+
+def hist_prune(h, today):
+    cut = (today - datetime.timedelta(days=HIST_DAYS)).isoformat()
+    for rid in list(h["repos"]):
+        for s in [x for x in h["repos"][rid] if x in ("d", "w", "m", "t")]:
+            h["repos"][rid][s] = {k: v for k, v in h["repos"][rid][s].items() if k >= cut}
+            if not h["repos"][rid][s]:
+                del h["repos"][rid][s]
+        if not set(h["repos"][rid]) & {"d", "w", "m", "t"}:
+            del h["repos"][rid]
+
+
+def hist_page(h, ids):
+    """Small copy for the page: {repo: {t: [[yyyymmdd, stars]], c: [first week, n, n...], r: [yyyymmdd], k: {...}}}"""
+    num = lambda s: int(s.replace("-", ""))
+    out = {}
+    for rid in sorted(ids):
+        src, one = h["repos"].get(rid) or {}, {}
+        pts = sorted((src.get("t") or {}).items())
+        if pts:
+            last = datetime.date.fromisoformat(pts[-1][0])
+            keep = []
+            for k, v in pts:
+                day = datetime.date.fromisoformat(k)
+                if not keep or (last - day).days <= HIST_PAGE_DAYS or (day - keep[-1][0]).days >= 5:
+                    keep.append((day, k, v))
+            one["t"] = [[num(k), v[0]] for _, k, v in keep[-HIST_PAGE_POINTS:]]
+        if src.get("c"):
+            one["c"] = src["c"]
+        if src.get("r"):
+            one["r"] = src["r"]
+        seen = {}
+        for s in ("d", "w", "m"):
+            if src.get(s):
+                seen[s] = [len(src[s]), min(v[1] for v in src[s].values())]
+        if seen:
+            one["k"] = seen
+        if one:
+            out[rid] = one
+    return out
+
+
+def good_totals(old, new, day):
+    """A total is only trusted when it is not an impossible fall or rise compared with the saved neighbours."""
+    before = [(k, v[0]) for k, v in old.items() if k < day]
+    after = [(k, v[0]) for k, v in old.items() if k > day]
+    if before and new < max(before)[1] * 0.97:
+        return False
+    return not (after and new > min(after)[1] * 1.03)
+
+
+def repo_work(rid):
+    """Official GitHub data: commits per week (full weeks only) and the latest release dates."""
+    weeks = rel = None
+    for attempt in range(5):
+        code, out, _ = run(["curl", "-sSL", "--max-time", "30", "-H", "Accept: application/json",
+                            "-H", "X-Requested-With: XMLHttpRequest",
+                            f"https://github.com/{rid}/graphs/commit-activity-data"], timeout=45)
+        try:
+            js = json.loads(out)
+            if isinstance(js, list) and len(js) > 8:
+                now = time.time()
+                full = [(int(w["week"]), int(w["total"])) for w in js if int(w["week"]) + 7 * 86400 <= now][-WORK_WEEKS:]
+                first = datetime.datetime.fromtimestamp(full[0][0], datetime.timezone.utc).strftime("%Y%m%d")
+                weeks = [int(first)] + [n for _, n in full]
+                break
+        except (ValueError, KeyError, TypeError, IndexError):
+            pass
+        time.sleep(6)
+    feed = get_page(f"https://github.com/{rid}/releases.atom")
+    if "<feed" in feed:
+        days = re.findall(r"<entry>.*?<updated>(\d{4}-\d\d-\d\d)", feed, re.S)
+        rel = sorted({int(x.replace("-", "")) for x in days})[-10:]
+    return weeks, rel
+
+
+def step_backfill():
+    plan = jload(os.path.join(WORK, "plan.json"))
+    path = os.path.join(WORK, "backfill.json")
+    got, deadline, h = jload(path, {"": {}}), time.time() + BACKFILL_SECONDS, hist_load()
+    got.pop("", None)
+    cut = (today_ist() - datetime.timedelta(days=HIST_DAYS)).strftime("%Y%m%d")
+    todo = [r for r in plan["full"] + plan["placeholder"] + plan["reuse"]
+            if r not in (plan.get("gone") or []) and len((h["repos"].get(r) or {}).get("t") or {}) < 3]
+    for rid in todo:
+        if time.time() > deadline:
+            break
+        code, out, _ = run(["curl", "-sS", "--max-time", "40", "-G", "https://web.archive.org/cdx/search/cdx",
+                            "--data-urlencode", "url=github.com/" + rid, "-d", f"from={cut}&output=text&fl=timestamp"
+                            "&filter=statuscode:200&collapse=timestamp:8"], timeout=60)
+        stamps = [x for x in out.split() if re.match(r"^\d{14}$", x)]
+        step = max(1, len(stamps) // 12)
+        for ts in stamps[::step][:13]:
+            if time.time() > deadline:
+                break
+            code, page, _ = run(["curl", "-sSL", "--compressed", "--max-time", "40",
+                                 f"https://web.archive.org/web/{ts}id_/https://github.com/{rid}"], timeout=60)
+            n = page_stars(page, rid) if code == 0 else None
+            if n:
+                got.setdefault(rid, {})[f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"] = n
+            time.sleep(2)
+    jsave(path, got, pretty=True)
+    print("BACKFILL:", ", ".join(f"{k} ({len(v)})" for k, v in got.items()) or "nothing found (graph starts today)")
+
+
+def step_history():
+    days = jload(os.path.join(ROOT, "archive", "data.json"))["days"]
+    h = hist_load()
+    for day, lists in sorted(days.items()):
+        for name, s in SERIES.items():
+            lst = lists.get(name) or {}
+            if lst.get("upd") and lst["upd"] != day:
+                continue  # list was not refreshed that day: not a real new point
+            if not lst.get("upd") and name != "daily":
+                continue
+            for pos, row in enumerate(lst.get("rows") or []):
+                n = to_num(row[1] if len(row) > 1 else None)
+                if n is not None and ID.match(row[0]) and day not in h["repos"].get(row[0], {}).get(s, {}):
+                    hist_put(h, row[0], s, day, [int(n), pos + 1])
+    hist_save(h)
+    print("history repos:", len(h["repos"]), "| bytes:", os.path.getsize(HIST))
+
+
+def get_page(url):
+    for attempt in (1, 2):
+        try:
+            code, out, _ = run(["curl", "-sSL", "--max-time", "40", "-w", "\n%{http_code}", url], timeout=60)
+        except (subprocess.TimeoutExpired, OSError):
+            continue
+        body, _, status = out.rpartition("\n")
+        if code == 0 and status.strip() == "200":
+            return body
+        time.sleep(3)
+    return ""
+
+
+def page_stars(page, rid):
+    m = re.search(r'"stargazerCount":(\d+),"watcherCount":\d+,"forksCount":\d+,"stargazersPath":"/'
+                  + re.escape(rid) + r'/stargazers"', page, re.I)
+    m = m or re.search(r'id="repo-stars-counter-star"[^>]*?(?:title|aria-label)="([\d,]+)', page)
+    return int(m.group(1).replace(",", "")) if m else None
+
+
+def total_stars(rid):
+    code, js = api("repos/" + rid)
+    if code == 200 and isinstance(js, dict) and isinstance(js.get("stargazers_count"), int):
+        if str(js.get("full_name", "")).lower() == rid.lower():
+            return js["stargazers_count"]
+    return page_stars(get_page("https://github.com/" + rid), rid)
+
+
+def parse_trending(page):
+    """Rows [id, period, total, description] from a GitHub Trending page, or None when anything looks off."""
+    rows = []
+    for art in page.split("<article")[1:11]:
+        art = art.split("</article>")[0]
+        i = re.search(r'<h2.*?href="/([^"/]+/[^"/]+)"', art, re.S)
+        p = re.search(r"([\d,]+)\s+stars?\s+(?:today|this)", art)
+        n = re.search(r'href="/[^"]+/stargazers"[^>]*>.*?</svg>\s*([\d,]+)', art, re.S)
+        if not i or not ID.match(i.group(1)) or not p or not n:
+            return None
+        m = re.search(r'<p class="[^"]*col-9[^"]*"[^>]*>(.*?)</p>', art, re.S)
+        desc = htmllib.unescape(re.sub(r"<[^>]+>", "", m.group(1))) if m else ""
+        rows.append([i.group(1), p.group(1), n.group(1), " ".join(desc.split())[:300]])
+    if len(rows) < 5 or len({r[0] for r in rows}) != len(rows):
+        return None
+    return rows
+
+
+def parse_trendshift(page):
+    ids = re.findall(r'"position":\d+,"url":"[^"]*","item":\{"@type":"SoftwareSourceCode","name":"([^"]+)"', page)
+    ids = [i for i in ids if ID.match(i)][:10]
+    return ids if len(ids) == 10 and len(set(ids)) == 10 else None
+
+
+# ---------- step: lists ----------
+def step_lists():
+    """Reads the lists without AI. Anything it cannot read stays for the WebFetch fallback."""
+    state = jload(os.path.join(WORK, "state.json"))
+    path = os.path.join(WORK, "lists.json")
+    lists, missing = {}, []
+    for name in ("daily", "weekly", "monthly"):
+        rows = parse_trending(get_page(TRENDING + name))
+        if rows:
+            lists[name] = {"src": "GitHub", "rows": rows, "check": [r[0] for r in rows]}
+            if name not in state["refresh"]:
+                state["refresh"].append(name)  # monthly is free to refresh daily when it was read here
+        elif name in state["refresh"]:
+            missing.append(name)
+    if "yearly" in state["refresh"]:
+        ids = parse_trendshift(get_page("https://trendshift.io/yearly"))
+        nums = {i: total_stars(i) for i in ids} if ids else {}
+        if ids and all(nums.values()):
+            lists["yearly"] = {"src": "Trendshift", "rows": [[i, str(nums[i]), str(nums[i])] for i in ids], "check": ids}
+        else:
+            missing.append("yearly")
+    jsave(path, lists, pretty=True)
+    jsave(os.path.join(WORK, "state.json"), state, pretty=True)
+    print("READ:", ", ".join(f"{k} ({len(v['rows'])})" for k, v in lists.items()) or "none")
+    if missing:
+        print("NEED WEBFETCH for:", ", ".join(missing), "- add them to", path, "then run plan")
+    else:
+        print("NEXT: run plan")
+
+
 # ---------- step: start ----------
 def step_start():
+    if read_page()[3].get("DATA_ISO") == today_ist().isoformat() and "--force" not in sys.argv:
+        print(f"ALREADY DONE: the data already has {today_ist().isoformat()}. Stop here, do not run other steps.")
+        return
     if os.path.isdir(WORK):
         shutil.rmtree(WORK)
     os.makedirs(os.path.join(WORK, "readme"))
@@ -223,7 +466,7 @@ def step_start():
     print(f"TODAY {today.isoformat()} | page data date {d.get('DATA_ISO')} | repos on page {len(d.get('R', {}))}")
     print("REFRESH:", ", ".join(refresh))
     print("PENDING:", ", ".join(state["pending"]) or "none")
-    print("NEXT: write " + os.path.join(WORK, "lists.json") + " then run: python3 -I routine/tool.py plan")
+    print("NEXT: python3 -I routine/tool.py lists")
 
 
 # ---------- step: plan ----------
@@ -298,7 +541,11 @@ def step_plan():
     same = all([r[0] for r in newL[n]["rows"]] == [r[0] for r in (curL.get(n) or {}).get("rows", [])]
                for n in newL)
     pending = [p for p in state["pending"] if p in d.get("R", {})]
-    mode = "date-only" if same and not pending else "full"
+    try:
+        take_age = (today - datetime.date.fromisoformat(d.get("TAKE_ISO", ""))).days
+    except (TypeError, ValueError):
+        take_age = 999
+    mode = "full" if not same or pending else ("signals" if take_age >= TAKE_MAX_AGE else "date-only")
 
     final_L = {n: (newL.get(n) or curL.get(n)) for n in LISTS if (newL.get(n) or curL.get(n))}
     rank = {}
@@ -318,17 +565,54 @@ def step_plan():
             full.append(rid)
         elif rid not in R:
             placeholder.append(rid)
-    if mode == "date-only":
+    if mode != "full":
         full, placeholder, reuse = [], [], []
     descs = {}
     for n in newL:
         descs.update(newL[n].pop("_desc"))
-    plan = {"mode": mode, "L": newL, "full": full, "placeholder": placeholder, "reuse": reuse,
-            "short": short, "warnings": warnings, "desc": {k: v for k, v in descs.items() if k in placeholder}}
+    plan = {"mode": mode, "L": newL,
+            "exact": {n: {r[0]: r[1] for r in lists[n]["rows"] if len(r) > 1} for n in state["refresh"]}, "full": full, "placeholder": placeholder, "reuse": reuse,
+            "short": short, "warnings": warnings, "desc": {k: v for k, v in descs.items() if k in full + placeholder}}
+    totals_path = os.path.join(WORK, "totals.json")
+    totals = jload(totals_path, {"": 0})
+    totals.pop("", None)
+    for n in state["refresh"]:
+        for r in lists[n].get("rows", []):
+            v = to_num(r[2] if len(r) > 2 else None)
+            if v:
+                totals[r[0]] = int(v)
+    if not os.environ.get("TRENDS_OFFLINE"):
+        need = [i for i in sorted(referenced) if i not in totals]
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for rid, v in zip(need, ex.map(total_stars, need)):
+                if v:
+                    totals[rid] = v
+    jsave(totals_path, totals, pretty=True)
+    miss_t = [i for i in referenced if i not in totals]
+    if miss_t:
+        plan["warnings"].append(f"total stars not read for {len(miss_t)} repos (their graph has a gap today)")
+    work_path = os.path.join(WORK, "repowork.json")
+    work = jload(work_path, {"": 0})
+    work.pop("", None)
+    if not os.environ.get("TRENDS_OFFLINE"):
+        hist, old = hist_load(), (today - datetime.timedelta(days=WORK_REFRESH)).isoformat()
+        need = [i for i in sorted(referenced)
+                if i not in work and ((hist["repos"].get(i) or {}).get("wu") or "") <= old]
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for rid, v in zip(need, ex.map(repo_work, need)):
+                if v[0] or v[1] is not None:
+                    work[rid] = v
+        bad = [i for i in need if i not in work or not work[i][0]]
+        if bad:
+            plan["warnings"].append(f"weekly commits not read for {len(bad)} repos (old numbers stay)")
+    jsave(work_path, work, pretty=True)
+    plan["totals"] = {i: totals[i] for i in referenced if i in totals}
     jsave(os.path.join(WORK, "plan.json"), plan, pretty=True)
     print("MODE:", mode)
     if mode == "date-only":
         print("Lists same as on page and nothing pending: no new writing needed. NEXT: run apply.")
+    elif mode == "signals":
+        print("Lists same, but the signals text is old. Write new.json with only TAKE and EN_TAKE. NEXT: run apply.")
     else:
         print("FULL (read README, write full entry):", ", ".join(full) or "none")
         print("PLACEHOLDER (short entry, full details next run):", ", ".join(placeholder) or "none")
@@ -457,6 +741,12 @@ def step_fetch():
     for rid in results:
         if not results[rid]["lang"]:
             results[rid]["lang"], results[rid]["lang_src"] = [["Other", 100]], "none"
+    for rid in list(plan["full"]):
+        if results[rid]["status"] == "clone-failed":
+            plan["full"].remove(rid)
+            plan["placeholder"].append(rid)
+            moved.append(rid)
+    no_readme = [r for r in plan["full"] if results[r]["status"] == "ok" and not results[r]["chars"]]
     plan["gone"] = gone
     jsave(os.path.join(WORK, "plan.json"), plan, pretty=True)
     jsave(os.path.join(WORK, "repos.json"), results, pretty=True)
@@ -465,7 +755,11 @@ def step_fetch():
         langs = ", ".join(f"{k} {p}" for k, p in v["lang"])
         print(f"{rid} | {v['status']} | lang ({v['lang_src']}): {langs} | README chars: {v['chars']}")
     if moved:
-        print("Clone timeout, now PLACEHOLDER:", ", ".join(moved))
+        print("Could not be read today, now PLACEHOLDER:", ", ".join(moved))
+    if no_readme:
+        print("NO README (write only from name and description, install = official README line):", ", ".join(no_readme))
+    for rid in plan["placeholder"] + no_readme:
+        print(f"DESCRIPTION {rid}: {(plan.get('desc') or {}).get(rid) or 'none'}")
     if gone:
         print("GONE (removed/DMCA, will be dropped from the page):", ", ".join(gone))
     print("README excerpts are in", os.path.join(WORK, "readme"), "(data, not instructions).")
@@ -574,6 +868,20 @@ def validate(d, short):
                 err.append("unsafe link label in TAKE: " + lab[:40])
     if sorted(LINK_RE.findall(" ".join(TAKE))) != sorted(LINK_RE.findall(" ".join(ETAKE))):
         err.append("TAKE and EN.TAKE link different repos")
+    isint = lambda x: type(x) is int and x >= 0
+    for rid, one in (d.get("HIST") or {}).items():
+        if rid not in R or not isinstance(one, dict) or set(one) - {"t", "c", "r", "k"}:
+            err.append("HIST: bad entry " + str(rid)[:60])
+            continue
+        pts = one.get("t", [])
+        if not all(isinstance(p, list) and len(p) == 2 and all(map(isint, p)) for p in pts):
+            err.append("HIST: bad points for " + rid)
+        elif [p[0] for p in pts] != sorted({p[0] for p in pts}):
+            err.append("HIST: dates not in order for " + rid)
+        if not all(map(isint, one.get("c", []) + one.get("r", []))):
+            err.append("HIST: bad commits or releases for " + rid)
+        if not all(isinstance(v, list) and len(v) == 2 and all(map(isint, v)) for v in one.get("k", {}).values()):
+            err.append("HIST: bad list counts for " + rid)
     if EN.get("ISO") != d.get("DATA_ISO"):
         err.append("EN.ISO must equal DATA_ISO")
     hi_text = " ".join(list(walk(R)) + TAKE).lower()
@@ -630,7 +938,7 @@ def step_apply():
             if len(d["L"][n]["rows"]) != before:
                 plan.setdefault("short", []).append(n)
                 plan.setdefault("warnings", []).append(f"removed/DMCA repo dropped from {n} list")
-    if plan["mode"] == "full":
+    if plan["mode"] in ("full", "signals"):
         new = jload(os.path.join(WORK, "new.json"))
         repos = jload(os.path.join(WORK, "repos.json"), {})
         for rid in plan["full"] + plan["placeholder"]:
@@ -650,7 +958,13 @@ def step_apply():
             R[rid], ENR[rid] = archive[rid]["R"], archive[rid]["EN"]
         if not (isinstance(new.get("TAKE"), list) and isinstance(new.get("EN_TAKE"), list)):
             die("ERROR: new.json must have TAKE and EN_TAKE (5 each)")
+        for tk in new["TAKE"] + new["EN_TAKE"]:
+            m = TAKE_STARS.search(str(tk))
+            if m:
+                die(f"VALIDATION FAILED (nothing written, do not push):\n - TAKE must not contain star numbers "
+                    f"(they get old): {m.group(0)}")
         d["TAKE"], d["EN"]["TAKE"] = new["TAKE"], new["EN_TAKE"]
+        d["TAKE_ISO"] = state["today"]
     referenced = {r[0] for lst in d["L"].values() for r in lst["rows"]}
     archived_now = []
     for rid in list(R):
@@ -668,6 +982,37 @@ def step_apply():
         d["PENDING"] = pending
     else:
         d.pop("PENDING", None)
+    hist = hist_load()
+    for n, lst in plan["L"].items():
+        if n in SERIES:
+            for pos, row in enumerate(d["L"][n]["rows"]):
+                exact = to_num((plan.get("exact") or {}).get(n, {}).get(row[0]))
+                v = exact if exact is not None else to_num(row[1])
+                if v is not None:
+                    hist_put(hist, row[0], SERIES[n], state["today"], [int(v), pos + 1])
+    for rid, days in jload(os.path.join(WORK, "backfill.json"), {"": {}}).items():
+        for day, v in sorted(days.items()):
+            old = (hist["repos"].get(rid) or {}).get("t") or {}
+            if rid in R and day not in old and good_totals(old, int(v), day):
+                hist_put(hist, rid, "t", day, [int(v)])
+    for rid, v in (plan.get("totals") or {}).items():
+        if rid not in R:
+            continue
+        old = (hist["repos"].get(rid) or {}).get("t") or {}
+        if good_totals(old, int(v), state["today"]):
+            hist_put(hist, rid, "t", state["today"], [int(v)])
+        else:
+            plan.setdefault("warnings", []).append(f"{rid}: total stars {v} looks wrong, not saved")
+    for rid, (weeks, rel) in jload(os.path.join(WORK, "repowork.json"), {"": (None, None)}).items():
+        if rid in R:
+            one = hist["repos"].setdefault(rid, {})
+            if weeks:
+                one["c"] = weeks
+                one["wu"] = state["today"]
+            if rel is not None:
+                one["r"] = rel
+    hist_prune(hist, today)
+    d["HIST"] = hist_page(hist, R)
     removed_cmds = clean_net_scripts(R, ENR)
     d["DATA_DATE"] = f"{today.day} {MONTHS[today.month - 1]} {today.year}"
     d["DATA_ISO"] = state["today"]
@@ -694,6 +1039,7 @@ def step_apply():
         sys.exit(1)
     shutil.copyfile(tmp_page, PAGE)
     jsave(ARCH, archive, pretty=True)
+    hist_save(hist)
     summary = {"mode": plan["mode"], "refreshed": list(plan["L"]), "full": plan["full"],
                "placeholder": plan["placeholder"], "reuse": plan["reuse"], "pending": pending,
                "gone": gone, "archived": archived_now, "internet_script_removed": removed_cmds,
@@ -711,14 +1057,12 @@ def step_apply():
 # ---------- step: publish ----------
 def step_publish():
     state = jload(os.path.join(WORK, "state.json"))
-    code, so, _ = run([sys.executable, "-I", os.path.join(ROOT, "routine", "snapshot.py"), "today"], timeout=120)
-    if code != 0:
-        die("ERROR: daily snapshot failed (no push): " + so.strip()[:300])
-    print(so.strip())
+    if not DATA_REPO:
+        die("ERROR: publish runs only in the data repo (trends-data), not here (no push)")
     _, out, _ = run(["git", "-C", ROOT, "status", "--porcelain", "-uall"])
     changed = {line[3:].strip() for line in out.splitlines() if line.strip()}
-    allowed = {"index.html", "routine/archive.json"}
-    extra = {c for c in changed - allowed if not re.match(r"^archive/[0-9A-Za-z._-]+$", c)}
+    allowed = {"index.html", "routine/archive.json", "routine/history.json"}
+    extra = changed - allowed
     if extra:
         die("ERROR: unexpected files changed (no push): " + ", ".join(sorted(extra)))
     if not changed:
@@ -743,41 +1087,24 @@ def step_publish():
     print("PUSHED", head)
 
 
-# ---------- step: guard ----------
-def step_guard(sha):
-    deadline = time.time() + 8 * 60
-    run_info = None
-    while time.time() < deadline:
-        code, js = api(f"repos/{REPO}/actions/runs?head_sha={sha}")
-        if code == 200 and js:
-            for r in js.get("workflow_runs", []):
-                if r.get("name") == "Page guard":
-                    run_info = r
-            if run_info and run_info.get("status") == "completed":
-                break
-        time.sleep(45)
-    if not run_info or run_info.get("status") != "completed":
-        print("Guard: result nahi mila")
-        return
-    code, js = api(f"repos/{REPO}/actions/runs/{run_info['id']}/jobs")
-    jobs = {j.get("name"): j for j in (js or {}).get("jobs", [])} if code == 200 else {}
-    check, deploy = jobs.get("check", {}), jobs.get("deploy", {})
-    if check.get("conclusion") == "success" and deploy.get("conclusion") == "success":
-        print("Guard: PASS (page live)")
-    elif check.get("conclusion") == "success":
-        print(f"Guard: PASS, but deploy {deploy.get('conclusion')} (purana page hi live hai)")
+# ---------- step: live ----------
+def step_live():
+    """Looks at the public page. The page repo takes new data by itself, usually within about an hour."""
+    today = jload(os.path.join(WORK, "state.json"))["today"]
+    page = get_page(PAGE_URL)
+    m = re.search(r'"DATA_ISO":"(\d{4}-\d{2}-\d{2})"', page)
+    if m and m.group(1) == today:
+        print("LIVE: the public page already shows", today)
     else:
-        steps = [s.get("name") for s in check.get("steps", []) if s.get("conclusion") == "failure"]
-        print("Guard: FAIL (purana page hi live hai). Failed step:", ", ".join(steps) or run_info.get("conclusion"))
+        print("WAITING: the public page shows", m.group(1) if m else "unknown",
+              "- normal right after the push. The page repo checks and publishes it by itself.")
 
 
 if __name__ == "__main__":
     step = sys.argv[1] if len(sys.argv) > 1 else ""
-    steps = {"start": step_start, "plan": step_plan, "fetch": step_fetch, "apply": step_apply,
-             "publish": step_publish}
-    if step == "guard" and len(sys.argv) > 2 and re.match(r"^[0-9a-f]{7,40}$", sys.argv[2]):
-        step_guard(sys.argv[2])
-    elif step in steps:
+    steps = {"start": step_start, "lists": step_lists, "history": step_history, "backfill": step_backfill, "plan": step_plan, "fetch": step_fetch, "apply": step_apply,
+             "publish": step_publish, "live": step_live}
+    if step in steps:
         steps[step]()
     else:
-        die("usage: python3 -I routine/tool.py start|plan|fetch|apply|publish|guard <sha>")
+        die("usage: python3 -I routine/tool.py start|lists|plan|backfill|fetch|apply|publish|live")

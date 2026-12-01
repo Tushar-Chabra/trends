@@ -20,10 +20,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - name: Check page safety
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
-          git show HEAD~1:index.html > prev.html 2>/dev/null || cp index.html prev.html
+          # Compare with the page before this whole push (a push can hold many commits)
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE="$(git rev-parse HEAD~1)"
+          echo "BEFORE_SHA=$BEFORE" >> "$GITHUB_ENV"
+          git show "$BEFORE:index.html" > prev.html 2>/dev/null || cp index.html prev.html
           python3 -I - "$(git log -1 --format=%s)" <<'PY'
           import sys, re, json, hashlib, base64
           msg = sys.argv[1]
@@ -76,6 +81,45 @@ jobs:
               print("PAGE GUARD FAILED:"); [print(" -", b) for b in sorted(set(bad))]; sys.exit(1)
           print("PAGE GUARD PASSED")
           PY
+      - name: Check archive and other files
+        run: |
+          python3 -I - <<'ARC'
+          import json, os, re, subprocess, sys
+          def git(*a): return subprocess.run(["git", *a], capture_output=True).stdout
+          before = os.environ["BEFORE_SHA"]
+          subjects = git("log", "--format=%s", before + "..HEAD").decode().splitlines()
+          daily = any(s.startswith("Daily update") for s in subjects)
+          raw = git("diff", "--no-renames", "--name-status", "-z", before, "HEAD").decode().split("\0")
+          changes = [(raw[i], raw[i + 1]) for i in range(0, len(raw) - 1, 2)]
+          bad = []
+          page = open("index.html", encoding="utf-8").read()
+          OPEN = '<script type="application/json" id="radar-data">'
+          s = page.find(OPEN) + len(OPEN)
+          day = str(json.loads(page[s:page.find("</script>", s)]).get("DATA_ISO", ""))
+          if not re.match(r"^\d{4}-\d{2}-\d{2}$", day): bad.append("bad DATA_ISO")
+          today = f"archive/{day}.html"
+          ok = {"index.html", "routine/archive.json", "routine/history.json", "archive/index.html", "archive/data.json", today}
+          for st, p in changes:
+              if daily and p not in ok: bad.append(f"daily update changed another file: {p}")
+              if daily and st == "D": bad.append(f"daily update deleted a file: {p}")
+              if not p.startswith("archive/"): continue
+              if p == today and st != "D":
+                  want = page.replace('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"')
+                  if open(p, encoding="utf-8").read() != want: bad.append("today's archive page is not a copy of index.html")
+              elif p == "archive/index.html":
+                  t = open(p, encoding="utf-8").read() if st != "D" else ""
+                  if not t: bad.append("archive/index.html deleted")
+                  if re.search(r"<script|<iframe|<object|<embed|<form|<img|<meta[^>]+refresh|\son\w+\s*=|javascript:", t, re.I): bad.append("archive list has active content")
+                  for u in re.findall(r'(?:href|src)="([^"]*)"', t):
+                      if not re.match(r"^(\.\./|data\.json|\d{4}-\d{2}-\d{2}\.html|https://fonts\.googleapis\.com/css2\?family=Patrick\+Hand&display=swap)$", u): bad.append("archive list has an unknown link: " + u[:60])
+              elif p == "archive/data.json":
+                  if st == "D": bad.append("archive/data.json deleted")
+                  else: json.load(open(p, encoding="utf-8"))
+              else: bad.append(f"saved day changed, or unknown file in archive: {p}")
+          if bad:
+              print("ARCHIVE GUARD FAILED:"); [print(" -", b) for b in sorted(set(bad))]; sys.exit(1)
+          print("ARCHIVE GUARD PASSED")
+          ARC
       - name: Prepare page files
         run: |
           mkdir _site

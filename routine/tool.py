@@ -34,6 +34,7 @@ WORK = os.environ.get("TRENDS_WORK") or os.path.join(os.path.dirname(ROOT), "wor
 PAGE = os.path.join(ROOT, "index.html")
 ARCH = os.path.join(ROOT, "routine", "archive.json")
 HIST = os.path.join(ROOT, "routine", "history.json")
+COLLECTED = os.path.join(ROOT, "routine", "collected.json")  # written by GitHub each morning
 GUARD_YML = os.path.join(ROOT, ".github", "workflows", "page-guard.yml")
 DATA_REPO = not os.path.exists(GUARD_YML)  # the data branch has no workflows, only a copy of the guard to read
 if DATA_REPO:
@@ -304,17 +305,11 @@ def repo_work(rid):
     return weeks, rel
 
 
-def step_backfill():
-    plan = jload(os.path.join(WORK, "plan.json"))
-    path = os.path.join(WORK, "backfill.json")
-    got, deadline, h = jload(path, {"": {}}), time.time() + BACKFILL_SECONDS, hist_load()
-    got.pop("", None)
+def saved_totals(rid, deadline):
+    """Older total stars of one repo from saved github.com pages (web.archive.org). {} when nothing can be read."""
     cut = (today_ist() - datetime.timedelta(days=HIST_DAYS)).strftime("%Y%m%d")
-    todo = [r for r in plan["full"] + plan["placeholder"] + plan["reuse"]
-            if r not in (plan.get("gone") or []) and len((h["repos"].get(r) or {}).get("t") or {}) < 3]
-    for rid in todo:
-        if time.time() > deadline:
-            break
+    got = {}
+    try:
         code, out, _ = run(["curl", "-sS", "--max-time", "40", "-G", "https://web.archive.org/cdx/search/cdx",
                             "--data-urlencode", "url=github.com/" + rid, "-d", f"from={cut}&output=text&fl=timestamp"
                             "&filter=statuscode:200&collapse=timestamp:8"], timeout=60)
@@ -327,8 +322,43 @@ def step_backfill():
                                  f"https://web.archive.org/web/{ts}id_/https://github.com/{rid}"], timeout=60)
             n = page_stars(page, rid) if code == 0 else None
             if n:
-                got.setdefault(rid, {})[f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"] = n
+                got[f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"] = n
             time.sleep(2)
+    except (subprocess.TimeoutExpired, OSError):
+        pass
+    return got
+
+
+def load_collected(today):
+    """The morning data of GitHub, only when it is from today and has the right shape."""
+    try:
+        with open(COLLECTED, encoding="utf-8") as f:
+            c = json.load(f)
+    except (OSError, ValueError):
+        return None
+    if not isinstance(c, dict) or c.get("day") != today:
+        return None
+    if not all(isinstance(c.get(k), dict) for k in ("lists", "totals", "work", "backfill")):
+        return None
+    return c
+
+
+def step_backfill():
+    plan = jload(os.path.join(WORK, "plan.json"))
+    path = os.path.join(WORK, "backfill.json")
+    got, deadline, h = jload(path, {"": {}}), time.time() + BACKFILL_SECONDS, hist_load()
+    got.pop("", None)
+    todo = [r for r in plan["full"] + plan["placeholder"] + plan["reuse"]
+            if r not in (plan.get("gone") or []) and r not in got
+            and len((h["repos"].get(r) or {}).get("t") or {}) < 3]
+    if jload(os.path.join(WORK, "state.json")).get("collected"):
+        todo = []
+    for rid in todo:
+        if time.time() > deadline:
+            break
+        one = saved_totals(rid, deadline)
+        if one:
+            got[rid] = one
     jsave(path, got, pretty=True)
     print("BACKFILL:", ", ".join(f"{k} ({len(v)})" for k, v in got.items()) or "nothing found (graph starts today)")
 
@@ -409,7 +439,19 @@ def step_lists():
     state = jload(os.path.join(WORK, "state.json"))
     path = os.path.join(WORK, "lists.json")
     lists, missing = {}, []
-    for name in ("daily", "weekly", "monthly"):
+    c = load_collected(state["today"])
+    if c:
+        state["collected"] = True
+        for name in LISTS:
+            if name in c["lists"]:
+                lists[name] = c["lists"][name]
+                if name not in state["refresh"]:
+                    state["refresh"].append(name)  # free to refresh daily when GitHub collected it
+            elif name in state["refresh"]:
+                missing.append(name)
+        for name, part in (("totals", "totals"), ("repowork", "work"), ("backfill", "backfill")):
+            jsave(os.path.join(WORK, name + ".json"), c[part], pretty=True)
+    for name in () if c else ("daily", "weekly", "monthly"):
         rows = parse_trending(get_page(TRENDING + name))
         if rows:
             lists[name] = {"src": "GitHub", "rows": rows, "check": [r[0] for r in rows]}
@@ -417,7 +459,7 @@ def step_lists():
                 state["refresh"].append(name)  # monthly is free to refresh daily when it was read here
         elif name in state["refresh"]:
             missing.append(name)
-    if "yearly" in state["refresh"]:
+    if "yearly" in state["refresh"] and not c:
         ids = parse_trendshift(get_page("https://trendshift.io/yearly"))
         nums = {i: total_stars(i) for i in ids} if ids else {}
         if ids and all(nums.values()):
@@ -426,7 +468,7 @@ def step_lists():
             missing.append("yearly")
     jsave(path, lists, pretty=True)
     jsave(os.path.join(WORK, "state.json"), state, pretty=True)
-    print("READ:", ", ".join(f"{k} ({len(v['rows'])})" for k, v in lists.items()) or "none")
+    print("READ" + (" (collected by GitHub this morning)" if c else "") + ":", ", ".join(f"{k} ({len(v['rows'])})" for k, v in lists.items()) or "none")
     if missing:
         print("NEED WEBFETCH for:", ", ".join(missing), "- add them to", path, "then run plan")
     else:
@@ -581,7 +623,8 @@ def step_plan():
             v = to_num(r[2] if len(r) > 2 else None)
             if v:
                 totals[r[0]] = int(v)
-    if not os.environ.get("TRENDS_OFFLINE"):
+    offline = bool(os.environ.get("TRENDS_OFFLINE") or state.get("collected"))
+    if not offline:
         need = [i for i in sorted(referenced) if i not in totals]
         with ThreadPoolExecutor(max_workers=4) as ex:
             for rid, v in zip(need, ex.map(total_stars, need)):
@@ -594,7 +637,7 @@ def step_plan():
     work_path = os.path.join(WORK, "repowork.json")
     work = jload(work_path, {"": 0})
     work.pop("", None)
-    if not os.environ.get("TRENDS_OFFLINE"):
+    if not offline:
         hist, old = hist_load(), (today - datetime.timedelta(days=WORK_REFRESH)).isoformat()
         need = [i for i in sorted(referenced)
                 if i not in work and ((hist["repos"].get(i) or {}).get("wu") or "") <= old]
@@ -606,6 +649,11 @@ def step_plan():
         if bad:
             plan["warnings"].append(f"weekly commits not read for {len(bad)} repos (old numbers stay)")
     jsave(work_path, work, pretty=True)
+    if "yearly" in newL:
+        before = {r[0]: r[1] for r in (curL.get("yearly") or {}).get("rows", [])}
+        newL["yearly"]["rows"] = [[i, fmt_stars(totals[i]) if i in totals else before.get(i)]
+                                  for i, _ in newL["yearly"]["rows"]]
+        jsave(os.path.join(WORK, "plan.json"), plan, pretty=True)
     plan["totals"] = {i: totals[i] for i in referenced if i in totals}
     jsave(os.path.join(WORK, "plan.json"), plan, pretty=True)
     print("MODE:", mode)

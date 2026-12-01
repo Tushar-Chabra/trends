@@ -1,0 +1,43 @@
+name: Collect morning data
+
+# Runs from main before the daily job (9:14 India time) and saves one data file in the branch claude/data.
+# Times are UTC: 7:35, 8:10 and 8:40 India time. Extra runs do nothing when the data is already there.
+on:
+  schedule:
+    - cron: "5 2 * * *"
+    - cron: "40 2 * * *"
+    - cron: "10 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          path: main
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: claude/data
+          path: data
+      - name: Read the public pages
+        run: python3 -I main/routine/collect.py "$GITHUB_WORKSPACE/data"
+      - name: Save
+        working-directory: data
+        run: |
+          git add -- routine/collected.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git -c core.hooksPath=/dev/null -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Morning data $(TZ=Asia/Kolkata date +%F)"
+          git push -q origin HEAD:claude/data

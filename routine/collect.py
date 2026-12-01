@@ -5,7 +5,7 @@ The daily job has no internet access to these sites, so GitHub itself reads the 
 releases and (for new repos) older totals, and saves them as ONE data file: routine/collected.json in the data branch.
 From the data branch only index.html and history.json are read, as data. No AI, nothing from there is run.
 
-Usage: python3 -I routine/collect.py <folder with the data branch>
+Usage: python3 -I routine/collect.py <folder with the data branch> [--force]
 """
 import datetime
 import importlib.util
@@ -24,7 +24,7 @@ def main():
     spec = importlib.util.spec_from_file_location("tool", os.path.join(ROOT, "routine", "tool.py"))
     tool = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(tool)
-    data = sys.argv[1]
+    data, force = sys.argv[1], "--force" in sys.argv
     for p in ("index.html", "routine/history.json"):
         f = os.path.join(data, p)
         if os.path.islink(f) or (os.path.exists(f) and os.path.getsize(f) > 8_000_000):
@@ -33,7 +33,7 @@ def main():
         sys.exit("REFUSED: bad folder")
     today = tool.today_ist()
     _, _, _, page = tool.read_page(os.path.join(data, "index.html"))
-    if page.get("DATA_ISO") == today.isoformat():
+    if page.get("DATA_ISO") == today.isoformat() and not force:
         print("NOTHING TO DO: the data already has", today)
         return
     out_path = os.path.join(data, "routine", "collected.json")
@@ -45,7 +45,7 @@ def main():
     except (OSError, ValueError):
         pass
     old = old if isinstance(old, dict) and old.get("day") == today.isoformat() else {}
-    if old.get("complete") is True:
+    if old.get("complete") is True and not force:
         print("ALREADY COLLECTED", today)
         return
     try:

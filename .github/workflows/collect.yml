@@ -33,7 +33,7 @@ jobs:
           ref: claude/data
           path: data
       - name: Read the public pages
-        run: python3 -I main/routine/collect.py "$GITHUB_WORKSPACE/data"
+        run: python3 -I main/routine/collect.py "$GITHUB_WORKSPACE/data" ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
       - name: Save
         working-directory: data
         run: |

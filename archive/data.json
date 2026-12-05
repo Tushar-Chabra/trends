@@ -6044,6 +6044,196 @@
      ]
     ]
    }
+  },
+  "2026-12-05": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2026-12-05",
+    "rows": [
+     [
+      "mattpocock/skills",
+      "694"
+     ],
+     [
+      "bitcoin/bitcoin",
+      "49"
+     ],
+     [
+      "thesysdev/openui",
+      "231"
+     ],
+     [
+      "andrewyng/openworker",
+      "297"
+     ],
+     [
+      "Universidade-Livre/ciencia-da-computacao",
+      "59"
+     ],
+     [
+      "ravindu644/Droidspaces-OSS",
+      "135"
+     ],
+     [
+      "BitterSecurity/Decepticon",
+      "28"
+     ],
+     [
+      "Infisical/infisical",
+      "66"
+     ],
+     [
+      "cursor/plugins",
+      "279"
+     ],
+     [
+      "ChromeDevTools/chrome-devtools-mcp",
+      "158"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2026-12-05",
+    "rows": [
+     [
+      "anthropics/formal-math",
+      "761"
+     ],
+     [
+      "p-e-w/heretic",
+      "2.1k"
+     ],
+     [
+      "elementalsouls/Claude-BugHunter",
+      "9.9k"
+     ],
+     [
+      "zhouxiaoka/autoclip",
+      "4.7k"
+     ],
+     [
+      "mvanhorn/last30days-skill",
+      "4.6k"
+     ],
+     [
+      "VoltAgent/awesome-design-md",
+      "3.3k"
+     ],
+     [
+      "cathrynlavery/diagram-design",
+      "4.9k"
+     ],
+     [
+      "HKUDS/CLI-Anything",
+      "4.2k"
+     ],
+     [
+      "obra/superpowers",
+      "6.2k"
+     ],
+     [
+      "google-labs-code/stitch-skills",
+      "3.0k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2026-12-04",
+    "rows": [
+     [
+      "Nutlope/hallmark",
+      "19.7k"
+     ],
+     [
+      "cloudflare/security-audit-skill",
+      "24.4k"
+     ],
+     [
+      "milind-soni/OpenMausBot",
+      "18.9k"
+     ],
+     [
+      "pingdotgg/t3code",
+      "45.4k"
+     ],
+     [
+      "anthropics/skills",
+      "17.6k"
+     ],
+     [
+      "thedotmack/claude-mem",
+      "10.8k"
+     ],
+     [
+      "Jakeschincariol/instagram-agent-skill",
+      "7.0k"
+     ],
+     [
+      "backnotprop/plannotator",
+      "6.6k"
+     ],
+     [
+      "Ebony-Vinyl/dsh-our-free-model",
+      "37.7k"
+     ],
+     [
+      "HKUDS/DeepTutor",
+      "11.1k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2026-12-04",
+    "rows": [
+     [
+      "openclaw/openclaw",
+      "395.6k"
+     ],
+     [
+      "obra/superpowers",
+      "332.3k"
+     ],
+     [
+      "morluto/rea",
+      "488.6k"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "268.1k"
+     ],
+     [
+      "mattpocock/skills",
+      "338.7k"
+     ],
+     [
+      "affaan-m/ECC",
+      "316.0k"
+     ],
+     [
+      "anomalyco/opencode",
+      "230.9k"
+     ],
+     [
+      "anthropics/skills",
+      "204.1k"
+     ],
+     [
+      "multica-ai/andrej-karpathy-skills",
+      "238.3k"
+     ],
+     [
+      "msitarzewski/agency-agents",
+      "173.0k"
+     ]
+    ]
+   }
   }
  }
 }

@@ -241,6 +241,75 @@
   },
   "archived": "2026-11-13"
  },
+ "GoogleChrome/modern-web-guidance-src": {
+  "EN": {
+   "and": [
+    "This mainly targets computers. On Android, Termux (a command app) with Node.js may run `npx modern-web-guidance@latest install`, but please see the official README."
+   ],
+   "bani": "Coding AI tools learned from old code, so they often write heavy, outdated JavaScript (web code), even when browsers now have built-in answers.\nThis project holds expert guides that show the agent how to use modern browser APIs (built-in browser features) correctly.",
+   "job": "Web developers, Claude Code users, frontend developers, AI learners",
+   "kahan": "Web agencies, online shops, freelancers and any team that builds websites.",
+   "kya": "Source code of skills that teach coding agents the modern way to build websites, from the Google Chrome team.",
+   "need": "If AI builds your website, it may give old-style code. These guides point it to the modern, fast way.\nExample: to animate a pop-up window, the agent uses the browser's built-in tool instead of a heavy add-on library.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Claude Code",
+    "Codex"
+   ],
+   "rn": "Low risk. It is an official Google Chrome project installed through npm (a package store). None of the five risk questions apply, but still read the README before installing.",
+   "type": "Skills + CLI for coding agents (web guidance)",
+   "win": [
+    "`npx modern-web-guidance@latest install`",
+    "Node.js (a tool to run JavaScript) must be installed first; the wizard lets you pick your agent."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android tablet par ye mainly nahi chalta; Termux mein Node.js se `npx modern-web-guidance@latest install` try kar sakte hain, par official README dekhein."
+   ],
+   "bani": "Coding agents purane code se seekhe hote hain, isliye aksar purane aur bhaari JavaScript tareeke likhte hain, jabki browser mein ab seedhe built-in solutions hain.\nIs project mein expert-curated guides hain jo agent ko modern browser APIs (browser ke built-in features) ka sahi use batate hain.",
+   "job": "Web developers, Claude Code users, frontend developers, AI learners",
+   "kahan": "Websites aur web apps banane wali companies, agencies, freelancers, e-commerce sites.",
+   "kya": "Coding agents ko modern web (browser) ke sahi tareeke sikhane wali skills ka source code, Google Chrome team ki taraf se.",
+   "lang": [
+    [
+     "TypeScript",
+     59.6
+    ],
+    [
+     "HTML",
+     35.7
+    ],
+    [
+     "JavaScript",
+     3.4
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ],
+   "need": "Agar aap AI se website banwate hain to wo aksar purana code deta hai. Ye guides agent ko modern aur fast tareeka dikhati hain.\nExample: popup (dialog) animate karna ho to agent bhaari library ki jagah browser ka built-in tareeka use karega.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Claude Code",
+    "Codex"
+   ],
+   "r": "low",
+   "rn": "Low risk. Official Google Chrome project, install npm se hota hai. Koi risky sawaal (1-5) lagu nahi hota, phir bhi install se pehle README check karein.",
+   "t": "agent",
+   "type": "Skills + CLI for coding agents (web guidance)",
+   "win": [
+    "`npx modern-web-guidance@latest install`",
+    "Node.js pehle install hona chahiye; wizard aapko agent chunne dega."
+   ]
+  },
+  "archived": "2026-12-05"
+ },
  "JuliusBrussee/caveman": {
   "EN": {
    "and": [
@@ -905,6 +974,146 @@
   },
   "archived": "2026-11-16"
  },
+ "ag-ui-protocol/ag-ui": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is a developer tool, and the README gives no separate steps for an Android tablet."
+   ],
+   "bani": "Every agent framework spoke its own language, so each app had to be wired up again. AG-UI set about 16 standard event types (message, tool call, state change and so on), so you build the app once and connect many agents.",
+   "job": "AI app developers, agent builders, frontend developers, startup founders",
+   "kahan": "Chatbots, copilots (an AI helper inside an app), customer support, internal tools.",
+   "kya": "A simple common way (a protocol) for an AI agent and a user's app to talk to each other. The agent sends events (small messages) and the app shows them on screen.",
+   "need": "If you are building a chat-like AI app where the agent streams its answer live and sometimes asks you a question, AG-UI gives you that pipeline ready-made. Example: your support chatbot shows the reply as it is typed and stops to ask 'Should I cancel the order?'",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk: this is an open protocol and developer kit under the MIT license. It needs no account control and runs no script straight from the internet (it is set up through npm).",
+   "type": "Open protocol + SDKs (a common set of rules for how an AI agent talks to an app)",
+   "win": [
+    "Install Node.js, then run: `npx create-ag-ui-app my-agent-app`",
+    "The next setup steps are in the Quickstart of the official docs."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye developer tool hai, Android tablet par Termux jaisa setup chahiye, README mein alag steps nahi hain."
+   ],
+   "bani": "Har agent framework apni alag bhasha mein baat karta tha, isliye har app mein naya jodna padta tha. AG-UI ne lagbhag 16 standard event types (message, tool call, state change jaise) tay kar diye, taaki ek baar app banao aur kai agents chalao.",
+   "job": "AI app developers, agent builders, frontend developers, startup founders",
+   "kahan": "Chatbots, copilots (app ke andar AI helper), customer support, internal tools.",
+   "kya": "AI agent aur user ki app ke beech baat karne ka ek simple common tareeka (protocol). Agent events bhejta hai aur app unhe screen par dikhati hai.",
+   "lang": [
+    [
+     "TypeScript",
+     37.9
+    ],
+    [
+     "Python",
+     19.2
+    ],
+    [
+     "C#",
+     11.3
+    ],
+    [
+     "Swift",
+     8.1
+    ],
+    [
+     "Other",
+     23.5
+    ]
+   ],
+   "need": "Agar aap chat jaisi AI app bana rahe hain jisme agent live jawab stream kare aur beech mein aapse poochhe, to AG-UI ye pipeline ready deta hai. Example: aapka customer support chatbot typing jaisa jawab dikhaye aur beech mein 'kya order cancel karun?' puchhe.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk: ye open protocol aur developer kit hai, MIT license ke saath. Koi account control ya internet se seedhi script nahi chalti (npm se scaffold hota hai).",
+   "t": "infra",
+   "type": "Open protocol + SDKs (AI agent aur app ke beech baat karne ka common rule)",
+   "win": [
+    "Node.js install karein, phir: `npx create-ag-ui-app my-agent-app`",
+    "Aage ka setup official docs ke Quickstart mein hai."
+   ]
+  },
+  "archived": "2026-12-05"
+ },
+ "alibaba/open-code-review": {
+  "EN": {
+   "and": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ],
+   "bani": "Developers must review a lot of code and it is slow. Alibaba built a command-line tool (a text-based program) that works with AI agents such as Claude Code to check code.",
+   "job": "Developers, software teams, AI coding agent users",
+   "kahan": "Software companies, startups, online shops, freelance developers.",
+   "kya": "An AI tool that checks code and finds bugs and mistakes.",
+   "need": "To catch bugs before they reach production (the live app). Example: you changed the payment code of a shop website; this tool can warn you about a mistake.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "rn": "Low risk because it installs only from the official npm package (a public software store). The tool may send your code to an AI, so be careful with private code.",
+   "type": "Code review tool",
+   "win": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ]
+  },
+  "R": {
+   "and": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ],
+   "bani": "Developers ko roz bahut code review karna padta hai, jo slow hota hai. Alibaba ne ek command-line tool banaya jo AI agents (jaise Claude Code) ke saath mil kar code check karta hai.",
+   "job": "Developers, software teams, AI coding agent users",
+   "kahan": "Software companies, startups, e-commerce teams, freelance developers.",
+   "kya": "AI se code ka check (review) karne wala tool jo bugs aur galtiyan dhundhta hai.",
+   "lang": [
+    [
+     "Go",
+     69.5
+    ],
+    [
+     "TypeScript",
+     15.6
+    ],
+    [
+     "Kotlin",
+     6.8
+    ],
+    [
+     "JavaScript",
+     4.1
+    ],
+    [
+     "Other",
+     4.0
+    ]
+   ],
+   "need": "Bug production (live app) tak pohonchne se pehle pakadne ke liye. Example: aapne shop ki website mein payment ka code badla; ye tool bata sakta hai ki kahin galti to nahi.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install sirf official npm package se hota hai. Tool aapka code AI ko bhej sakta hai, isliye private code par check karke chalayein.",
+   "t": "agent",
+   "type": "Code review tool",
+   "win": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ]
+  },
+  "archived": "2026-12-05"
+ },
  "anthropics/claude-quickstarts": {
   "EN": {
    "and": [
@@ -1428,6 +1637,77 @@
    ]
   },
   "archived": "2026-11-10"
+ },
+ "firecrawl/firecrawl": {
+  "EN": {
+   "and": [
+    "Please see the official README: the Local version is for computers. On a phone or tablet, use Firecrawl Cloud from a browser or the API."
+   ],
+   "bani": "If you show a website to an AI agent, menus, ads and clutter come along. Firecrawl scrapes (pulls out data from) and crawls (walks through a whole site) pages and hands back only the useful text. It can also plug into an AI agent as an MCP server (an add-on for the agent).",
+   "job": "developers, AI engineers, automation builders, data analysts, researchers, SEO specialists",
+   "kahan": "AI startups, market research teams, price tracking and e-commerce companies, content and SEO agencies.",
+   "kya": "It changes websites into clean markdown text so an AI agent can read them easily. The Local version runs on your own computer and the Cloud version is a hosted service.",
+   "need": "Reading 50 pages of a rival's site by copy and paste takes hours. Example: a shop owner wants other shops' prices in one place every day, and Firecrawl reads those pages and turns them into text.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app",
+    "Claude Code"
+   ],
+   "rn": "Medium risk because scraping can break the rules of some websites, so read their terms first (question 5). The Cloud version needs an API key (a secret password), so never share it.",
+   "type": "Website data tool (turns websites into clean text for AI agents)",
+   "win": [
+    "Please see the official README: Firecrawl Local installs from crates.io and needs Rust and a C compiler; the exact command is in the README."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Local version computer ke liye hai. Phone ya tablet par Firecrawl Cloud ko browser ya API se use karein."
+   ],
+   "bani": "AI agent ko website dikhao to usme menu, ads aur kachra bhi aa jata hai. Firecrawl pages ko scrape (data nikalna) aur crawl (poori site ghoomna) karke sirf kaam ka text deta hai. Ise AI agent ke saath MCP server (agent ka add-on) ki tarah bhi jod sakte hain.",
+   "job": "developers, AI engineers, automation builders, data analysts, researchers, SEO specialists",
+   "kahan": "AI startups, market research teams, price-tracking aur e-commerce companies, aur content ya SEO agencies.",
+   "kya": "Websites ko saaf markdown text mein badalta hai, taaki AI agent unhe aasani se padh sake. Local version aapke apne computer par chalta hai, Cloud version hosted service hai.",
+   "lang": [
+    [
+     "TypeScript",
+     65.9
+    ],
+    [
+     "Python",
+     11.2
+    ],
+    [
+     "Java",
+     6.2
+    ],
+    [
+     "PHP",
+     5.5
+    ],
+    [
+     "Other",
+     11.2
+    ]
+   ],
+   "need": "Agar aap AI se competitor ki 50 pages ki site padhwana chahte hain, to haath se copy-paste bahut time leta hai. Example: ek shop owner roz doosre shops ke rate ek jagah chahta hai, Firecrawl wo pages khud padh kar text bana deta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app",
+    "Claude Code"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki scraping se kuch websites ke rules tod sakte hain, isliye pehle unki terms check karein (sawaal 5). Cloud version ke liye API key (secret password) chahiye, use kisi ko na dein.",
+   "t": "agent",
+   "type": "Website data tool (turns websites into clean text for AI agents)",
+   "win": [
+    "Official README dekhein: Firecrawl Local crates.io se install hota hai aur Rust plus C compiler chahiye; exact command README mein hai."
+   ]
+  },
+  "archived": "2026-12-05"
  },
  "garrytan/gbrain": {
   "EN": {
@@ -2026,6 +2306,57 @@
   },
   "archived": "2026-11-13"
  },
+ "jingyaogong/minimind": {
+  "EN": {
+   "and": [
+    "Please see the official README: training does not run on phones or tablets. The online demo opens in a browser on ModelScope."
+   ],
+   "bani": "Big AI models are so large that most people can neither train them nor understand them. This project writes the whole process from scratch: cleaning data, pretraining, fine-tuning (teaching the model a job), LoRA, DPO and PPO steps. The author says it takes about 2 hours and roughly 3 yuan of rented GPU time.",
+   "job": "students, AI learners, AI engineers, researchers, developers",
+   "kahan": "University AI classes, research labs, small AI startups and teams that want their own small private model.",
+   "kya": "A very small AI model (about 64 million parameters, the numbers inside a model) that you can train from zero on a single home GPU.",
+   "need": "People learning AI want to see how a chatbot works inside, but real code is huge. Example: just as opening an engine helps you understand a car, training this small model yourself shows how an AI learns.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because it is plain Python training code and does not ask for control of your accounts or computer (all questions answered no). You only need a good GPU or a small rental fee, and you should download model files only from the official Hugging Face or ModelScope pages.",
+   "type": "Tiny AI language model (LLM) you can train yourself (Python)",
+   "win": [
+    "Please see the official README: the exact setup commands are there. You need Python 3.10 or newer, and an NVIDIA GPU works best for training."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: training phone ya tablet par nahi hoti. Online demo ModelScope par browser mein chalta hai."
+   ],
+   "bani": "Bade AI models itne bhaari hote hain ki aam log unhe na train kar pate hain na samajh pate hain. Is project mein poora process shuru se likha gaya hai: data saaf karna, pretraining, fine-tuning (model ko kaam sikhana), LoRA, DPO aur PPO jaise steps. Author ka daava hai ki lagbhag 3 rupaye jitni GPU rent aur 2 ghante mein ye ho jata hai.",
+   "job": "students, AI learners, AI engineers, researchers, developers",
+   "kahan": "Colleges aur AI ki padhai, research labs, chhote AI startups, aur wo teams jo apna chhota private model chalana chahti hain.",
+   "kya": "Sirf 64M parameters (model ke andar ke numbers) ka chhota AI model, jise aap shuru se khud train kar sakte hain, wo bhi ek personal GPU par.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Jo log AI seekh rahe hain, unhe ChatGPT ke andar ka kaam samajhna hota hai, par asli code bahut bada hota hai. Example: jaise engine kholkar dekhne se gaadi samajh aati hai, waise yahan chhote model ko khud train karke dekh sakte hain ki AI kaise seekhta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye apka khud ka Python training code hai aur kisi account ya poore computer ka control nahi maangta (sab sawaal no). Bas ek achhi GPU ya rent ka kharcha lagta hai, aur model files official Hugging Face ya ModelScope se hi lein.",
+   "t": "infra",
+   "type": "Chhota AI language model (LLM) khud train karne ka project (Python)",
+   "win": [
+    "Official README dekhein: setup ke exact commands wahan hain. Python 3.10 ya usse naya chahiye, aur training ke liye NVIDIA GPU behtar hai."
+   ]
+  },
+  "archived": "2026-12-05"
+ },
  "louislam/uptime-kuma": {
   "EN": {
    "and": [
@@ -2159,6 +2490,191 @@
    ]
   },
   "archived": "2026-11-12"
+ },
+ "meta/astryx": {
+  "EN": {
+   "and": [
+    "Not available on Android."
+   ],
+   "bani": "Meta needed more than 13,000 apps to look consistent. This system grew inside Meta over 8 years. Now it is open to everyone, so people and AI assistants can build apps in the same way.",
+   "job": "Frontend developers, UI designers, product teams.",
+   "kahan": "Web apps, dashboards, product teams in startups and big companies.",
+   "kya": "Astryx is Meta's design system (a set of ready UI parts like buttons, forms and menus). It has 150+ React components, themes, dark mode and a CLI.",
+   "need": "If you build a website or app, making every button from scratch takes time. For example, you are making a booking app; with ready forms and menus, a day of work can take a few hours.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. It is an official Meta project and comes from npm. It does not need control of any account or computer.",
+   "type": "Meta's open source design system",
+   "win": [
+    "You need Node.js and React 19. In your project folder: `npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex`",
+    "Then the CLI: `npm install -D @astryxdesign/cli`",
+    "To have the CLI on your whole computer: `npm i -g @astryxdesign/cli`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Meta ko 13,000 se zyada apps ek jaisa dikhane the. Ye system 8 saal mein Meta ke andar bana. Ab use sabke liye open kiya gaya hai, taaki log aur AI assistants dono ek hi tarah se app bana sakein.",
+   "job": "Frontend developers, UI designers, product teams.",
+   "kahan": "Web apps, dashboards, startups aur badi companies ke product teams.",
+   "kya": "Astryx Meta ka design system (buttons, forms, menus jaise ready UI parts ka set) hai. Isme 150 se zyada React components, themes, dark mode aur ek CLI hai.",
+   "lang": [
+    [
+     "TypeScript",
+     58
+    ],
+    [
+     "JavaScript",
+     40
+    ],
+    [
+     "Other",
+     2
+    ]
+   ],
+   "need": "Agar aap website ya app bana rahe hain, to har button alag se banana time lagata hai. Jaise aap ek booking app bana rahe hain; ready form aur menu laga kar aap din bhar ka kaam ghante mein kar sakte hain.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye Meta ka official project hai aur npm se aata hai. Koi account ya computer control nahi chahiye.",
+   "t": "infra",
+   "type": "Meta ka open source design system",
+   "win": [
+    "Node.js aur React 19 chahiye. Project folder mein: `npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex`",
+    "Phir CLI: `npm install -D @astryxdesign/cli`",
+    "Poore computer par CLI chahiye to: `npm i -g @astryxdesign/cli`"
+   ]
+  },
+  "archived": "2026-12-05"
+ },
+ "n8n-io/nod": {
+  "EN": {
+   "and": [
+    "Please see the official README: no Android install step is given, because this app runs on Mac, Windows and Linux."
+   ],
+   "bani": "Most AI chats only give answers and do not do the work. n8n (a company known for automation tools) built an app that runs on your machine and clicks through real websites to finish jobs. It asks you before it does anything for you, so mistakes are less likely.",
+   "job": "freelancers, small business owners, founders, automation builders, AI learners",
+   "kahan": "Accounts work in small businesses, invoice follow-ups for freelancers, meeting prep for startup founders, and tracking online subscriptions.",
+   "kya": "Nod is a personal agent that has its own computer to work on. It chases invoices, gets you ready for calls and cancels free trials on real websites. You pick the AI model it uses.",
+   "need": "If small chores about bills, invoices and subscriptions wear you out every month, this can handle them. Example: it is like a helper at home who sees the 'trial ending' emails and cancels the plan, but asks you first.",
+   "plat": [
+    "Windows (preview)",
+    "Mac",
+    "Linux (preview)"
+   ],
+   "rn": "Medium risk because it acts on your computer and on websites where you are logged in, so it needs access to your accounts (question 2). The Windows and Linux versions are still previews, so try it first on accounts that are not critical.",
+   "type": "A personal AI agent app that runs on your own computer (open source)",
+   "win": [
+    "Use the Windows 11 (preview) download button in the official README: `https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe`",
+    "Download only from this official github.com link, then open the installer and choose your AI model or key (a secret password for an AI service)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android ke liye koi install step nahi diya gaya, ye app Mac, Windows aur Linux par chalta hai."
+   ],
+   "bani": "Aksar AI chat sirf jawab deta hai, kaam khud nahi karta. n8n (automation tool banane wali company) ne ye app banaya jo aapki machine par chalta hai aur real websites par clicks karke kaam nipta deta hai. Kuch bhi kaam karne se pehle ye aapse poochta hai, taaki galti se kuch na ho jaye.",
+   "job": "freelancers, small business owners, founders, automation builders, AI learners",
+   "kahan": "Chhote business ka accounts kaam, freelancers ke invoice follow-up, startup founders ki meeting prep, aur online subscriptions ka hisaab.",
+   "kya": "Nod ek personal agent hai jiske paas apna computer hota hai. Ye asli websites par invoices ke peeche lagta hai, calls ki taiyari karta hai aur free trials cancel karta hai. Model aap khud chunte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     81.2
+    ],
+    [
+     "JavaScript",
+     8.4
+    ],
+    [
+     "CSS",
+     5.9
+    ],
+    [
+     "Other",
+     4.5
+    ]
+   ],
+   "need": "Agar aapko har mahine bills, invoices aur subscriptions ke chhote-chhote kaam thakate hain, to ye unhe sambhal sakta hai. Example: jaise ghar mein ek assistant ho jo har mahine pareshan karne wale 'trial khatam' wale reminders dekh kar cancel kar de, par pehle aapse puchhe.",
+   "plat": [
+    "Windows (preview)",
+    "Mac",
+    "Linux (preview)"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye aapke computer aur logged-in websites par khud kaam karta hai, jisme account ki access chahiye (sawaal 2). Windows aur Linux version abhi preview hain, isliye pehle kam zaroori accounts par try karein.",
+   "t": "agent",
+   "type": "Personal AI agent app jo aapke apne computer par chalta hai (open source)",
+   "win": [
+    "Official README ke button se Windows 11 (preview) installer download karein: `https://github.com/n8n-io/nod/releases/latest/download/nod-Setup-x64.exe`",
+    "Download sirf github.com wale official link se karein, phir installer kholkar AI model ya key chunein."
+   ]
+  },
+  "archived": "2026-12-05"
+ },
+ "nginx/nginx": {
+  "EN": {
+   "and": [
+    "Please see the official README: it only gives steps for Linux, FreeBSD and Windows, with nothing separate for Android."
+   ],
+   "bani": "When thousands of people open a site at once, a single server can freeze. NGINX is a fast C program that works as a web server, a reverse proxy (a middle door that passes requests along), a load balancer and an API gateway. It is a free open source project looked after by the company F5.",
+   "job": "developers, DevOps, web developers, founders, freelancers, small business owners",
+   "kahan": "Websites, online shops, bank portals, video streaming and the backend (the hidden server side) of almost any company.",
+   "kya": "The world's most popular web server: it delivers a website to visitors, shares traffic between machines and keeps often-asked pages ready (a cache).",
+   "need": "Anyone who runs a website or app online must deliver it to visitors safely. Example: a wedding booking site gets a rush in festival season, and NGINX spreads the rush over several servers.",
+   "plat": [
+    "Linux",
+    "FreeBSD",
+    "Windows"
+   ],
+   "rn": "Low risk because it is very old, trusted open source software and installs from the official nginx.org page or a package manager (all questions answered no). Note: the Windows version is only for testing, and a wrong setup can leave a server open to the internet.",
+   "type": "Web server and load balancer (software that serves websites)",
+   "win": [
+    "Please see the official README: Windows files are on the nginx.org download page, but they are only for development and testing."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: README mein sirf Linux, FreeBSD aur Windows ke steps hain, Android ke liye alag steps nahi diye gaye."
+   ],
+   "bani": "Jab hazaaron log ek saath site kholte hain to ek akela server atak jata hai. NGINX ek tez C program hai jo web server, reverse proxy (beech ka darwaza jo requests aage bhejta hai), load balancer aur API gateway ka kaam karta hai. Ye F5 company ka sambhala hua free open source project hai.",
+   "job": "developers, DevOps, web developers, founders, freelancers, small business owners",
+   "kahan": "Websites, online shopping, banks ke portals, video streaming aur kisi bhi company ka backend (server ka peeche ka hissa).",
+   "kya": "Duniya ka sabse popular web server: website ko users tak pahunchata hai, traffic baant-ta hai aur baar-baar maange gaye pages ko yaad (cache) rakhta hai.",
+   "lang": [
+    [
+     "C",
+     99.0
+    ],
+    [
+     "Other",
+     1.0
+    ]
+   ],
+   "need": "Aap koi bhi website ya app online chalate hain to use users tak safely pahunchana padta hai. Example: shaadi ki booking site par festival season mein bheed aati hai, NGINX bheed ko kai servers mein baant deta hai.",
+   "plat": [
+    "Linux",
+    "FreeBSD",
+    "Windows"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye bahut purana aur jaana-maana open source software hai, aur install official nginx.org ya package manager se hota hai (sab sawaal no). Dhyan rahe: Windows version sirf test ke liye hai, aur galat config se server khula reh sakta hai.",
+   "t": "infra",
+   "type": "Web server aur load balancer (website chalane ka server software)",
+   "win": [
+    "Official README dekhein: Windows executables nginx.org ke download page par hain, par wo sirf development aur testing ke liye hain."
+   ]
+  },
+  "archived": "2026-12-05"
  },
  "nodejs/node": {
   "EN": {
@@ -2354,6 +2870,69 @@
    ]
   },
   "archived": "2026-11-15"
+ },
+ "openvinotoolkit/openvino": {
+  "EN": {
+   "and": [
+    "Please see the official README: it gives no separate Android steps; it mainly targets Windows, Mac and Linux."
+   ],
+   "bani": "After a model is trained, running it on an ordinary laptop or small device can be slow and costly. OpenVINO converts and tunes models from PyTorch, TensorFlow, ONNX and others so the same model runs on lighter hardware. It also works with models from Hugging Face.",
+   "job": "developers, AI engineers, data analysts, researchers, students",
+   "kahan": "Factory cameras, hospital imaging tools, retail shops, smart cities and edge devices (small machines that do the work on the spot).",
+   "kya": "Intel's open source toolkit that runs trained AI models quickly on a CPU, an Intel GPU or an NPU (an AI chip) while using less power.",
+   "need": "You build an AI app, but your customers do not all own an expensive GPU. Example: a factory wants a camera to spot faulty parts, and OpenVINO lets that model run on a cheap Intel machine.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because it is a large Intel open source project installed from official places like PyPI, conda or brew (all questions answered no). Only download model files from places you trust.",
+   "type": "Toolkit that makes AI models run faster (C++ and Python)",
+   "win": [
+    "Please see the official README: the install choices (PyPI, conda, brew, npm) are listed there. After installing you can check it with `import openvino as ov` and `print(ov.__version__)`."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: README mein Android ke liye alag steps nahi diye gaye; ye mainly Windows, Mac aur Linux ke liye hai."
+   ],
+   "bani": "Model train hone ke baad usse aam laptop ya chhote device par chalana dheema aur mehnga ho sakta hai. OpenVINO PyTorch, TensorFlow, ONNX jaise models ko convert aur optimize karta hai taaki same model kam hardware par chale. Isse Hugging Face ke models bhi chala sakte hain.",
+   "job": "developers, AI engineers, data analysts, researchers, students",
+   "kahan": "Factory cameras, hospitals ke imaging tools, retail shops, smart cities aur edge devices (chhote machines jo kaam wahin karte hain).",
+   "kya": "Intel ka open-source toolkit jo trained AI models ko CPU, Intel GPU aur NPU (AI chip) par kam power mein tez chalata hai.",
+   "lang": [
+    [
+     "C++",
+     83.0
+    ],
+    [
+     "Python",
+     10.8
+    ],
+    [
+     "C",
+     5.4
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Aap AI wala app banate hain lekin har customer ke paas mehnga GPU nahi hota. Example: ek factory camera se kharab piece pehchaanna chahti hai, OpenVINO se wo model sasti Intel machine par hi chal jata hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Intel ka bada open source project hai aur PyPI, conda ya brew se official install hota hai (sab sawaal no). Bas model files sirf bharose ki jagah se lein.",
+   "t": "infra",
+   "type": "AI model ko tez chalane ka toolkit (C++ aur Python)",
+   "win": [
+    "Official README dekhein: install ke options (PyPI, conda, brew, npm) wahan hain. Install ke baad `import openvino as ov` aur `print(ov.__version__)` se check kar sakte hain."
+   ]
+  },
+  "archived": "2026-12-05"
  },
  "pbakaus/impeccable": {
   "EN": {
@@ -2990,6 +3569,59 @@
    ]
   },
   "archived": "2026-11-12"
+ },
+ "tradermonty/claude-trading-skills": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Most investors have little time. This project gives ready workflows that build a disciplined process. It does not give buy/sell signals.",
+   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
+   "kahan": "Personal investing, finance learners, hobby traders.",
+   "kya": "A set of Claude skills that helps investors with market review, risk checks, trade plans and journaling.",
+   "need": "To give structure to your investing habit. Example: a daily market summary and a portfolio risk check in one flow.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai"
+   ],
+   "rn": "Medium risk because it relates to money decisions (you can lose money; this is not financial advice) and some skills need API keys (access passwords) (question 2).",
+   "type": "Claude Skills for investing",
+   "win": [
+    "Please see the official README: download a `.skill` file from the release and upload it in Claude"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Zyada tar investors ke paas time kam hota hai. Is project mein ready workflows hain jo ek disciplined process banate hain. Ye buy/sell signal nahi deta.",
+   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
+   "kahan": "Personal investing, finance learners, hobby traders.",
+   "kya": "Claude ke liye skills ka set jo investors ko market review, risk check, trade plan aur journal banane mein madad karta hai.",
+   "lang": [
+    [
+     "Python",
+     99.1
+    ],
+    [
+     "Other",
+     0.9
+    ]
+   ],
+   "need": "Investing ki aadat ko structure dene ke liye. Example: roz subah market ka summary aur apne portfolio ka risk check ek hi flow mein.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye financial decisions se juda hai (loss ho sakta hai, ye financial advice nahi hai) aur kuch skills ke liye API keys chahiye (sawaal 2).",
+   "t": "agent",
+   "type": "Claude Skills for investing",
+   "win": [
+    "Official README dekhein: release se `.skill` file download karke Claude mein upload karein"
+   ]
+  },
+  "archived": "2026-12-05"
  },
  "vercel-labs/agent-browser": {
   "EN": {

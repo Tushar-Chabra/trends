@@ -37,7 +37,9 @@ jobs:
         run: |
           git -c core.symlinks=false -c core.hooksPath=/dev/null clone -q --depth 1 --single-branch --branch claude/data --no-recurse-submodules https://github.com/Tushar-Chabra/trends "$RUNNER_TEMP/data"
       - name: Compare dates
-        run: python3 -I routine/watchdog.py index.html "$RUNNER_TEMP/data/index.html" | tee -a "$GITHUB_ENV"
+        run: |
+          set -o pipefail
+          python3 -I routine/watchdog.py index.html "$RUNNER_TEMP/data/index.html" | tee -a "$GITHUB_ENV"
       - name: Act
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,11 +53,14 @@ jobs:
             if [ -n "$OPEN" ]; then gh issue close "$OPEN" -R "$REPO" -c "Fixed: the page shows $TODAY."; fi
             exit 0
           fi
+          if [ "$RESULT" != "PULL" ]; then RESULT="ALERT"; fi
           if [ "$RESULT" = "PULL" ]; then gh workflow run pull-daily.yml -R "$REPO" --ref main; fi
-          if [ "$RESULT" = "ALERT" ] || { [ "$RESULT" = "PULL" ] && [ "$HOUR" -ge 16 ]; }; then
-            BODY="Date: $TODAY (India). Live page shows: $PAGE_DAY. Data branch shows: $DATA_DAY. Checked at $HOUR:17 India time."
+          if [ "$RESULT" = "ALERT" ] || { [ "$RESULT" = "PULL" ] && [ "${HOUR:-0}" -ge 16 ]; }; then
+            BODY="Date: $TODAY (India). Live page shows: $PAGE_DAY. Data branch shows: $DATA_DAY."
             if [ -n "$OPEN" ]; then
-              gh issue comment "$OPEN" -R "$REPO" -b "$BODY"
+              # One comment per changed state, not one per check.
+              LAST="$(gh issue view "$OPEN" -R "$REPO" --json comments,body --jq '(.comments | last | .body) // .body')"
+              if [ "$LAST" != "$BODY" ]; then gh issue comment "$OPEN" -R "$REPO" -b "$BODY"; fi
             else
               gh issue create -R "$REPO" -t "$TITLE" -b "$BODY" -a "$OWNER"
             fi

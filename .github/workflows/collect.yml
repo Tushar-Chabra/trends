@@ -1,12 +1,12 @@
 name: Collect morning data
 
-# Runs from main before the daily job (9:14 India time) and saves one data file in the branch claude/data.
-# Times are UTC: 7:35, 8:10 and 8:40 India time. Extra runs do nothing when the data is already there.
+# Runs from main before the daily job (10:17 India time) and saves one data file in the branch claude/data.
+# Times are UTC: every 20 minutes from 5:47 to 9:47 India time (away from the busy start of the hour).
+# GitHub may delay or drop scheduled runs, so many tries; extra runs do nothing when the data is already there.
 on:
   schedule:
-    - cron: "5 2 * * *"
-    - cron: "40 2 * * *"
-    - cron: "10 3 * * *"
+    - cron: "17,37,57 0-3 * * *"
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions:

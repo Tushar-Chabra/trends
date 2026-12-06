@@ -62,6 +62,140 @@
   },
   "archived": "2026-11-23"
  },
+ "BitterSecurity/Decepticon": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, penetration-test firms",
+   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
+   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, pentest firms",
+   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
+   "lang": [
+    [
+     "Python",
+     74.7
+    ],
+    [
+     "TypeScript",
+     12.6
+    ],
+    [
+     "Go",
+     11.4
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ],
+   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
+   "t": "sec",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-06"
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "EN": {
+   "and": [
+    "Please see the official README: this tool runs with Node.js and Chrome on a computer, and the README gives no direct install steps for an Android tablet."
+   ],
+   "bani": "An AI agent could write code but could not see how a website really behaves in a browser. The Chrome team at Google opened Chrome DevTools (the developer panel inside the browser) to agents, so they can find errors and slow parts by themselves.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Web agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Gives your AI coding agent the power to run and inspect a real Chrome browser: open pages, click, take screenshots and measure speed.",
+   "need": "Before this, you had to open the browser, hunt for the bug and paste screenshots to the agent. Now the agent opens the page, reads console errors (messages the browser prints when something breaks) and records a performance trace (a record of speed). Example: your shop website feels slow, so you tell the agent 'check the speed' and it tests in Chrome and tells you which image is too heavy.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the agent can see and change everything inside your browser (question 2). The README itself says not to share sensitive or personal information. Google also collects usage statistics by default (turn off with `--no-usage-statistics`).",
+   "type": "MCP server + CLI (an add-on that lets a coding agent use Chrome)",
+   "win": [
+    "Install Node.js (LTS version) and Chrome.",
+    "In Claude Code run: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` then `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "For other agents, see the Client Configurations Guide in the official README."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye tool computer par Node.js aur Chrome ke saath chalta hai, Android tablet par seedha install ka tareeka README mein nahi diya gaya."
+   ],
+   "bani": "AI agent code to likh leta tha, lekin ye nahi dekh pata tha ki website browser mein asal mein kaisi chal rahi hai. Google ki Chrome team ne Chrome DevTools (browser ke andar ka developer panel) ko agent ke liye khol diya, taaki wo khud errors aur slow parts dekh sake.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Website banane wali agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Aapke AI coding agent ko ek asli Chrome browser chalane aur check karne ki power deta hai: page kholna, click karna, screenshot lena, speed measure karna.",
+   "lang": [
+    [
+     "TypeScript",
+     93.2
+    ],
+    [
+     "JavaScript",
+     5.8
+    ],
+    [
+     "Other",
+     1.0
+    ]
+   ],
+   "need": "Bina iske aapko khud browser kholkar bug dhoondhna padta tha aur agent ko screenshot copy-paste karna padta tha. Ab agent khud page kholta hai, console ke errors padhta hai aur performance trace (speed ka record) banata hai. Example: aapki dukaan ki website slow hai, to agent ko bolein 'speed check karo' aur wo Chrome mein khud test karke batayega kaunsi image bhaari hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke browser ke andar ka sab kuch dekh aur badal sakta hai (sawaal 2). README khud kehta hai ki sensitive ya personal info share na karein. Google default mein usage statistics bhi collect karta hai (band karne ke liye `--no-usage-statistics`).",
+   "t": "agent",
+   "type": "MCP server + CLI (add-on jo coding agent ko Chrome chalane deta hai)",
+   "win": [
+    "Node.js (LTS version) aur Chrome install karein.",
+    "Claude Code mein: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` phir `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "Dusre agents ke liye official README ka Client Configurations Guide dekhein."
+   ]
+  },
+  "archived": "2026-12-06"
+ },
  "D4Vinci/Scrapling": {
   "EN": {
    "and": [
@@ -309,6 +443,67 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "HKUDS/CLI-Anything": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is mainly for desktop software, and full phone steps are not given in the README."
+   ],
+   "bani": "AI agents often have to click around a screen to use software, which is slow and fragile. This project shows how to build a command-line tool (a text interface you type into) for each app, and it also offers a hub of ready-made ones.",
+   "job": "AI developers, automation builders, Claude Code users, power users",
+   "kahan": "Design studios (image and 3D work), video and subtitle editing, CAD drawing, and companies that want agents to run older software.",
+   "kya": "It turns everyday software (like GIMP or Blender) into command-line tools that AI agents can run easily.",
+   "need": "If you want your AI assistant to edit an image or build a 3D scene, it needs clear commands, not buttons. Example: you say \"make this photo smaller\", and the agent runs GIMP with a command, without anyone clicking.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because an agent can run real software on your computer (question 2), and the hub's tools are made by the community, not the official page (question 4). Try a small test first.",
+   "type": "AI agent toolkit (works from the command line, where you type commands)",
+   "win": [
+    "`pip install cli-anything-hub`",
+    "`cli-hub install gimp`",
+    "`cli-hub launch gimp`",
+    "If a tool needs GIMP, Blender or LibreOffice, you must install that app separately."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye mainly desktop software ke liye hai, phone par poora setup README mein nahi diya gaya."
+   ],
+   "bani": "AI agents ko aksar screen par click karke software chalana padta hai, jo slow aur kamzor hota hai. Is project mein har software ke liye ek alag CLI (command-line, yaani type karke chalane wala interface) banane ka tareeka diya gaya hai, aur ek hub bhi hai jahan taiyaar CLIs milte hain.",
+   "job": "AI developers, automation builders, Claude Code users, power users",
+   "kahan": "Design studios (image/3D kaam), video aur subtitle editing, CAD drawing, aur wo companies jo agents se purane software chalana chahti hain.",
+   "kya": "Aam software (jaise GIMP ya Blender) ko AI agent ke chalane layak command-line tool bana deta hai.",
+   "lang": [
+    [
+     "Python",
+     96.3
+    ],
+    [
+     "Other",
+     3.7
+    ]
+   ],
+   "need": "Agar aap chahte hain ki aapka AI assistant image edit kare ya 3D scene banaye, to use un apps ke \"buttons\" nahi, saaf commands chahiye. Example: aap kahein \"is photo ka size chhota karo\", aur agent GIMP ko command se chala de, bina aapke click kiye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke computer ke asli software ko chala sakta hai (sawaal 2), aur hub ke CLIs community ne banaye hain, official page se bahar ke (sawaal 4). Pehle chhote test se dekhein.",
+   "t": "agent",
+   "type": "AI agent toolkit (command-line)",
+   "win": [
+    "`pip install cli-anything-hub`",
+    "`cli-hub install gimp`",
+    "`cli-hub launch gimp`",
+    "Agar CLI ko GIMP, Blender ya LibreOffice chahiye, to wo app alag se install karni padegi."
+   ]
+  },
+  "archived": "2026-12-06"
  },
  "JuliusBrussee/caveman": {
   "EN": {
@@ -848,6 +1043,53 @@
   },
   "archived": "2026-11-13"
  },
+ "Universidade-Livre/ciencia-da-computacao": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "A costly degree is not possible for everyone. This project gathers a full computer science course from free online material in one place.",
+   "job": "students, AI learners, teachers, developers",
+   "kahan": "Self-learners, schools, community education",
+   "kya": "A free, self-study computer science roadmap in Brazilian Portuguese.",
+   "need": "If you can read Portuguese and want to learn alone, this is a guide. Example: a student without access to college can follow the weekly plan.",
+   "plat": [
+    "Web app"
+   ],
+   "rn": "Low risk because it is only a study list with nothing to install and no account needed (questions 1-5 all no).",
+   "type": "Free computer science course",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Mehngi degree sabke liye possible nahi hoti. Ye project online materials se poora CS curriculum ek jagah jodta hai.",
+   "job": "students, AI learners, teachers, developers",
+   "kahan": "Self-learners, schools, community education",
+   "kya": "Portuguese mein ek free self-study Computer Science course ka roadmap.",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100
+    ]
+   ],
+   "need": "Agar aap Portuguese padh sakte hain aur khud seekhna chahte hain, to ye guide hai. Example: ek student jiske paas college nahi hai, hafta-dar plan follow kar sakta hai.",
+   "plat": [
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf padhai ki list hai; koi install ya account nahi (sawaal 1-5 sab no).",
+   "t": "life",
+   "type": "Free computer science course",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-06"
+ },
  "ZhuLinsen/daily_stock_analysis": {
   "EN": {
    "and": [
@@ -1113,6 +1355,75 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "andrewyng/openworker": {
+  "EN": {
+   "and": [
+    "Please see the official README: the README does not mention an Android app"
+   ],
+   "bani": "Going from a request to a brief or a reviewed pull request takes time. OpenWorker runs on your machine, uses your own model key or local Ollama, and you decide which actions need approval.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker is a desktop app for research, writing and code review, plus an SDK for building your own agent apps.",
+   "need": "If you want an AI coworker that works with your files and tools, try it. Example: a freelancer can have a client folder organized. The README says the Windows build is not code-signed yet.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "rn": "Medium risk because the Windows installer is not signed yet (question 4) and the app can reach your files and tools (question 2); the README describes approval controls.",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Download the installer from the official site: https://download.openworker.com/windows",
+    "For the SDK: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android app ka zikr README mein nahi hai"
+   ],
+   "bani": "Roz ke kaam mein request se brief ya reviewed pull request tak jaane mein time lagta hai. OpenWorker aapki machine par chalta hai, apni model key ya local Ollama leta hai, aur har action ki permission aap set karte hain.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker ek desktop app hai jo research, writing aur code review jaise kaam karta hai, aur ek SDK bhi deta hai.",
+   "lang": [
+    [
+     "Python",
+     30.9
+    ],
+    [
+     "Rust",
+     24.5
+    ],
+    [
+     "TypeScript",
+     22.8
+    ],
+    [
+     "JavaScript",
+     18.2
+    ],
+    [
+     "Other",
+     3.6
+    ]
+   ],
+   "need": "Agar aap ek AI coworker chahte hain jo files aur tools ke saath kaam kare, to try karein. Example: ek freelancer client ke liye folder organize karwa sakta hai. README ke hisaab se Windows build abhi code-signed nahi hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki Windows installer abhi unsigned hai (sawaal 4) aur app aapki files aur tools tak pahunch sakta hai (sawaal 2); permission control README mein bataya gaya hai.",
+   "t": "agent",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Official site se installer download karein: https://download.openworker.com/windows",
+    "SDK ke liye: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "archived": "2026-12-06"
  },
  "anthropics/claude-quickstarts": {
   "EN": {
@@ -1637,6 +1948,63 @@
    ]
   },
   "archived": "2026-11-10"
+ },
+ "elementalsouls/Claude-BugHunter": {
+  "EN": {
+   "and": [
+    "Does not run on a tablet; Claude Code runs on a computer."
+   ],
+   "bani": "Security researchers had to hunt for old reports and techniques every time. This bundle puts patterns from disclosed reports and reporting steps in one place.",
+   "job": "Security researchers, bug bounty hunters, authorized red-team testers.",
+   "kahan": "Cyber security teams, bug bounty platforms, penetration testing companies.",
+   "kya": "A bundle of 83 skills for Claude Code, made to help with bug hunting and red-team work (authorized security testing).",
+   "need": "For example, in an authorized bug bounty program a tester must write a report; the skills remind them of the format and steps.",
+   "plat": [
+    "Claude Code"
+   ],
+   "rn": "High risk because it is a bundle of hacking and exploit related tools (question 1). Test only systems where you have written permission.",
+   "type": "Claude Code skill bundle (security testing)",
+   "win": [
+    "Run in Claude Code: `/plugin marketplace add elementalsouls/Claude-BugHunter`",
+    "`/plugin install claude-bughunter@elementalsouls`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi chalta; Claude Code computer par chalta hai."
+   ],
+   "bani": "Security researchers ko har baar purani reports aur techniques dhundhni padti thi. Is bundle mein disclosed reports ke patterns aur reporting ke steps ek jagah diye gaye hain.",
+   "job": "Security researchers, bug bounty hunters, authorized red-team testers.",
+   "kahan": "Cyber security teams, bug bounty platforms, penetration testing companies.",
+   "kya": "Claude Code ke liye 83 skills ka bundle jo bug hunting aur red-team (authorized security testing) kaam mein madad ke liye bana hai.",
+   "lang": [
+    [
+     "Python",
+     88.7
+    ],
+    [
+     "PowerShell",
+     5.7
+    ],
+    [
+     "Shell",
+     5.7
+    ]
+   ],
+   "need": "Jaise ek authorized bug bounty program mein tester ko report likhni hai; skills uska format aur steps yaad dilate hain.",
+   "plat": [
+    "Claude Code"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye hacking/exploit se jude tools ka bundle hai (sawaal 1). Sirf wahi systems test karein jinki likhit permission aapke paas ho.",
+   "t": "sec",
+   "type": "Claude Code skill bundle (security testing)",
+   "win": [
+    "Claude Code mein chalayein: `/plugin marketplace add elementalsouls/Claude-BugHunter`",
+    "`/plugin install claude-bughunter@elementalsouls`"
+   ]
+  },
+  "archived": "2026-12-06"
  },
  "firecrawl/firecrawl": {
   "EN": {
@@ -3140,6 +3508,67 @@
    ]
   },
   "archived": "2026-11-10"
+ },
+ "ravindu644/Droidspaces-OSS": {
+  "EN": {
+   "and": [
+    "It needs a rooted Android phone (KernelSU recommended); see the official README for details"
+   ],
+   "bani": "Running Linux on a phone usually needs an emulator or virtual machine, which is slow. Droidspaces uses one tiny program (about 450 KB) on the phone's own kernel, with no emulation.",
+   "job": "developers, DevOps, students, security researchers",
+   "kahan": "Mobile developers, home-lab users, embedded teams",
+   "kya": "Droidspaces runs full Linux systems as containers on a rooted Android phone or a Linux PC.",
+   "need": "If you like tinkering, you can run Ubuntu or Debian on your phone. Example: a developer can run a small test server on a phone. It needs a rooted device and a special kernel.",
+   "plat": [
+    "Android",
+    "Linux"
+   ],
+   "rn": "Medium risk because it needs a rooted phone and a custom kernel, which means control of the whole device (question 2).",
+   "type": "Linux containers for Android",
+   "win": [
+    "Please see the official README: it is for Android or Linux, not Windows"
+   ]
+  },
+  "R": {
+   "and": [
+    "Rooted Android (KernelSU recommended) chahiye, details ke liye Official README dekhein"
+   ],
+   "bani": "Phone par Linux chalane ke liye aksar emulator ya VM lagta hai, jo slow hota hai. Droidspaces ek chhoti binary (about 450 KB) se host ke kernel par seedha chalata hai, bina emulation ke.",
+   "job": "developers, DevOps, students, security researchers",
+   "kahan": "Mobile developers, home-lab users, embedded teams",
+   "kya": "Droidspaces rooted Android phone ya Linux PC par poore Linux distros ko container ki tarah chalata hai.",
+   "lang": [
+    [
+     "Kotlin",
+     46.5
+    ],
+    [
+     "C",
+     42.3
+    ],
+    [
+     "Shell",
+     4.5
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Agar aap tinkerer hain to phone par Ubuntu ya Debian chala sakte hain. Example: ek developer phone par chhota server test setup chala sakta hai. Rooted device aur special kernel chahiye.",
+   "plat": [
+    "Android",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye rooted phone aur custom kernel maangta hai, yaani poore device ka control (sawaal 2).",
+   "t": "device",
+   "type": "Linux containers for Android",
+   "win": [
+    "Official README dekhein: Windows par ye nahi chalta, ye Android ya Linux ke liye hai"
+   ]
+  },
+  "archived": "2026-12-06"
  },
  "ruvnet/RuView": {
   "EN": {

@@ -6424,6 +6424,196 @@
      ]
     ]
    }
+  },
+  "2026-12-07": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2026-12-07",
+    "rows": [
+     [
+      "Niko1221/Strata",
+      "1.2k"
+     ],
+     [
+      "bitcoin/bitcoin",
+      "276"
+     ],
+     [
+      "andrewyng/openworker",
+      "427"
+     ],
+     [
+      "jundot/omlx",
+      "306"
+     ],
+     [
+      "jesdga95/basalt",
+      "304"
+     ],
+     [
+      "Infisical/infisical",
+      "702"
+     ],
+     [
+      "ChromeDevTools/chrome-devtools-mcp",
+      "405"
+     ],
+     [
+      "RinDig/icm-architect",
+      "2.7k"
+     ],
+     [
+      "unslothai/unsloth",
+      "476"
+     ],
+     [
+      "thesysdev/openui",
+      "1.1k"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2026-12-07",
+    "rows": [
+     [
+      "anthropics/formal-math",
+      "949"
+     ],
+     [
+      "VoltAgent/awesome-design-md",
+      "5.9k"
+     ],
+     [
+      "p-e-w/heretic",
+      "2.1k"
+     ],
+     [
+      "mvanhorn/last30days-skill",
+      "4.2k"
+     ],
+     [
+      "zhouxiaoka/autoclip",
+      "4.2k"
+     ],
+     [
+      "stablyai/orca",
+      "15.2k"
+     ],
+     [
+      "thesysdev/openui",
+      "3.2k"
+     ],
+     [
+      "elementalsouls/Claude-BugHunter",
+      "8.0k"
+     ],
+     [
+      "kunkundi/crossdesk",
+      "2.8k"
+     ],
+     [
+      "cathrynlavery/diagram-design",
+      "4.7k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2026-12-07",
+    "rows": [
+     [
+      "elementalsouls/Claude-BugHunter",
+      "30.7k"
+     ],
+     [
+      "backnotprop/plannotator",
+      "6.9k"
+     ],
+     [
+      "google-labs-code/stitch-skills",
+      "8.3k"
+     ],
+     [
+      "anthropics/skills",
+      "17.6k"
+     ],
+     [
+      "mvanhorn/last30days-skill",
+      "14.9k"
+     ],
+     [
+      "HKUDS/CLI-Anything",
+      "13.4k"
+     ],
+     [
+      "p-e-w/heretic",
+      "6.4k"
+     ],
+     [
+      "pingdotgg/t3code",
+      "42.4k"
+     ],
+     [
+      "kajisho5/ffmpeg-skill",
+      "10.1k"
+     ],
+     [
+      "tradermonty/claude-trading-skills",
+      "6.4k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2026-12-04",
+    "rows": [
+     [
+      "openclaw/openclaw",
+      "395.6k"
+     ],
+     [
+      "obra/superpowers",
+      "332.3k"
+     ],
+     [
+      "morluto/rea",
+      "488.6k"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "268.1k"
+     ],
+     [
+      "mattpocock/skills",
+      "338.7k"
+     ],
+     [
+      "affaan-m/ECC",
+      "316.0k"
+     ],
+     [
+      "anomalyco/opencode",
+      "230.9k"
+     ],
+     [
+      "anthropics/skills",
+      "204.1k"
+     ],
+     [
+      "multica-ai/andrej-karpathy-skills",
+      "238.3k"
+     ],
+     [
+      "msitarzewski/agency-agents",
+      "173.0k"
+     ]
+    ]
+   }
   }
  }
 }

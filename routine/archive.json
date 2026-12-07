@@ -62,6 +62,63 @@
   },
   "archived": "2026-11-23"
  },
+ "Alishahryar1/free-claude-code": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Each coding tool is usually tied to one provider. This project built a layer in between that keeps streaming and tool use working while sending requests to any supported model.",
+   "job": "developers, Claude Code users, AI engineers, students",
+   "kahan": "Developers and students who test several models.",
+   "kya": "A tool that connects Claude Code and up to 12 coding harnesses to models from many providers.",
+   "need": "If you want to try different models inside one coding tool, this helps. Like a universal charger that fits many phones.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the installer runs a script straight from the internet (question 3) and it routes your API keys and traffic between coding tools (question 2). The README says it is not affiliated with Anthropic.",
+   "type": "Model router for coding tools",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "After installing, open `Free Claude Code` from the Start menu."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Har coding tool aam taur par ek hi provider se bandha hota hai. Is project ne beech ka layer banaya jo streaming aur tool use ko bacha kar kisi bhi supported model tak request bhejta hai.",
+   "job": "developers, Claude Code users, AI engineers, students",
+   "kahan": "Developers aur students jo kai models test karte hain.",
+   "kya": "Tool jo Claude Code aur 12 tak coding harnesses ko alag-alag providers ke models se jodta hai.",
+   "lang": [
+    [
+     "Python",
+     98.0
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aap alag-alag models ko ek hi coding tool mein aazmana chahte hain, to ye madad karta hai. Jaise ek universal charger jo kai phones se lag jaye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki installer internet se seedhi script chalata hai (sawaal 3) aur ye coding tools ke beech aapki API keys aur traffic route karta hai (sawaal 2). README ke hisaab se ye Anthropic se juda nahi hai.",
+   "t": "agent",
+   "type": "Model router for coding tools",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Install ke baad Start menu se `Free Claude Code` kholein."
+   ]
+  },
+  "archived": "2026-12-07"
+ },
  "BitterSecurity/Decepticon": {
   "EN": {
    "and": [
@@ -121,77 +178,6 @@
    "type": "Autonomous red-team (hacking) agent",
    "win": [
     "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-06"
- },
- "ChromeDevTools/chrome-devtools-mcp": {
-  "EN": {
-   "and": [
-    "Please see the official README: this tool runs with Node.js and Chrome on a computer, and the README gives no direct install steps for an Android tablet."
-   ],
-   "bani": "An AI agent could write code but could not see how a website really behaves in a browser. The Chrome team at Google opened Chrome DevTools (the developer panel inside the browser) to agents, so they can find errors and slow parts by themselves.",
-   "job": "Web developers, Claude Code users, QA testers, freelancers",
-   "kahan": "Web agencies, online shops (e-commerce), startups, testing teams.",
-   "kya": "Gives your AI coding agent the power to run and inspect a real Chrome browser: open pages, click, take screenshots and measure speed.",
-   "need": "Before this, you had to open the browser, hunt for the bug and paste screenshots to the agent. Now the agent opens the page, reads console errors (messages the browser prints when something breaks) and records a performance trace (a record of speed). Example: your shop website feels slow, so you tell the agent 'check the speed' and it tests in Chrome and tells you which image is too heavy.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "VS Code (Copilot)",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because the agent can see and change everything inside your browser (question 2). The README itself says not to share sensitive or personal information. Google also collects usage statistics by default (turn off with `--no-usage-statistics`).",
-   "type": "MCP server + CLI (an add-on that lets a coding agent use Chrome)",
-   "win": [
-    "Install Node.js (LTS version) and Chrome.",
-    "In Claude Code run: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` then `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
-    "For other agents, see the Client Configurations Guide in the official README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: ye tool computer par Node.js aur Chrome ke saath chalta hai, Android tablet par seedha install ka tareeka README mein nahi diya gaya."
-   ],
-   "bani": "AI agent code to likh leta tha, lekin ye nahi dekh pata tha ki website browser mein asal mein kaisi chal rahi hai. Google ki Chrome team ne Chrome DevTools (browser ke andar ka developer panel) ko agent ke liye khol diya, taaki wo khud errors aur slow parts dekh sake.",
-   "job": "Web developers, Claude Code users, QA testers, freelancers",
-   "kahan": "Website banane wali agencies, online shops (e-commerce), startups, testing teams.",
-   "kya": "Aapke AI coding agent ko ek asli Chrome browser chalane aur check karne ki power deta hai: page kholna, click karna, screenshot lena, speed measure karna.",
-   "lang": [
-    [
-     "TypeScript",
-     93.2
-    ],
-    [
-     "JavaScript",
-     5.8
-    ],
-    [
-     "Other",
-     1.0
-    ]
-   ],
-   "need": "Bina iske aapko khud browser kholkar bug dhoondhna padta tha aur agent ko screenshot copy-paste karna padta tha. Ab agent khud page kholta hai, console ke errors padhta hai aur performance trace (speed ka record) banata hai. Example: aapki dukaan ki website slow hai, to agent ko bolein 'speed check karo' aur wo Chrome mein khud test karke batayega kaunsi image bhaari hai.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "VS Code (Copilot)",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki agent aapke browser ke andar ka sab kuch dekh aur badal sakta hai (sawaal 2). README khud kehta hai ki sensitive ya personal info share na karein. Google default mein usage statistics bhi collect karta hai (band karne ke liye `--no-usage-statistics`).",
-   "t": "agent",
-   "type": "MCP server + CLI (add-on jo coding agent ko Chrome chalane deta hai)",
-   "win": [
-    "Node.js (LTS version) aur Chrome install karein.",
-    "Claude Code mein: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` phir `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
-    "Dusre agents ke liye official README ka Client Configurations Guide dekhein."
    ]
   },
   "archived": "2026-12-06"
@@ -375,6 +361,67 @@
   },
   "archived": "2026-11-13"
  },
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Most AI models ask you to sign up and use an API key (a secret password that lets an app talk to a model). This project built a plugin for the dsh app. It refreshes the list of models from the source and tests from your own internet connection which ones really work. It also gives a local port that tools made for OpenAI can plug into.",
+   "job": "AI learners, students, developers, hobbyists",
+   "kahan": "Student AI experiments, hackathon prototypes, quick demos for small teams.",
+   "kya": "A plugin for an AI app called dsh. It lets you use a 'free lane' of AI models without logging in, making an account or entering an API key.",
+   "need": "If you are learning AI and do not want to set up accounts or keys yet, this makes the first step easier. For example, a student who wants to try a small chatbot with no sign-up.",
+   "plat": [
+    "Windows",
+    "dsh app (plugin)"
+   ],
+   "rn": "Medium risk because the app comes as an .exe file downloaded from a releases page (question 4), and how long the 'free lane' keeps working is not in the project's control (question 5). It is in beta, so try it on a test computer first.",
+   "type": "Plugin + desktop app (beta)",
+   "win": [
+    "Please see the official README: download the Windows setup file from the releases page and run it (a checksum file is included), link: https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "AI models aam taur par account banane aur API key (ek secret password jisse app model se baat karta hai) maangte hain. Is project ne ek plugin banaya jo dsh app mein lagta hai, models ki list upstream se refresh karta hai aur aapke apne internet se test karke dikhata hai ki kaun sa model chal raha hai. Saath mein ek local port bhi deta hai jo OpenAI jaisi tools ke saath chal sakta hai.",
+   "job": "AI learners, students, developers, hobbyists",
+   "kahan": "Students ke AI experiments, hackathon prototypes, chhote teams ke quick demos.",
+   "kya": "dsh naam ke AI app ke liye plugin, jisse bina login, account ya API key ke 'free lane' ke models chal jate hain.",
+   "lang": [
+    [
+     "JavaScript",
+     86.8
+    ],
+    [
+     "TypeScript",
+     6.3
+    ],
+    [
+     "CSS",
+     4.2
+    ],
+    [
+     "Other",
+     2.7
+    ]
+   ],
+   "need": "Agar aap AI seekh rahe hain par abhi card ya API key setup nahi karna chahte, to ye shuruaat aasaan karta hai. Jaise: koi student ek chhota chatbot try karna chahta hai, bina signup ke.",
+   "plat": [
+    "Windows",
+    "dsh app (plugin)"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki install ek .exe file se hota hai jo releases page se download hoti hai (sawaal 4) aur 'free lane' kab tak chalega ye project ke control mein nahi hai (sawaal 5). Project beta hai, isliye pehle test computer par try karein.",
+   "t": "agent",
+   "type": "Plugin + desktop app (beta)",
+   "win": [
+    "Official README dekhein: releases page se Windows setup file download karke chalayein (checksum file ke saath), link: https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest"
+   ]
+  },
+  "archived": "2026-12-07"
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "EN": {
    "and": [
@@ -444,66 +491,125 @@
   },
   "archived": "2026-12-05"
  },
- "HKUDS/CLI-Anything": {
+ "HKUDS/DeepTutor": {
   "EN": {
    "and": [
-    "Please see the official README: this is mainly for desktop software, and full phone steps are not given in the README."
+    "Please see the official README"
    ],
-   "bani": "AI agents often have to click around a screen to use software, which is slow and fragile. This project shows how to build a command-line tool (a text interface you type into) for each app, and it also offers a hub of ready-made ones.",
-   "job": "AI developers, automation builders, Claude Code users, power users",
-   "kahan": "Design studios (image and 3D work), video and subtitle editing, CAD drawing, and companies that want agents to run older software.",
-   "kya": "It turns everyday software (like GIMP or Blender) into command-line tools that AI agents can run easily.",
-   "need": "If you want your AI assistant to edit an image or build a 3D scene, it needs clear commands, not buttons. Example: you say \"make this photo smaller\", and the agent runs GIMP with a command, without anyone clicking.",
+   "bani": "A normal chatbot starts fresh every time and does not know where you got stuck. DeepTutor joins your knowledge bases (your own notes and books), memory and quizzes in one place.",
+   "job": "Students, teachers, self-learners, AI learners.",
+   "kahan": "Schools, coaching classes, online courses, self-study.",
+   "kya": "An AI tutor that teaches at your level, remembers your questions and progress, and helps you learn for life.",
+   "need": "Imagine you are learning Python. The tutor remembers you were weak in 'loops' and next time starts practice from there.",
    "plat": [
     "Windows",
     "Mac",
-    "Linux"
+    "Linux",
+    "Web app"
    ],
-   "rn": "Medium risk because an agent can run real software on your computer (question 2), and the hub's tools are made by the community, not the official page (question 4). Try a small test first.",
-   "type": "AI agent toolkit (works from the command line, where you type commands)",
+   "rn": "Low risk. The Windows app comes from the official GitHub release page. Before you give the app a model API key (a secret password for an AI service) or your files, check what is shared.",
+   "type": "AI tutor app (desktop and browser)",
    "win": [
-    "`pip install cli-anything-hub`",
-    "`cli-hub install gimp`",
-    "`cli-hub launch gimp`",
-    "If a tool needs GIMP, Blender or LibreOffice, you must install that app separately."
+    "Download the Windows installer from the official GitHub release page: `https://github.com/HKUDS/DeepTutor/releases/latest/download/Open-DeepTutor-Windows-Setup.exe`",
+    "Install it, open the app and enter your model provider and key in Settings."
    ]
   },
   "R": {
    "and": [
-    "Official README dekhein: ye mainly desktop software ke liye hai, phone par poora setup README mein nahi diya gaya."
+    "Official README dekhein"
    ],
-   "bani": "AI agents ko aksar screen par click karke software chalana padta hai, jo slow aur kamzor hota hai. Is project mein har software ke liye ek alag CLI (command-line, yaani type karke chalane wala interface) banane ka tareeka diya gaya hai, aur ek hub bhi hai jahan taiyaar CLIs milte hain.",
-   "job": "AI developers, automation builders, Claude Code users, power users",
-   "kahan": "Design studios (image/3D kaam), video aur subtitle editing, CAD drawing, aur wo companies jo agents se purane software chalana chahti hain.",
-   "kya": "Aam software (jaise GIMP ya Blender) ko AI agent ke chalane layak command-line tool bana deta hai.",
+   "bani": "Normal chatbot har baar naye se shuru karta hai aur ye nahi jaanta ki aap kahan atke the. DeepTutor aapki knowledge bases (apne notes aur books), memory aur quiz ek jagah jodta hai.",
+   "job": "Students, teachers, self-learners, AI learners.",
+   "kahan": "Schools, coaching classes, online courses, self-study.",
+   "kya": "Aisa AI tutor jo aapke level ke hisaab se padhata hai, aapke sawal aur progress yaad rakhta hai aur lifelong seekhne mein madad karta hai.",
    "lang": [
     [
      "Python",
-     96.3
+     57.6
+    ],
+    [
+     "TypeScript",
+     40.5
     ],
     [
      "Other",
-     3.7
+     1.9
     ]
    ],
-   "need": "Agar aap chahte hain ki aapka AI assistant image edit kare ya 3D scene banaye, to use un apps ke \"buttons\" nahi, saaf commands chahiye. Example: aap kahein \"is photo ka size chhota karo\", aur agent GIMP ko command se chala de, bina aapke click kiye.",
+   "need": "Sochiye aap Python seekh rahe hain. Tutor yaad rakhta hai ki 'loops' mein aap kamzor the, aur agli baar wahin se practice karwata hai.",
    "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk. Windows app GitHub ke official release page se aata hai. Model API key aur apni files app ko dene se pehle check karein ki kya share ho raha hai.",
+   "t": "life",
+   "type": "AI tutor app (desktop aur browser)",
+   "win": [
+    "Official GitHub release page se Windows installer download karein: `https://github.com/HKUDS/DeepTutor/releases/latest/download/Open-DeepTutor-Windows-Setup.exe`",
+    "Install karke app kholein aur Settings mein model provider aur key daalein."
+   ]
+  },
+  "archived": "2026-12-07"
+ },
+ "Jakeschincariol/instagram-agent-skill": {
+  "EN": {
+   "and": [
+    "Claude Code does not run on Android phones or tablets. The README says you can paste any single `SKILL.md` at the top of a chat and it works as a mode.",
+    "Note: this way you lose the 5 Python tools, so most of `/ig-reel` and `/ig-human` will not work."
+   ],
+   "bani": "Writing new posts every day is tiring, and text written by AI often sounds robotic (for example, long dashes everywhere). This project gives one skill for each job, plus a 'humanizer' that removes those AI habits from a draft and scores the result.",
+   "job": "content creators, social media marketers, small business owners, freelancers, Claude Code users",
+   "kahan": "Instagram pages of cafes, salons and online shops, personal brands, small marketing agencies.",
+   "kya": "13 skills that help run an Instagram account: Reel scripts, captions, carousels (swipe posts), stories, a profile check and a weekly plan. You do the posting yourself.",
+   "need": "Small creators and shop owners want a steady posting rhythm without paying an agency. For example, a bakery owner can get hooks, captions and a posting plan for the week in about 10 minutes. Nothing is posted by itself: you are the one who says yes.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the 'ig-viral' skill looks for working reels from other accounts, which could go against Instagram's rules (question 5). The other skills only write text and post nothing. The license is MIT and the install comes from github.com.",
+   "type": "A set of skills (add-on instructions for Claude) with small Python tools",
+   "win": [
+    "Open Claude Code and run these 2 commands: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent`.",
+    "Then fill in `templates/voice.md` with your own style (the README says it takes about 10 minutes)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par Claude Code nahi chalta. Official README ke hisaab se kisi bhi ek `SKILL.md` ko chat ke upar paste karke use mode ki tarah chala sakte hain.",
+    "Dhyan rahe: is raste mein 5 Python tools nahi milte, isliye `/ig-reel` aur `/ig-human` ka bada hissa nahi chalta."
+   ],
+   "bani": "Instagram par roz kuch naya likhna thaka deta hai, aur AI ka likha text aksar 'robot jaisa' lagta hai (jaise har line mein lambi dash). Is repo mein har kaam ke liye alag skill hai, aur ek 'humanizer' skill hai jo draft se AI jaisi aadatein hata kar score deta hai.",
+   "job": "Content creators, social media marketers, small business owners, freelancers, Claude Code users",
+   "kahan": "Cafe, salon aur online shop ke Instagram pages, personal brands, chhoti marketing agencies.",
+   "kya": "Instagram account chalane ke liye 13 skills: Reel ka script, caption, carousel, story, profile check aur hafte ka plan. Posting aap khud karte hain.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Chhote creators aur business owners ko content ka rhythm chahiye par agency ka kharch nahi uthana. Jaise ek bakery wali din mein 10 minute mein hafte ke Reels ke hooks, caption aur posting plan le sakti hai. Kuch nahi apne aap post hota: 'yes' aap hi bolte hain.",
+   "plat": [
+    "Claude Code",
     "Windows",
     "Mac",
     "Linux"
    ],
    "r": "med",
-   "rn": "Medium risk kyunki agent aapke computer ke asli software ko chala sakta hai (sawaal 2), aur hub ke CLIs community ne banaye hain, official page se bahar ke (sawaal 4). Pehle chhote test se dekhein.",
-   "t": "agent",
-   "type": "AI agent toolkit (command-line)",
+   "rn": "Medium risk kyunki 'ig-viral' doosre accounts ke chalte reels dhundta hai, jo Instagram ke rules ke saath takra sakta hai (sawaal 5). Baaki skills sirf text likhti hain aur kuch post nahi karti; project MIT license mein hai aur install github.com se hota hai.",
+   "t": "media",
+   "type": "Skills ka set (Claude ke liye) + chhote Python tools",
    "win": [
-    "`pip install cli-anything-hub`",
-    "`cli-hub install gimp`",
-    "`cli-hub launch gimp`",
-    "Agar CLI ko GIMP, Blender ya LibreOffice chahiye, to wo app alag se install karni padegi."
+    "Claude Code kholein aur ye 2 commands chalayein: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` phir `/plugin install instagram-agent`.",
+    "Phir `templates/voice.md` ko apni awaaz ke hisaab se bharein (README ke hisaab se 10 minute lagte hain)."
    ]
   },
-  "archived": "2026-12-06"
+  "archived": "2026-12-07"
  },
  "JuliusBrussee/caveman": {
   "EN": {
@@ -713,6 +819,73 @@
    ]
   },
   "archived": "2026-11-15"
+ },
+ "Nutlope/hallmark": {
+  "EN": {
+   "and": [
+    "It does not run on Android (it is a computer tool)."
+   ],
+   "bani": "Pages made by AI often look the same. Together AI built a design skill that picks themes and catches the usual design mistakes.",
+   "job": "Web designers, front-end developers, founders, freelancers.",
+   "kahan": "Landing pages, portfolios, startups, agencies.",
+   "kya": "It stops AI-made web pages from looking 'AI-made': it gives 50 themes and checks the page in a real browser.",
+   "need": "For people who get websites made by AI but want a unique look. For example, a cafe owner gets a landing page that does not look like a template.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. It installs with `npx` (npm, the main JavaScript package store). It installs globally, so you can use the `--agent` option to limit it to one tool.",
+   "type": "Design skill (for coding agents)",
+   "win": [
+    "In the terminal (the text window where you type commands): `npx skills add nutlope/hallmark -g`",
+    "To limit it to one agent only, see the `--agent` option in the README.",
+    "You need Node.js."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par ye nahi chalta (ye computer ka tool hai)."
+   ],
+   "bani": "AI se bane pages aksar ek jaise dikhte hain. Together AI ne ek design skill banayi jo themes chunti hai aur ghisi-piti design galtiyan pakadti hai.",
+   "job": "Web designers, front-end developers, founders, freelancers.",
+   "kahan": "Landing pages, portfolios, startups, agencies.",
+   "kya": "AI se bane web pages ko 'AI jaisa' dikhne se rokta hai: 50 themes deta hai aur page ko browser mein check karta hai.",
+   "lang": [
+    [
+     "CSS",
+     61.3
+    ],
+    [
+     "HTML",
+     24.0
+    ],
+    [
+     "JavaScript",
+     13.0
+    ],
+    [
+     "Other",
+     1.7
+    ]
+   ],
+   "need": "Un logon ke liye jo AI se website banwate hain par unique look chahte hain. Jaise ek cafe ka owner landing page banwata hai jo kisi template jaisa na lage.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Install `npx` se hota hai (npm). Ye global install karta hai, isliye `--agent` option se ek hi tool tak limit kar sakte hain.",
+   "t": "media",
+   "type": "Design skill (coding agents ke liye)",
+   "win": [
+    "Terminal mein: `npx skills add nutlope/hallmark -g`",
+    "Ek hi agent tak limit karna ho to README ka `--agent` option dekhein.",
+    "Node.js chahiye."
+   ]
+  },
+  "archived": "2026-12-07"
  },
  "QwenLM/qwen-code": {
   "EN": {
@@ -1356,75 +1529,6 @@
   },
   "archived": "2026-12-05"
  },
- "andrewyng/openworker": {
-  "EN": {
-   "and": [
-    "Please see the official README: the README does not mention an Android app"
-   ],
-   "bani": "Going from a request to a brief or a reviewed pull request takes time. OpenWorker runs on your machine, uses your own model key or local Ollama, and you decide which actions need approval.",
-   "job": "developers, AI engineers, founders, freelancers, automation builders",
-   "kahan": "Software teams, agencies, research offices",
-   "kya": "OpenWorker is a desktop app for research, writing and code review, plus an SDK for building your own agent apps.",
-   "need": "If you want an AI coworker that works with your files and tools, try it. Example: a freelancer can have a client folder organized. The README says the Windows build is not code-signed yet.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Web app"
-   ],
-   "rn": "Medium risk because the Windows installer is not signed yet (question 4) and the app can reach your files and tools (question 2); the README describes approval controls.",
-   "type": "AI desktop assistant + agent SDK",
-   "win": [
-    "Download the installer from the official site: https://download.openworker.com/windows",
-    "For the SDK: `npm install @openworkerai/harness-sdk`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android app ka zikr README mein nahi hai"
-   ],
-   "bani": "Roz ke kaam mein request se brief ya reviewed pull request tak jaane mein time lagta hai. OpenWorker aapki machine par chalta hai, apni model key ya local Ollama leta hai, aur har action ki permission aap set karte hain.",
-   "job": "developers, AI engineers, founders, freelancers, automation builders",
-   "kahan": "Software teams, agencies, research offices",
-   "kya": "OpenWorker ek desktop app hai jo research, writing aur code review jaise kaam karta hai, aur ek SDK bhi deta hai.",
-   "lang": [
-    [
-     "Python",
-     30.9
-    ],
-    [
-     "Rust",
-     24.5
-    ],
-    [
-     "TypeScript",
-     22.8
-    ],
-    [
-     "JavaScript",
-     18.2
-    ],
-    [
-     "Other",
-     3.6
-    ]
-   ],
-   "need": "Agar aap ek AI coworker chahte hain jo files aur tools ke saath kaam kare, to try karein. Example: ek freelancer client ke liye folder organize karwa sakta hai. README ke hisaab se Windows build abhi code-signed nahi hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Web app"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki Windows installer abhi unsigned hai (sawaal 4) aur app aapki files aur tools tak pahunch sakta hai (sawaal 2); permission control README mein bataya gaya hai.",
-   "t": "agent",
-   "type": "AI desktop assistant + agent SDK",
-   "win": [
-    "Official site se installer download karein: https://download.openworker.com/windows",
-    "SDK ke liye: `npm install @openworkerai/harness-sdk`"
-   ]
-  },
-  "archived": "2026-12-06"
- },
  "anthropics/claude-quickstarts": {
   "EN": {
    "and": [
@@ -1756,6 +1860,120 @@
   },
   "archived": "2026-11-16"
  },
+ "cloudflare/security-audit-skill": {
+  "EN": {
+   "and": [
+    "It does not run on Android (it is a computer tool)."
+   ],
+   "bani": "Cloudflare's team saw that one agent alone misses things when it checks code. They built a skill where different agents do different jobs and check each other's work again.",
+   "job": "Developers, security engineers, AI automation learners.",
+   "kahan": "Software companies, security teams, open source projects.",
+   "kya": "This skill teaches the agent to check code security in 6 steps: first understand the code, then look for weak spots, then test each weak spot again, and finally write a report.",
+   "need": "For people who want to find a vulnerability (a weak spot in code that someone could misuse) in their own code. For example, you built a small app and want it checked before launch.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because this skill lets the agent read your whole code folder and run work on it (question 2). It is made for defence, but run it only on your own code.",
+   "type": "A skill (a ready-made instruction pack) that turns an AI coding agent into a security checker",
+   "win": [
+    "You need Node.js. In the terminal (the text window where you type commands) of your project folder, run:",
+    "`npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`",
+    "For the whole computer: add `--global` at the end of the same command."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi chalta (ye computer ka tool hai)."
+   ],
+   "bani": "Cloudflare ki team ne dekha ki ek agent akela code check kare to cheezein chhoot jati hain. Unhone ek skill banayi jisme alag-alag agents alag kaam karte hain aur ek doosre ki baat dobara check karte hain.",
+   "job": "Developers, security engineers, AI automation learners.",
+   "kahan": "Software companies, security teams, open source projects.",
+   "kya": "Ye skill agent ko 6 steps mein code ki security check karna sikhati hai: pehle code samajhna, phir kamiyan dhoondhna, phir har kami ko dobara test karna, aur end mein report banana.",
+   "lang": [
+    [
+     "Other",
+     100
+    ]
+   ],
+   "need": "Un logon ke liye jo apne code mein security vulnerability (code ki kami jise koi galat use kar sake) dhoondhna chahte hain. Jaise aapne ek chhota app banaya aur launch se pehle check karwana hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye skill agent ko aapke poore code folder ko padhne aur kaam chalane deti hai (sawaal 2). Ye defence ke liye bani hai, lekin sirf apne code par chalayein.",
+   "t": "sec",
+   "type": "Skill (ready-made instruction pack) jo AI coding agent ko security checker banata hai",
+   "win": [
+    "Node.js chahiye. Apne project folder ke terminal mein chalayein:",
+    "`npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`",
+    "Poore computer ke liye: ussi command ke end mein `--global` jodein."
+   ]
+  },
+  "archived": "2026-12-07"
+ },
+ "cursor/plugins": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "It gives Cursor's AI agents ready-made workflows in one place, so teams do not have to write their own rules from nothing. Each plugin has its own manifest (a small settings file), which keeps installing them one by one simple.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, and freelancers who use Cursor for code review and CI (automatic testing).",
+   "kya": "A big folder of official plugins (add-ons) for Cursor, an AI code editor. Each plugin does one job, like reviewing code, showing docs as a canvas, or splitting a large task across many cloud agents.",
+   "need": "If you use AI in Cursor every day, repeating the same instructions gets tiring. Example: it is like having a spice box ready in the kitchen, so you do not run to the shop each time; here the review and testing steps are already prepared.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "rn": "Low risk because this is Cursor's own official repo and no install-from-internet script was seen (questions 1 to 5 all answered no). Still, check what permissions each plugin asks for before you install it.",
+   "type": "A set of official plugins for the Cursor editor",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Cursor mein AI agents ke paas ek hi jagah par ready workflows hon, isliye har team ko apne rules zero se nahi likhne padte. Har plugin ka apna manifest (chhoti settings file) hota hai, to alag alag install karna aasan rehta hai.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, freelancers jo Cursor mein code review aur CI (automatic testing) ka kaam karte hain.",
+   "kya": "Cursor (AI code editor) ke liye official plugins ka ek bada folder. Har plugin ek alag kaam karta hai, jaise code review, docs ko canvas mein dikhana, ya bade kaam ko kai cloud agents mein baantna.",
+   "lang": [
+    [
+     "TypeScript",
+     81.2
+    ],
+    [
+     "JavaScript",
+     11.2
+    ],
+    [
+     "Shell",
+     5.6
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aap Cursor mein roz AI se code likhwate hain, to har baar wahi instructions dohrana thaka deta hai. Example: jaise kitchen mein masala dabba ready ho to har baar dukaan nahi jana padta, waise yahan review aur testing ke steps pehle se taiyaar milte hain.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Cursor ki official repo hai aur install mein koi internet-script nahi dikhi (sawaal 1-5 sab no). Phir bhi har plugin ko kitni permission chahiye wo install se pehle check kar lein.",
+   "t": "agent",
+   "type": "Cursor editor ke official plugins ka collection",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-07"
+ },
  "debpalash/VoiceStudio": {
   "EN": {
    "and": [
@@ -1948,63 +2166,6 @@
    ]
   },
   "archived": "2026-11-10"
- },
- "elementalsouls/Claude-BugHunter": {
-  "EN": {
-   "and": [
-    "Does not run on a tablet; Claude Code runs on a computer."
-   ],
-   "bani": "Security researchers had to hunt for old reports and techniques every time. This bundle puts patterns from disclosed reports and reporting steps in one place.",
-   "job": "Security researchers, bug bounty hunters, authorized red-team testers.",
-   "kahan": "Cyber security teams, bug bounty platforms, penetration testing companies.",
-   "kya": "A bundle of 83 skills for Claude Code, made to help with bug hunting and red-team work (authorized security testing).",
-   "need": "For example, in an authorized bug bounty program a tester must write a report; the skills remind them of the format and steps.",
-   "plat": [
-    "Claude Code"
-   ],
-   "rn": "High risk because it is a bundle of hacking and exploit related tools (question 1). Test only systems where you have written permission.",
-   "type": "Claude Code skill bundle (security testing)",
-   "win": [
-    "Run in Claude Code: `/plugin marketplace add elementalsouls/Claude-BugHunter`",
-    "`/plugin install claude-bughunter@elementalsouls`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Tablet par nahi chalta; Claude Code computer par chalta hai."
-   ],
-   "bani": "Security researchers ko har baar purani reports aur techniques dhundhni padti thi. Is bundle mein disclosed reports ke patterns aur reporting ke steps ek jagah diye gaye hain.",
-   "job": "Security researchers, bug bounty hunters, authorized red-team testers.",
-   "kahan": "Cyber security teams, bug bounty platforms, penetration testing companies.",
-   "kya": "Claude Code ke liye 83 skills ka bundle jo bug hunting aur red-team (authorized security testing) kaam mein madad ke liye bana hai.",
-   "lang": [
-    [
-     "Python",
-     88.7
-    ],
-    [
-     "PowerShell",
-     5.7
-    ],
-    [
-     "Shell",
-     5.7
-    ]
-   ],
-   "need": "Jaise ek authorized bug bounty program mein tester ko report likhni hai; skills uska format aur steps yaad dilate hain.",
-   "plat": [
-    "Claude Code"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki ye hacking/exploit se jude tools ka bundle hai (sawaal 1). Sirf wahi systems test karein jinki likhit permission aapke paas ho.",
-   "t": "sec",
-   "type": "Claude Code skill bundle (security testing)",
-   "win": [
-    "Claude Code mein chalayein: `/plugin marketplace add elementalsouls/Claude-BugHunter`",
-    "`/plugin install claude-bughunter@elementalsouls`"
-   ]
-  },
-  "archived": "2026-12-06"
  },
  "firecrawl/firecrawl": {
   "EN": {
@@ -2285,6 +2446,73 @@
    ]
   },
   "archived": "2026-11-17"
+ },
+ "ggml-org/llama.cpp": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Running models used to need heavy software. llama.cpp made simple C/C++ code that works on modest hardware and offers both a server and a library.",
+   "job": "developers, AI engineers, researchers, AI learners",
+   "kahan": "Local AI apps, edge devices, research labs and hobbyists.",
+   "kya": "An engine written in C/C++ that runs AI language models on your own computer.",
+   "need": "Many other local AI apps run on it inside. Like a car engine: you do not see it, but everything depends on it.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. It is a well-known open-source engine and none of risk questions 1 to 5 apply. Take binaries only from the official Releases.",
+   "type": "Inference engine (C/C++)",
+   "win": [
+    "The README shows a Winget badge. See the official README for install options."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Models chalane ke liye bhaari software lagta tha. llama.cpp ne simple C/C++ code banaya jo kam resources par chalta hai aur server tatha library dono deta hai.",
+   "job": "developers, AI engineers, researchers, AI learners",
+   "kahan": "Local AI apps, edge devices, research labs, hobbyists.",
+   "kya": "C/C++ mein likha engine jo AI language models ko aapke apne computer par chalata hai.",
+   "lang": [
+    [
+     "C++",
+     27.2
+    ],
+    [
+     "TypeScript",
+     21.2
+    ],
+    [
+     "Svelte",
+     17.7
+    ],
+    [
+     "C",
+     13.2
+    ],
+    [
+     "Other",
+     20.7
+    ]
+   ],
+   "need": "Kai doosre local AI apps andar se isi par chalte hain. Jaise gaadi ka engine: dikhta nahi, par sab kuch usi se chalta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye ek jaana-maana open-source engine hai aur sawaal 1 se 5 mein se kuch lagu nahi hota. Binary sirf official Releases se lein.",
+   "t": "infra",
+   "type": "Inference engine (C/C++)",
+   "win": [
+    "README mein Winget ka badge hai. Install options ke liye official README dekhein."
+   ]
+  },
+  "archived": "2026-12-07"
  },
  "google-deepmind/mujoco": {
   "EN": {
@@ -2923,6 +3151,61 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "milind-soni/OpenMausBot": {
+  "EN": {
+   "and": [
+    "Please see the official README."
+   ],
+   "bani": "Running many AI agents and watching their work is hard. This project built a chat app where all bots sit in one sidebar and ask you to approve before they act. It is an independent project inspired by Grok Bot.",
+   "job": "Freelancers, founders, people learning AI automation, power users.",
+   "kahan": "Productivity, small business, research, content teams.",
+   "kya": "An open-source app where every bot is a real agent (Claude or Codex, running on your computer). Each bot has its own name, model, cloud computer and connected apps. You talk to them like contacts.",
+   "need": "If you want AI to do many jobs, it is easier to manage all bots in one place. For example, a freelancer has one bot write emails, another do research, and approves only the important actions.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Ubuntu"
+   ],
+   "rn": "Medium risk because the bots can get control of your connected apps and accounts (question 2). The README itself says the project has no crypto token and that coins using its name are fake. Keep approval for important actions turned ON.",
+   "type": "Desktop chat app (your team of AI bots, like a chat)",
+   "win": [
+    "Please see the official README (the installer is downloaded from GitHub releases)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein."
+   ],
+   "bani": "Alag alag AI agents ko chalana aur unka kaam dekhna mushkil hai. Is project ne ek chat app banayi jahan sab bots ek sidebar mein hote hain aur kaam karne se pehle aapse approval maangte hain. Ye Grok Bot se inspired ek independent project hai.",
+   "job": "Freelancers, founders, AI automation learners, power users.",
+   "kahan": "Productivity, small business, research, content teams.",
+   "kya": "Ek open-source app jisme har bot ek asli agent hota hai (Claude ya Codex, aapke computer par chalta hai). Har bot ka apna naam, model, cloud computer aur jude hue apps hote hain. Aap unse contacts ki tarah baat karte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     91
+    ],
+    [
+     "JavaScript",
+     9
+    ]
+   ],
+   "need": "Agar aap kai kaam AI se karwana chahte hain, to ek jagah se sab bots sambhalna aasaan hota hai. Jaise ek freelancer ek bot se emails, doosre se research karwata hai aur sirf zaroori kaam approve karta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Ubuntu"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki bots ko aapke connected apps aur accounts ka control mil sakta hai (sawaal 2). README khud kehta hai ki is project ka koi crypto token nahi hai; us naam ke coins fake hain. Zaroori kaam ke approval ko ON rakhein.",
+   "t": "agent",
+   "type": "Desktop chat app (aapki AI bots ki team, chat ki tarah)",
+   "win": [
+    "Official README dekhein (installer GitHub releases se download hota hai)."
+   ]
+  },
+  "archived": "2026-12-07"
  },
  "n8n-io/nod": {
   "EN": {
@@ -3934,6 +4217,73 @@
   },
   "archived": "2026-11-15"
  },
+ "thedotmack/claude-mem": {
+  "EN": {
+   "and": [
+    "It does not run on Android (it is a computer tool)."
+   ],
+   "bani": "Coding agents forget the earlier context in every new session. This developer built a memory system that notes what the agent did, makes a summary, and gives it back next time.",
+   "job": "Developers, AI power users, freelancers, people learning AI automation.",
+   "kahan": "Long coding projects, software teams, personal AI assistants.",
+   "kya": "It remembers the work from older coding agent sessions, so you do not have to explain everything to the agent again the next day.",
+   "need": "For people who use AI on the same project every day. For example, yesterday you taught the agent your project rules, and today it remembers them by itself.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because it watches and saves every tool use of the agent, so it gets a lot of your work data (question 2). The setup also asks you to sign in with email and starts a 30 day free trial. The README (the project's main guide page) shows how to skip the sign in.",
+   "type": "Memory plugin (for coding agents)",
+   "win": [
+    "In the terminal (the text window where you type commands), from your project: `npx claude-mem install`",
+    "To skip sign in, see the `--provider` flag in the README.",
+    "Restart your agent after installing."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par ye nahi chalta (ye computer ka tool hai)."
+   ],
+   "bani": "Coding agents har nayi session mein pichla context bhool jate hain. Is developer ne ek memory system banaya jo agent ke kaam ko note karke summary bana deta hai aur agle baar wapas deta hai.",
+   "job": "Developers, AI power users, freelancers, AI automation learners.",
+   "kahan": "Lambe coding projects, software teams, personal AI assistants.",
+   "kya": "Coding agent ki purani sessions ka kaam yaad rakhta hai, taaki agle din agent ko sab phir se na batana pade.",
+   "lang": [
+    [
+     "TypeScript",
+     86.7
+    ],
+    [
+     "Python",
+     8.7
+    ],
+    [
+     "JavaScript",
+     3.4
+    ],
+    [
+     "Other",
+     1.2
+    ]
+   ],
+   "need": "Un logon ke liye jo ek hi project par roz AI se kaam karte hain. Jaise kal aapne agent ko project ke rules samjhaye the, aur aaj wo apne aap yaad rakhta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye agent ke har tool use ko dekhta aur save karta hai, isliye isko aapke kaam ka kaafi data milta hai (sawaal 2). Setup mein email se sign in aur 30 din ka free trial bhi aata hai. Sign in skip karne ka option README mein hai.",
+   "t": "agent",
+   "type": "Memory plugin (coding agents ke liye)",
+   "win": [
+    "Terminal mein project se: `npx claude-mem install`",
+    "Sign in skip karna ho to README ke `--provider` flag dekhein.",
+    "Install ke baad agent restart karein."
+   ]
+  },
+  "archived": "2026-12-07"
+ },
  "tokio-rs/topcoat": {
   "EN": {
    "and": [
@@ -3998,59 +4348,6 @@
    ]
   },
   "archived": "2026-11-12"
- },
- "tradermonty/claude-trading-skills": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Most investors have little time. This project gives ready workflows that build a disciplined process. It does not give buy/sell signals.",
-   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
-   "kahan": "Personal investing, finance learners, hobby traders.",
-   "kya": "A set of Claude skills that helps investors with market review, risk checks, trade plans and journaling.",
-   "need": "To give structure to your investing habit. Example: a daily market summary and a portfolio risk check in one flow.",
-   "plat": [
-    "Claude Code",
-    "Claude.ai"
-   ],
-   "rn": "Medium risk because it relates to money decisions (you can lose money; this is not financial advice) and some skills need API keys (access passwords) (question 2).",
-   "type": "Claude Skills for investing",
-   "win": [
-    "Please see the official README: download a `.skill` file from the release and upload it in Claude"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Zyada tar investors ke paas time kam hota hai. Is project mein ready workflows hain jo ek disciplined process banate hain. Ye buy/sell signal nahi deta.",
-   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
-   "kahan": "Personal investing, finance learners, hobby traders.",
-   "kya": "Claude ke liye skills ka set jo investors ko market review, risk check, trade plan aur journal banane mein madad karta hai.",
-   "lang": [
-    [
-     "Python",
-     99.1
-    ],
-    [
-     "Other",
-     0.9
-    ]
-   ],
-   "need": "Investing ki aadat ko structure dene ke liye. Example: roz subah market ka summary aur apne portfolio ka risk check ek hi flow mein.",
-   "plat": [
-    "Claude Code",
-    "Claude.ai"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye financial decisions se juda hai (loss ho sakta hai, ye financial advice nahi hai) aur kuch skills ke liye API keys chahiye (sawaal 2).",
-   "t": "agent",
-   "type": "Claude Skills for investing",
-   "win": [
-    "Official README dekhein: release se `.skill` file download karke Claude mein upload karein"
-   ]
-  },
-  "archived": "2026-12-05"
  },
  "vercel-labs/agent-browser": {
   "EN": {
@@ -4254,6 +4551,67 @@
    ]
   },
   "archived": "2026-11-20"
+ },
+ "yc-software/qm": {
+  "EN": {
+   "and": [
+    "No Android app; use it through the web or Slack."
+   ],
+   "bani": "Most agents are built as one person's assistant, which gets messy for teams. In QM each person and each room has its own memory, files and sandbox.",
+   "job": "developers, DevOps, automation builders, founders, small business owners",
+   "kahan": "Startups, agencies, internal tools and support teams.",
+   "kya": "A multiplayer agent harness for teams that works in Slack and on the web, inside your own cloud.",
+   "need": "A team can ask the agent for work in a channel and it keeps running on schedule, like a shared office assistant that sends reports overnight.",
+   "plat": [
+    "Web app",
+    "Slack",
+    "Linux"
+   ],
+   "rn": "Medium risk because it gives always-on agents access to your models, keys and team data (question 2). Running it in your own cloud keeps control with you, but you must look after the setup.",
+   "type": "Team agent platform",
+   "win": [
+    "It is not a direct computer install; deploy it on hosts such as DigitalOcean, E2B or Render as the README says.",
+    "Or tell your coding agent: `Let's deploy https://github.com/yc-software/qm`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par app nahi; web ya Slack se use karein."
+   ],
+   "bani": "Zyada tar agents ek person ke personal assistant jaise bane hote hain, team ke liye mushkil. QM mein har person aur har room ka apna memory, files aur sandbox hota hai.",
+   "job": "developers, DevOps, automation builders, founders, small business owners",
+   "kahan": "Startups, agencies, internal tools, support teams.",
+   "kya": "Teams ke liye multiplayer agent harness, jo Slack aur web par chalta hai aur aapki apni cloud mein.",
+   "lang": [
+    [
+     "TypeScript",
+     89.6
+    ],
+    [
+     "Swift",
+     4.8
+    ],
+    [
+     "Other",
+     5.6
+    ]
+   ],
+   "need": "Team channel mein agent se kaam maang sakti hai aur wo schedule par chalta rehta hai, jaise shared office assistant jo raat ko bhi reports bhejta rahe.",
+   "plat": [
+    "Web app",
+    "Slack",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye hamesha chalne wale agents ko aapke models, keys aur team ke data tak access deta hai (sawaal 2). Apni cloud mein chalane se control aapke paas rehta hai, par setup sambhalna padta hai.",
+   "t": "agent",
+   "type": "Team agent platform",
+   "win": [
+    "Computer par seedha install nahi; README ke hisaab se DigitalOcean, E2B ya Render jaise hosts par deploy karein.",
+    "Ya apne coding agent se kahein: `Let's deploy https://github.com/yc-software/qm`"
+   ]
+  },
+  "archived": "2026-12-07"
  },
  "zed-industries/zed": {
   "EN": {

@@ -182,6 +182,77 @@
   },
   "archived": "2026-12-06"
  },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "EN": {
+   "and": [
+    "Please see the official README: this tool runs with Node.js and Chrome on a computer, and the README gives no direct install steps for an Android tablet."
+   ],
+   "bani": "An AI agent could write code but could not see how a website really behaves in a browser. The Chrome team at Google opened Chrome DevTools (the developer panel inside the browser) to agents, so they can find errors and slow parts by themselves.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Web agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Gives your AI coding agent the power to run and inspect a real Chrome browser: open pages, click, take screenshots and measure speed.",
+   "need": "Before this, you had to open the browser, hunt for the bug and paste screenshots to the agent. Now the agent opens the page, reads console errors (messages the browser prints when something breaks) and records a performance trace (a record of speed). Example: your shop website feels slow, so you tell the agent 'check the speed' and it tests in Chrome and tells you which image is too heavy.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the agent can see and change everything inside your browser (question 2). The README itself says not to share sensitive or personal information. Google also collects usage statistics by default (turn off with `--no-usage-statistics`).",
+   "type": "MCP server + CLI (an add-on that lets a coding agent use Chrome)",
+   "win": [
+    "Install Node.js (LTS version) and Chrome.",
+    "In Claude Code run: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` then `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "For other agents, see the Client Configurations Guide in the official README."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye tool computer par Node.js aur Chrome ke saath chalta hai, Android tablet par seedha install ka tareeka README mein nahi diya gaya."
+   ],
+   "bani": "AI agent code to likh leta tha, lekin ye nahi dekh pata tha ki website browser mein asal mein kaisi chal rahi hai. Google ki Chrome team ne Chrome DevTools (browser ke andar ka developer panel) ko agent ke liye khol diya, taaki wo khud errors aur slow parts dekh sake.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Website banane wali agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Aapke AI coding agent ko ek asli Chrome browser chalane aur check karne ki power deta hai: page kholna, click karna, screenshot lena, speed measure karna.",
+   "lang": [
+    [
+     "TypeScript",
+     93.2
+    ],
+    [
+     "JavaScript",
+     5.8
+    ],
+    [
+     "Other",
+     1.0
+    ]
+   ],
+   "need": "Bina iske aapko khud browser kholkar bug dhoondhna padta tha aur agent ko screenshot copy-paste karna padta tha. Ab agent khud page kholta hai, console ke errors padhta hai aur performance trace (speed ka record) banata hai. Example: aapki dukaan ki website slow hai, to agent ko bolein 'speed check karo' aur wo Chrome mein khud test karke batayega kaunsi image bhaari hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke browser ke andar ka sab kuch dekh aur badal sakta hai (sawaal 2). README khud kehta hai ki sensitive ya personal info share na karein. Google default mein usage statistics bhi collect karta hai (band karne ke liye `--no-usage-statistics`).",
+   "t": "agent",
+   "type": "MCP server + CLI (add-on jo coding agent ko Chrome chalane deta hai)",
+   "win": [
+    "Node.js (LTS version) aur Chrome install karein.",
+    "Claude Code mein: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` phir `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "Dusre agents ke liye official README ka Client Configurations Guide dekhein."
+   ]
+  },
+  "archived": "2026-12-08"
+ },
  "D4Vinci/Scrapling": {
   "EN": {
    "and": [
@@ -1528,6 +1599,75 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "andrewyng/openworker": {
+  "EN": {
+   "and": [
+    "Please see the official README: the README does not mention an Android app"
+   ],
+   "bani": "Going from a request to a brief or a reviewed pull request takes time. OpenWorker runs on your machine, uses your own model key or local Ollama, and you decide which actions need approval.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker is a desktop app for research, writing and code review, plus an SDK for building your own agent apps.",
+   "need": "If you want an AI coworker that works with your files and tools, try it. Example: a freelancer can have a client folder organized. The README says the Windows build is not code-signed yet.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "rn": "Medium risk because the Windows installer is not signed yet (question 4) and the app can reach your files and tools (question 2); the README describes approval controls.",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Download the installer from the official site: https://download.openworker.com/windows",
+    "For the SDK: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android app ka zikr README mein nahi hai"
+   ],
+   "bani": "Roz ke kaam mein request se brief ya reviewed pull request tak jaane mein time lagta hai. OpenWorker aapki machine par chalta hai, apni model key ya local Ollama leta hai, aur har action ki permission aap set karte hain.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker ek desktop app hai jo research, writing aur code review jaise kaam karta hai, aur ek SDK bhi deta hai.",
+   "lang": [
+    [
+     "Python",
+     30.9
+    ],
+    [
+     "Rust",
+     24.5
+    ],
+    [
+     "TypeScript",
+     22.8
+    ],
+    [
+     "JavaScript",
+     18.2
+    ],
+    [
+     "Other",
+     3.6
+    ]
+   ],
+   "need": "Agar aap ek AI coworker chahte hain jo files aur tools ke saath kaam kare, to try karein. Example: ek freelancer client ke liye folder organize karwa sakta hai. README ke hisaab se Windows build abhi code-signed nahi hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki Windows installer abhi unsigned hai (sawaal 4) aur app aapki files aur tools tak pahunch sakta hai (sawaal 2); permission control README mein bataya gaya hai.",
+   "t": "agent",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Official site se installer download karein: https://download.openworker.com/windows",
+    "SDK ke liye: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "archived": "2026-12-08"
  },
  "anthropics/claude-quickstarts": {
   "EN": {

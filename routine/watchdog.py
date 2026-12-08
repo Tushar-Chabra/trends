@@ -14,6 +14,7 @@ import sys
 OPEN = '<script type="application/json" id="radar-data">'
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+LATE_HOUR = 12
 
 
 def page_day(path):
@@ -33,9 +34,10 @@ def page_day(path):
 
 
 def decide(page, data, today):
-    if page == today:
+    # ISO dates compare as text; a page already on a newer day is fine too.
+    if page != "unreadable" and page >= today:
         return "OK"
-    if data == today:
+    if data != "unreadable" and data >= today:
         return "PULL"
     return "ALERT"
 
@@ -49,6 +51,11 @@ def main(argv):
     if len(args) != 2:
         print("usage: watchdog.py <main index.html> <data index.html>", file=sys.stderr)
         return 2
+    # The first check is 13:17 India time. A run before LATE_HOUR is yesterday's check that GitHub
+    # started hours late (seen 6 + 7 Dec: the 22:17 check ran at 00:23 and 02:32). Today's data is not
+    # due yet then, so it checks yesterday's day instead of raising a false alarm.
+    if now.hour < LATE_HOUR:
+        now = (now - dt.timedelta(days=1)).replace(hour=23, minute=59)
     today = now.date().isoformat()
     page, data = page_day(args[0]), page_day(args[1])
     print(f"PAGE_DAY={page}")

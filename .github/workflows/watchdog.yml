@@ -4,6 +4,8 @@ name: Watchdog
 # Page old but today's data is there: starts "Pull daily data" again.
 # Today's data missing (or the page is still old from 16:17 on): opens one issue assigned to the owner
 # (GitHub's phone app notifies assignments). A good check closes that issue again.
+# GitHub may start a check hours late; one that starts after midnight (before 12:00 India time)
+# checks the day before, so it never raises a false alarm for a day whose data is not due yet.
 on:
   schedule:
     - cron: "47 7 * * *"

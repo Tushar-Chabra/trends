@@ -182,77 +182,6 @@
   },
   "archived": "2026-12-06"
  },
- "ChromeDevTools/chrome-devtools-mcp": {
-  "EN": {
-   "and": [
-    "Please see the official README: this tool runs with Node.js and Chrome on a computer, and the README gives no direct install steps for an Android tablet."
-   ],
-   "bani": "An AI agent could write code but could not see how a website really behaves in a browser. The Chrome team at Google opened Chrome DevTools (the developer panel inside the browser) to agents, so they can find errors and slow parts by themselves.",
-   "job": "Web developers, Claude Code users, QA testers, freelancers",
-   "kahan": "Web agencies, online shops (e-commerce), startups, testing teams.",
-   "kya": "Gives your AI coding agent the power to run and inspect a real Chrome browser: open pages, click, take screenshots and measure speed.",
-   "need": "Before this, you had to open the browser, hunt for the bug and paste screenshots to the agent. Now the agent opens the page, reads console errors (messages the browser prints when something breaks) and records a performance trace (a record of speed). Example: your shop website feels slow, so you tell the agent 'check the speed' and it tests in Chrome and tells you which image is too heavy.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "VS Code (Copilot)",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because the agent can see and change everything inside your browser (question 2). The README itself says not to share sensitive or personal information. Google also collects usage statistics by default (turn off with `--no-usage-statistics`).",
-   "type": "MCP server + CLI (an add-on that lets a coding agent use Chrome)",
-   "win": [
-    "Install Node.js (LTS version) and Chrome.",
-    "In Claude Code run: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` then `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
-    "For other agents, see the Client Configurations Guide in the official README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: ye tool computer par Node.js aur Chrome ke saath chalta hai, Android tablet par seedha install ka tareeka README mein nahi diya gaya."
-   ],
-   "bani": "AI agent code to likh leta tha, lekin ye nahi dekh pata tha ki website browser mein asal mein kaisi chal rahi hai. Google ki Chrome team ne Chrome DevTools (browser ke andar ka developer panel) ko agent ke liye khol diya, taaki wo khud errors aur slow parts dekh sake.",
-   "job": "Web developers, Claude Code users, QA testers, freelancers",
-   "kahan": "Website banane wali agencies, online shops (e-commerce), startups, testing teams.",
-   "kya": "Aapke AI coding agent ko ek asli Chrome browser chalane aur check karne ki power deta hai: page kholna, click karna, screenshot lena, speed measure karna.",
-   "lang": [
-    [
-     "TypeScript",
-     93.2
-    ],
-    [
-     "JavaScript",
-     5.8
-    ],
-    [
-     "Other",
-     1.0
-    ]
-   ],
-   "need": "Bina iske aapko khud browser kholkar bug dhoondhna padta tha aur agent ko screenshot copy-paste karna padta tha. Ab agent khud page kholta hai, console ke errors padhta hai aur performance trace (speed ka record) banata hai. Example: aapki dukaan ki website slow hai, to agent ko bolein 'speed check karo' aur wo Chrome mein khud test karke batayega kaunsi image bhaari hai.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "VS Code (Copilot)",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki agent aapke browser ke andar ka sab kuch dekh aur badal sakta hai (sawaal 2). README khud kehta hai ki sensitive ya personal info share na karein. Google default mein usage statistics bhi collect karta hai (band karne ke liye `--no-usage-statistics`).",
-   "t": "agent",
-   "type": "MCP server + CLI (add-on jo coding agent ko Chrome chalane deta hai)",
-   "win": [
-    "Node.js (LTS version) aur Chrome install karein.",
-    "Claude Code mein: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` phir `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
-    "Dusre agents ke liye official README ka Client Configurations Guide dekhein."
-   ]
-  },
-  "archived": "2026-12-08"
- },
  "D4Vinci/Scrapling": {
   "EN": {
    "and": [
@@ -625,6 +554,73 @@
   },
   "archived": "2026-12-07"
  },
+ "Infisical/infisical": {
+  "EN": {
+   "and": [
+    "A server does not run on a phone. Open Infisical Cloud or your own hosted server in a browser (see the README)."
+   ],
+   "bani": "Teams often paste passwords into code or chat, which can leak them. Infisical built one dashboard where secrets keep versions, rotation (swapping old keys for new ones) and leak protection.",
+   "job": "developers, DevOps, security researchers, founders, small business owners",
+   "kahan": "Software companies, startups, cloud and DevOps teams that also need to give AI agents limited access.",
+   "kya": "An open-source platform that keeps app secrets (passwords, API keys), certificates and AI agent access in one place.",
+   "need": "If your team has separate passwords for testing and for the live site, they are hard to track. Think of a shop with many locks: this keeps every key in one locker and shows who opened what.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "rn": "Medium risk because it stores your passwords and keys (secrets), so a wrong setup could leak them (question 2). If you host it yourself, keeping the server safe is your job.",
+   "type": "Secrets manager (a locker for keys)",
+   "win": [
+    "Install Git and Docker.",
+    "In Command Prompt run: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Phone par server nahi chalta. Infisical Cloud ya apna self-host server browser se kholein (README dekhein)."
+   ],
+   "bani": "Teams passwords ko code ya chat mein paste kar deti hain, jisse leak ka darr rehta hai. Infisical ne ek dashboard banaya jahan secrets versions, rotation (purani key badalna) aur leak se bachav ke saath rehte hain.",
+   "job": "developers, DevOps, security researchers, founders, small business owners",
+   "kahan": "Software companies, startups, cloud aur DevOps teams, jahan AI agents ko bhi limited access dena hota hai.",
+   "kya": "Open-source platform jahan app ke secrets (passwords, API keys), certificates aur AI agents ki access ek jagah manage hoti hai.",
+   "lang": [
+    [
+     "TypeScript",
+     74.0
+    ],
+    [
+     "MDX",
+     19.0
+    ],
+    [
+     "Go",
+     6.2
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Agar team ke paas testing aur live site ke alag passwords hain, to unhe yaad rakhna mushkil hai. Jaise dukaan mein kai taale hon: ye sab chaabiyan ek locker mein rakhta hai aur batata hai kisne kaunsi kholi.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye aapke passwords aur keys (secrets) sambhalta hai, isliye galat setup se leak ho sakte hain (sawaal 2). Self-host karein to server ki security aapki responsibility hai.",
+   "t": "infra",
+   "type": "Secrets manager (chaabi ka locker)",
+   "win": [
+    "Git aur Docker install karein.",
+    "Command Prompt mein: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
+   ]
+  },
+  "archived": "2026-12-09"
+ },
  "Jakeschincariol/instagram-agent-skill": {
   "EN": {
    "and": [
@@ -890,6 +886,75 @@
    ]
   },
   "archived": "2026-11-15"
+ },
+ "Niko1221/Strata": {
+  "EN": {
+   "and": [
+    "Not for Android."
+   ],
+   "bani": "Setting up large models is hard and few people own a big GPU. Strata made packs sized for 12, 24 or 32 GiB graphics cards.",
+   "job": "AI learners, students, developers, content creators, small business owners",
+   "kahan": "Personal AI, coding help and image work on a home or office computer.",
+   "kya": "A one-click app that runs large AI models on your own computer: chat, code and images.",
+   "need": "If you want a private AI helper with no account, this works. A shop owner could ask questions about a customer list on their own computer instead of uploading it.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because on first start the app downloads an engine for your graphics card, and the README's terminal command runs a script from the internet (questions 3 and 4).",
+   "type": "Local AI app (installer)",
+   "win": [
+    "Get the Windows installer (.exe) from the official Releases page, install it and pick a model.",
+    "The terminal command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Bade models ka setup mushkil hota hai aur sabke paas bada GPU nahi hota. Strata ne packs banaye jo 12, 24 ya 32 GiB graphics card ke hisaab se aate hain.",
+   "job": "AI learners, students, developers, content creators, small business owners",
+   "kahan": "Personal AI, coding help aur image kaam ghar ya office ke computer par.",
+   "kya": "One-click app jo bade AI models aapke apne computer par chalata hai: chat, code aur images.",
+   "lang": [
+    [
+     "Python",
+     34.0
+    ],
+    [
+     "C++",
+     31.8
+    ],
+    [
+     "JavaScript",
+     14.0
+    ],
+    [
+     "TypeScript",
+     6.7
+    ],
+    [
+     "Other",
+     13.5
+    ]
+   ],
+   "need": "Agar aap bina account ke apna private AI helper chahte hain, to ye kaam aata hai. Jaise dukandar apni customer list upload karne ke bajay computer par hi us se sawaal poochta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki app pehli baar chalne par graphics card ke hisaab se engine download karti hai, aur README ki terminal command internet se script chalati hai (sawaal 3 aur 4).",
+   "t": "agent",
+   "type": "Local AI app (installer)",
+   "win": [
+    "Official Releases page se Windows installer (.exe) lein, install karein aur model chunein.",
+    "Terminal wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-09"
  },
  "Nutlope/hallmark": {
   "EN": {
@@ -1600,75 +1665,6 @@
   },
   "archived": "2026-12-05"
  },
- "andrewyng/openworker": {
-  "EN": {
-   "and": [
-    "Please see the official README: the README does not mention an Android app"
-   ],
-   "bani": "Going from a request to a brief or a reviewed pull request takes time. OpenWorker runs on your machine, uses your own model key or local Ollama, and you decide which actions need approval.",
-   "job": "developers, AI engineers, founders, freelancers, automation builders",
-   "kahan": "Software teams, agencies, research offices",
-   "kya": "OpenWorker is a desktop app for research, writing and code review, plus an SDK for building your own agent apps.",
-   "need": "If you want an AI coworker that works with your files and tools, try it. Example: a freelancer can have a client folder organized. The README says the Windows build is not code-signed yet.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Web app"
-   ],
-   "rn": "Medium risk because the Windows installer is not signed yet (question 4) and the app can reach your files and tools (question 2); the README describes approval controls.",
-   "type": "AI desktop assistant + agent SDK",
-   "win": [
-    "Download the installer from the official site: https://download.openworker.com/windows",
-    "For the SDK: `npm install @openworkerai/harness-sdk`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android app ka zikr README mein nahi hai"
-   ],
-   "bani": "Roz ke kaam mein request se brief ya reviewed pull request tak jaane mein time lagta hai. OpenWorker aapki machine par chalta hai, apni model key ya local Ollama leta hai, aur har action ki permission aap set karte hain.",
-   "job": "developers, AI engineers, founders, freelancers, automation builders",
-   "kahan": "Software teams, agencies, research offices",
-   "kya": "OpenWorker ek desktop app hai jo research, writing aur code review jaise kaam karta hai, aur ek SDK bhi deta hai.",
-   "lang": [
-    [
-     "Python",
-     30.9
-    ],
-    [
-     "Rust",
-     24.5
-    ],
-    [
-     "TypeScript",
-     22.8
-    ],
-    [
-     "JavaScript",
-     18.2
-    ],
-    [
-     "Other",
-     3.6
-    ]
-   ],
-   "need": "Agar aap ek AI coworker chahte hain jo files aur tools ke saath kaam kare, to try karein. Example: ek freelancer client ke liye folder organize karwa sakta hai. README ke hisaab se Windows build abhi code-signed nahi hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Web app"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki Windows installer abhi unsigned hai (sawaal 4) aur app aapki files aur tools tak pahunch sakta hai (sawaal 2); permission control README mein bataya gaya hai.",
-   "t": "agent",
-   "type": "AI desktop assistant + agent SDK",
-   "win": [
-    "Official site se installer download karein: https://download.openworker.com/windows",
-    "SDK ke liye: `npm install @openworkerai/harness-sdk`"
-   ]
-  },
-  "archived": "2026-12-08"
- },
  "anthropics/claude-quickstarts": {
   "EN": {
    "and": [
@@ -1999,6 +1995,61 @@
    ]
   },
   "archived": "2026-11-16"
+ },
+ "cathrynlavery/diagram-design": {
+  "EN": {
+   "and": [
+    "Please see the official README: the skill runs with an agent on a computer, and no separate phone or tablet steps are given."
+   ],
+   "bani": "Ask an AI for a diagram and you often get a plain Mermaid-style chart, drop shadows and clashing colors. This skill carries editorial-style rules, and you just ask the agent in plain words. You can also give your website link so it copies your colors and fonts.",
+   "job": "designers, content creators, developers, founders, marketers, teachers",
+   "kahan": "Product teams, blogs and newsletters, class and training slides, startup pitch decks.",
+   "kya": "It teaches an agent 51 kinds of diagrams. The result is one HTML plus SVG file in your own brand colors and fonts.",
+   "need": "A clean diagram for a slide or blog post usually costs a designer's time. Example: you must show a client your app plan (frontend, backend, database), and the agent gives you one file that opens in a browser with a double-click.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Agent Skills tools"
+   ],
+   "rn": "Low risk because it only makes diagram files and does not ask for control of your accounts or computer (all questions answered no). During brand setup the agent reads the website link you give, so give only a link you want it to read.",
+   "type": "Agent skill (an add-on that teaches an AI agent to draw diagrams)",
+   "win": [
+    "`npx skills add cathrynlavery/diagram-design`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: skill agent ke saath computer par chalti hai; phone ya tablet ke liye alag steps nahi diye gaye."
+   ],
+   "bani": "AI se diagram banwao to aksar Mermaid jaisa bhadda sa chart, shadows aur mismatched rang milte hain. Is skill mein editorial style ke rules hain, aur agent ko bas sadi bhasha mein bolna hota hai. Aap apni website ka link dekar uske rang aur fonts bhi le sakte hain.",
+   "job": "designers, content creators, developers, founders, marketers, teachers",
+   "kahan": "Product teams, blogs aur newsletters, training aur class slides, startup pitch decks.",
+   "kya": "Agent ko 51 tarah ke diagram banana sikhata hai. Result ek single HTML plus SVG file hoti hai jo aapke brand ke rang aur font mein dikhti hai.",
+   "lang": [
+    [
+     "HTML",
+     67.8
+    ],
+    [
+     "Python",
+     32.2
+    ]
+   ],
+   "need": "Presentation ya blog ke liye clean diagram banane mein designer ka time lagta hai. Example: aapko app ka architecture (frontend, backend, database) client ko dikhana hai, to agent se bolkar ek file mil jati hai jo double-click se browser mein khul jati hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Agent Skills wale tools"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye bas diagram file banane wala skill hai aur account ya poore computer ka control nahi maangta (sab sawaal no). Brand onboarding mein agent aapki website ka link padhta hai, to wahi link dein jo aapko dena ho.",
+   "t": "media",
+   "type": "Agent skill (add-on jo AI agent ko diagram banana sikhata hai)",
+   "win": [
+    "`npx skills add cathrynlavery/diagram-design`"
+   ]
+  },
+  "archived": "2026-12-09"
  },
  "cloudflare/security-audit-skill": {
   "EN": {
@@ -3093,6 +3144,85 @@
   },
   "archived": "2026-12-05"
  },
+ "kunkundi/crossdesk": {
+  "EN": {
+   "and": [
+    "Get the mobile client from the releases page or the README download section.",
+    "Enter the host's ID or LAN address and the password to connect."
+   ],
+   "bani": "Many remote desktop tools are heavy or closed. This project made a light app that connects with a 9-digit ID and a password, or directly by IP address on a local network. DeskHub shows many desktops in one place.",
+   "job": "IT support, DevOps, small business owners, freelancers, developers",
+   "kahan": "IT help desks, work from home, small offices, server rooms.",
+   "kya": "CrossDesk lets you see and control one computer from another computer, a phone or a browser, from far away.",
+   "need": "When you must reach a faraway PC. Example: from home you open a file on your office computer.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android",
+    "iOS",
+    "Web"
+   ],
+   "rn": "Medium risk because a remote tool gives control of the whole computer (question 2). Never share the connection password and download only from the official releases page.",
+   "type": "Remote desktop app (desktop, mobile, web)",
+   "win": [
+    "Download the Windows version from the official releases page.",
+    "Run the app on the computer you want to control and find its ID and password under Local Desktop.",
+    "On the other device, type the 9-digit ID and press Connect."
+   ]
+  },
+  "R": {
+   "and": [
+    "Releases page ya README ke download section se mobile client lein.",
+    "Host ka ID ya LAN address aur password daal kar connect karein."
+   ],
+   "bani": "Remote desktop tools aksar bhari ya band hote hain. Is project ne halka cross-platform app banaya jisme 9-digit ID aur password se connect hota hai, ya LAN par seedha IP se. Isme DeskHub bhi hai jisse kai desktops ek jagah dikhte hain.",
+   "job": "IT support, DevOps, small business owners, freelancers, developers",
+   "kahan": "IT help desk, ghar se kaam, chhote offices, server rooms.",
+   "kya": "CrossDesk se aap ek computer ko dusre computer, phone ya browser se door baithkar dekh aur control kar sakte hain.",
+   "lang": [
+    [
+     "C",
+     42.1
+    ],
+    [
+     "C++",
+     31.4
+    ],
+    [
+     "Java",
+     7.2
+    ],
+    [
+     "Python",
+     3.9
+    ],
+    [
+     "Other",
+     15.4
+    ]
+   ],
+   "need": "Jab office ya ghar ka PC door se chalana ho. Example: aap ghar se office ke computer ki file khol kar dekhna chahte hain.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android",
+    "iOS",
+    "Web"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki remote tool poore computer ka control deta hai (sawaal 2). Connection password kisi ko na dein aur sirf official releases se download karein.",
+   "t": "device",
+   "type": "Remote desktop app (desktop, mobile, web)",
+   "win": [
+    "Official releases page se Windows version download karein.",
+    "Jis computer ko control karna hai us par app chalayein, Local Desktop mein ID aur password dekhein.",
+    "Dusre device par 9-digit ID daal kar Connect dabayein."
+   ]
+  },
+  "archived": "2026-12-09"
+ },
  "louislam/uptime-kuma": {
   "EN": {
    "and": [
@@ -3163,6 +3293,57 @@
    ]
   },
   "archived": "2026-11-15"
+ },
+ "lukasz-madon/awesome-remote-job": {
+  "EN": {
+   "and": [
+    "Nothing to install; open the GitHub page in a phone or tablet browser.",
+    "Please see the official README"
+   ],
+   "bani": "People looking for remote work had to hunt for good websites in many places. This list gathers them in one spot and sorts them into sections like Job boards, Interviewing, Housing and Tools.",
+   "job": "students, freelancers, developers, content creators, small business owners",
+   "kahan": "IT companies, startups, freelance work and teams that work from different cities (called distributed teams).",
+   "kya": "A big list of useful links for working from home: job boards, articles, books, podcasts, tools and communities.",
+   "need": "If you want a job you can do from home, you can start here instead of searching every site yourself. Example: a student looking for a remote internship can open the Job boards and Interviewing sections.",
+   "plat": [
+    "Web (GitHub page)"
+   ],
+   "rn": "Low risk because it is only a list of links and nothing is installed. Still, check each outside website yourself before you trust it.",
+   "type": "Curated list (a collection of links)",
+   "win": [
+    "Nothing to install; open the GitHub page in a browser.",
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Kuch install nahi karna; GitHub page phone ya tablet ke browser mein kholein.",
+    "Official README dekhein"
+   ],
+   "bani": "Remote job dhundhne wale logon ko sahi websites alag-alag jagah milti thin. Is list mein sab ek jagah jama kiye gaye hain aur section-wise sajaye gaye hain, jaise Job boards, Interviewing, Housing aur Tools.",
+   "job": "students, freelancers, developers, content creators, small business owners",
+   "kahan": "IT companies, startups, freelance kaam aur wo teams jo distributed (alag-alag shehron mein) kaam karti hain.",
+   "kya": "Ghar se kaam (remote work) ke liye achhe links ki ek badi list: job boards, articles, books, podcasts, tools aur communities.",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100
+    ]
+   ],
+   "need": "Agar aap ghar se kaam dhundh rahe hain to har site khud search karne ki jagah yahan se shuru kar sakte hain. Jaise koi student remote internship dhundhta hai to Job boards aur Interviewing section kaam aate hain.",
+   "plat": [
+    "Web (GitHub page)"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh sirf links ki list hai aur kuch install nahi karna. Bas bahar ki websites kholte time har site ko khud check kar lein.",
+   "t": "life",
+   "type": "Curated list (links ka collection)",
+   "win": [
+    "Kuch install nahi karna; GitHub page browser mein kholein.",
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-09"
  },
  "max-sixty/worktrunk": {
   "EN": {
@@ -3466,73 +3647,6 @@
    ]
   },
   "archived": "2026-12-05"
- },
- "nodejs/node": {
-  "EN": {
-   "and": [
-    "Please see the official README."
-   ],
-   "bani": "JavaScript used to run only in browsers. Node.js made it run on servers and in tools.",
-   "job": "developers, automation builders, AI learners, freelancers",
-   "kahan": "Websites, APIs, startups, build tools.",
-   "kya": "Node.js is an engine that runs JavaScript outside the browser, on servers and computers.",
-   "need": "Many AI and automation tools run on Node.js. Example: n8n or npm packages need Node.js.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk. Download it only from the official website.",
-   "type": "JavaScript runtime",
-   "win": [
-    "Please see the official README (installer from nodejs.org)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein."
-   ],
-   "bani": "JavaScript pehle sirf browser mein chalti thi. Node.js ne use server aur tools ke liye chalane layak banaya.",
-   "job": "Developers, automation builders, AI learners, freelancers.",
-   "kahan": "Websites, APIs, startups, build tools.",
-   "kya": "Node.js JavaScript ko browser ke bahar server aur computer par chalane wala engine hai.",
-   "lang": [
-    [
-     "JavaScript",
-     57.6
-    ],
-    [
-     "C",
-     24.2
-    ],
-    [
-     "C++",
-     9.7
-    ],
-    [
-     "HTML",
-     3.7
-    ],
-    [
-     "Other",
-     4.8
-    ]
-   ],
-   "need": "Bahut saare AI aur automation tools Node.js par chalte hain. Example: n8n ya npm packages chalane ke liye Node.js chahiye.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk. Official website se download karein, kisi aur jagah se nahi.",
-   "t": "infra",
-   "type": "JavaScript runtime",
-   "win": [
-    "Official README dekhein (nodejs.org se installer)."
-   ]
-  },
-  "archived": "2026-11-14"
  },
  "nvm-sh/nvm": {
   "EN": {
@@ -4489,6 +4603,67 @@
   },
   "archived": "2026-11-12"
  },
+ "unslothai/unsloth": {
+  "EN": {
+   "and": [
+    "Not for Android."
+   ],
+   "bani": "Running and training models locally used to need many separate tools. Unsloth built one local interface that supports many model formats and families.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "AI research, startups and students trying models on their own laptop or GPU.",
+   "kya": "A desktop app where you can both run and train AI models (teach them new things).",
+   "need": "If you want to tune a small model on your own notes, this gives a click-based screen instead of code. Like pressing buttons in a spreadsheet rather than writing formulas.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the README offers an optional command that runs a script from the internet (question 3). The safer way is the app from the official download page.",
+   "type": "Local AI app (run and train)",
+   "win": [
+    "Download the Windows app (.exe) from the official page, or with Winget: `winget install --id UnslothAI.Unsloth -e`",
+    "The run-from-internet script command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Models ko local chalane aur train karne ke liye alag-alag tools lagte the. Unsloth ne ek local UI banayi jo kai model formats aur families ko support karti hai.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "AI research, startups, students jo apne laptop ya GPU par models try karte hain.",
+   "kya": "Desktop app jisme aap AI models chala bhi sakte hain aur train (naya seekhana) bhi.",
+   "lang": [
+    [
+     "Python",
+     61.5
+    ],
+    [
+     "TypeScript",
+     35.2
+    ],
+    [
+     "Other",
+     3.3
+    ]
+   ],
+   "need": "Agar aap apne notes par chhota model tune karna chahte hain, to ye buttons wala interface deta hai. Jaise Excel mein formula likhne ki jagah buttons dabana.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ek optional command deta hai jo internet se script chalati hai (sawaal 3). Safe raasta: app ko official download page se lein.",
+   "t": "agent",
+   "type": "Local AI app (run + train)",
+   "win": [
+    "Official page se Windows app (.exe) download karein, ya Winget se: `winget install --id UnslothAI.Unsloth -e`",
+    "Internet-script wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-09"
+ },
  "vercel-labs/agent-browser": {
   "EN": {
    "and": [
@@ -4809,5 +4984,76 @@
    ]
   },
   "archived": "2026-11-14"
+ },
+ "zhouxiaoka/autoclip": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Cutting clips from a podcast or stream takes hours and paid tools ask for a subscription. AutoClip runs locally, makes captions, covers and titles, and also offers an MCP server (a plug for AI agents).",
+   "job": "content creators, marketers, freelancers, automation builders",
+   "kahan": "Podcasts, gaming streams, YouTube channels",
+   "kya": "AutoClip turns a long video, link or live stream into short, ready-to-post clips.",
+   "need": "If you make content, this saves time turning long recordings into short clips. Example: a podcaster can pull 5 clips from a 2-hour episode.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "rn": "Medium risk because the desktop installer may be unsigned; the README itself explains a first-launch workaround (question 4).",
+   "type": "AI video clipper",
+   "win": [
+    "Download `x64-setup.exe` from the Releases page: https://github.com/zhouxiaoka/autoclip/releases/latest",
+    "For AI agents: `uvx autoclip-mcp`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Podcast ya stream se clips nikalne mein ghante lagte hain aur paid tools subscription mangte hain. AutoClip local chalta hai, captions, covers aur titles banata hai aur AI agents ke liye MCP bhi deta hai.",
+   "job": "content creators, marketers, freelancers, automation builders",
+   "kahan": "Podcasts, gaming streams, YouTube channels",
+   "kya": "AutoClip lambe video, link ya live stream ko chhote post-ready clips mein badalta hai.",
+   "lang": [
+    [
+     "Python",
+     55.7
+    ],
+    [
+     "TypeScript",
+     17.6
+    ],
+    [
+     "JavaScript",
+     16.4
+    ],
+    [
+     "CSS",
+     3.4
+    ],
+    [
+     "Other",
+     6.9
+    ]
+   ],
+   "need": "Agar aap content creator hain to lambi recording se Shorts jaise clips banane mein time bachega. Example: ek podcaster 2 ghante ke episode se 5 clips nikal sakta hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki desktop installer unsigned ho sakta hai (README khud first launch ka workaround batata hai, sawaal 4).",
+   "t": "media",
+   "type": "AI video clipper",
+   "win": [
+    "Releases page se `x64-setup.exe` download karein: https://github.com/zhouxiaoka/autoclip/releases/latest",
+    "AI agent ke liye: `uvx autoclip-mcp`"
+   ]
+  },
+  "archived": "2026-12-09"
  }
 }

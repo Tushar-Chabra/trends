@@ -119,68 +119,76 @@
   },
   "archived": "2026-12-07"
  },
- "BitterSecurity/Decepticon": {
+ "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+    "Please see the official README: this tool runs with Node.js and Chrome on a computer, and the README gives no direct install steps for an Android tablet."
    ],
-   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, penetration-test firms",
-   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
-   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
+   "bani": "An AI agent could write code but could not see how a website really behaves in a browser. The Chrome team at Google opened Chrome DevTools (the developer panel inside the browser) to agents, so they can find errors and slow parts by themselves.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Web agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Gives your AI coding agent the power to run and inspect a real Chrome browser: open pages, click, take screenshots and measure speed.",
+   "need": "Before this, you had to open the browser, hunt for the bug and paste screenshots to the agent. Now the agent opens the page, reads console errors (messages the browser prints when something breaks) and records a performance trace (a record of speed). Example: your shop website feels slow, so you tell the agent 'check the speed' and it tests in Chrome and tells you which image is too heavy.",
    "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
    ],
-   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
-   "type": "Autonomous red-team (hacking) agent",
+   "rn": "Medium risk because the agent can see and change everything inside your browser (question 2). The README itself says not to share sensitive or personal information. Google also collects usage statistics by default (turn off with `--no-usage-statistics`).",
+   "type": "MCP server + CLI (an add-on that lets a coding agent use Chrome)",
    "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+    "Install Node.js (LTS version) and Chrome.",
+    "In Claude Code run: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` then `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "For other agents, see the Client Configurations Guide in the official README."
    ]
   },
   "R": {
    "and": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+    "Official README dekhein: ye tool computer par Node.js aur Chrome ke saath chalta hai, Android tablet par seedha install ka tareeka README mein nahi diya gaya."
    ],
-   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, pentest firms",
-   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
+   "bani": "AI agent code to likh leta tha, lekin ye nahi dekh pata tha ki website browser mein asal mein kaisi chal rahi hai. Google ki Chrome team ne Chrome DevTools (browser ke andar ka developer panel) ko agent ke liye khol diya, taaki wo khud errors aur slow parts dekh sake.",
+   "job": "Web developers, Claude Code users, QA testers, freelancers",
+   "kahan": "Website banane wali agencies, online shops (e-commerce), startups, testing teams.",
+   "kya": "Aapke AI coding agent ko ek asli Chrome browser chalane aur check karne ki power deta hai: page kholna, click karna, screenshot lena, speed measure karna.",
    "lang": [
     [
-     "Python",
-     74.7
-    ],
-    [
      "TypeScript",
-     12.6
+     93.2
     ],
     [
-     "Go",
-     11.4
+     "JavaScript",
+     5.8
     ],
     [
      "Other",
-     1.3
+     1.0
     ]
    ],
-   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
+   "need": "Bina iske aapko khud browser kholkar bug dhoondhna padta tha aur agent ko screenshot copy-paste karna padta tha. Ab agent khud page kholta hai, console ke errors padhta hai aur performance trace (speed ka record) banata hai. Example: aapki dukaan ki website slow hai, to agent ko bolein 'speed check karo' aur wo Chrome mein khud test karke batayega kaunsi image bhaari hai.",
    "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
+    "Claude Code",
+    "Cursor",
+    "VS Code (Copilot)",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
    ],
-   "r": "high",
-   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
-   "t": "sec",
-   "type": "Autonomous red-team (hacking) agent",
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke browser ke andar ka sab kuch dekh aur badal sakta hai (sawaal 2). README khud kehta hai ki sensitive ya personal info share na karein. Google default mein usage statistics bhi collect karta hai (band karne ke liye `--no-usage-statistics`).",
+   "t": "agent",
+   "type": "MCP server + CLI (add-on jo coding agent ko Chrome chalane deta hai)",
    "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+    "Node.js (LTS version) aur Chrome install karein.",
+    "Claude Code mein: `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` phir `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`",
+    "Dusre agents ke liye official README ka Client Configurations Guide dekhein."
    ]
   },
-  "archived": "2026-12-06"
+  "archived": "2026-12-10"
  },
  "D4Vinci/Scrapling": {
   "EN": {
@@ -554,73 +562,6 @@
   },
   "archived": "2026-12-07"
  },
- "Infisical/infisical": {
-  "EN": {
-   "and": [
-    "A server does not run on a phone. Open Infisical Cloud or your own hosted server in a browser (see the README)."
-   ],
-   "bani": "Teams often paste passwords into code or chat, which can leak them. Infisical built one dashboard where secrets keep versions, rotation (swapping old keys for new ones) and leak protection.",
-   "job": "developers, DevOps, security researchers, founders, small business owners",
-   "kahan": "Software companies, startups, cloud and DevOps teams that also need to give AI agents limited access.",
-   "kya": "An open-source platform that keeps app secrets (passwords, API keys), certificates and AI agent access in one place.",
-   "need": "If your team has separate passwords for testing and for the live site, they are hard to track. Think of a shop with many locks: this keeps every key in one locker and shows who opened what.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "rn": "Medium risk because it stores your passwords and keys (secrets), so a wrong setup could leak them (question 2). If you host it yourself, keeping the server safe is your job.",
-   "type": "Secrets manager (a locker for keys)",
-   "win": [
-    "Install Git and Docker.",
-    "In Command Prompt run: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Phone par server nahi chalta. Infisical Cloud ya apna self-host server browser se kholein (README dekhein)."
-   ],
-   "bani": "Teams passwords ko code ya chat mein paste kar deti hain, jisse leak ka darr rehta hai. Infisical ne ek dashboard banaya jahan secrets versions, rotation (purani key badalna) aur leak se bachav ke saath rehte hain.",
-   "job": "developers, DevOps, security researchers, founders, small business owners",
-   "kahan": "Software companies, startups, cloud aur DevOps teams, jahan AI agents ko bhi limited access dena hota hai.",
-   "kya": "Open-source platform jahan app ke secrets (passwords, API keys), certificates aur AI agents ki access ek jagah manage hoti hai.",
-   "lang": [
-    [
-     "TypeScript",
-     74.0
-    ],
-    [
-     "MDX",
-     19.0
-    ],
-    [
-     "Go",
-     6.2
-    ],
-    [
-     "Other",
-     0.8
-    ]
-   ],
-   "need": "Agar team ke paas testing aur live site ke alag passwords hain, to unhe yaad rakhna mushkil hai. Jaise dukaan mein kai taale hon: ye sab chaabiyan ek locker mein rakhta hai aur batata hai kisne kaunsi kholi.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye aapke passwords aur keys (secrets) sambhalta hai, isliye galat setup se leak ho sakte hain (sawaal 2). Self-host karein to server ki security aapki responsibility hai.",
-   "t": "infra",
-   "type": "Secrets manager (chaabi ka locker)",
-   "win": [
-    "Git aur Docker install karein.",
-    "Command Prompt mein: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
-   ]
-  },
-  "archived": "2026-12-09"
- },
  "Jakeschincariol/instagram-agent-skill": {
   "EN": {
    "and": [
@@ -887,75 +828,6 @@
   },
   "archived": "2026-11-15"
  },
- "Niko1221/Strata": {
-  "EN": {
-   "and": [
-    "Not for Android."
-   ],
-   "bani": "Setting up large models is hard and few people own a big GPU. Strata made packs sized for 12, 24 or 32 GiB graphics cards.",
-   "job": "AI learners, students, developers, content creators, small business owners",
-   "kahan": "Personal AI, coding help and image work on a home or office computer.",
-   "kya": "A one-click app that runs large AI models on your own computer: chat, code and images.",
-   "need": "If you want a private AI helper with no account, this works. A shop owner could ask questions about a customer list on their own computer instead of uploading it.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because on first start the app downloads an engine for your graphics card, and the README's terminal command runs a script from the internet (questions 3 and 4).",
-   "type": "Local AI app (installer)",
-   "win": [
-    "Get the Windows installer (.exe) from the official Releases page, install it and pick a model.",
-    "The terminal command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "Bade models ka setup mushkil hota hai aur sabke paas bada GPU nahi hota. Strata ne packs banaye jo 12, 24 ya 32 GiB graphics card ke hisaab se aate hain.",
-   "job": "AI learners, students, developers, content creators, small business owners",
-   "kahan": "Personal AI, coding help aur image kaam ghar ya office ke computer par.",
-   "kya": "One-click app jo bade AI models aapke apne computer par chalata hai: chat, code aur images.",
-   "lang": [
-    [
-     "Python",
-     34.0
-    ],
-    [
-     "C++",
-     31.8
-    ],
-    [
-     "JavaScript",
-     14.0
-    ],
-    [
-     "TypeScript",
-     6.7
-    ],
-    [
-     "Other",
-     13.5
-    ]
-   ],
-   "need": "Agar aap bina account ke apna private AI helper chahte hain, to ye kaam aata hai. Jaise dukandar apni customer list upload karne ke bajay computer par hi us se sawaal poochta hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki app pehli baar chalne par graphics card ke hisaab se engine download karti hai, aur README ki terminal command internet se script chalati hai (sawaal 3 aur 4).",
-   "t": "agent",
-   "type": "Local AI app (installer)",
-   "win": [
-    "Official Releases page se Windows installer (.exe) lein, install karein aur model chunein.",
-    "Terminal wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-09"
- },
  "Nutlope/hallmark": {
   "EN": {
    "and": [
@@ -1158,6 +1030,67 @@
    ]
   },
   "archived": "2026-11-10"
+ },
+ "RinDig/icm-architect": {
+  "EN": {
+   "and": [
+    "Claude app: zip the folder and upload it under Customize → Skills.",
+    "There is no separate phone app."
+   ],
+   "bani": "Multi-agent systems often need a lot of code. This project's idea is that the folder layout itself guides the agent: numbered folders give the order and plain files remember progress. One agent reads the right file at the right moment and does the job.",
+   "job": "AI engineers, automation builders, Claude Code users, founders, AI learners",
+   "kahan": "Content teams, research notes, agency workflows, solo founders' daily operations.",
+   "kya": "A skill that turns your work or idea into a set of numbered folders and simple text files, so an AI agent can follow it easily.",
+   "need": "For people who want an AI agent to run a bigger task without writing code. Example: a content creator splits a weekly video routine into stages and hands it to an agent.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai",
+    "Codex",
+    "Gemini CLI",
+    "Cursor"
+   ],
+   "rn": "Low risk (all five risk questions are no). It is only folders and text files, and the install does not run a script from the internet.",
+   "type": "Agent skill (folder + markdown guide)",
+   "win": [
+    "Keep the folder named `icm-architect`.",
+    "For Claude Code, put the folder in `~/.claude/skills/`.",
+    "Then tell your agent: \"ICM this\"."
+   ]
+  },
+  "R": {
+   "and": [
+    "Claude app: folder ko zip karke Customize → Skills mein upload karein.",
+    "Phone par alag app nahi hai."
+   ],
+   "bani": "Multi-agent frameworks mein bahut code lagta hai. Is project ka idea hai ki folder structure hi agent ka dimaag bane: numbered folders order batate hain, files state yaad rakhti hain. Ek agent sahi file sahi time par padhkar poora kaam kar leta hai.",
+   "job": "AI engineers, automation builders, Claude Code users, founders, AI learners",
+   "kahan": "Content teams, research notes, agency workflows, solo founders ke operations.",
+   "kya": "Ye ek skill hai jo aapke kaam ya idea ko numbered folders aur simple markdown files ke workspace mein badal deta hai, jise AI agent aasani se samajh sake.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Jo log AI agent se bada kaam karwana chahte hain par code nahi likhna. Example: ek content creator apne weekly video process ko stages mein bantkar agent ko dena chahta hai.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai",
+    "Codex",
+    "Gemini CLI",
+    "Cursor"
+   ],
+   "r": "low",
+   "rn": "Low risk (sawaal 1-5 sab no). Sirf folder aur text files hain; install mein koi script internet se nahi chalti.",
+   "t": "agent",
+   "type": "Agent skill (folder + markdown guide)",
+   "win": [
+    "Folder ka naam `icm-architect` hi rakhein.",
+    "Claude Code ke liye us folder ko `~/.claude/skills/` mein rakhein.",
+    "Phir agent se kahein: \"ICM this\"."
+   ]
+  },
+  "archived": "2026-12-10"
  },
  "Tencent/LoopForge": {
   "EN": {
@@ -1729,6 +1662,65 @@
    ]
   },
   "archived": "2026-11-12"
+ },
+ "anthropics/formal-math": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Big math claims usually live in papers, where they are hard to check. Here each claim is written in Lean (a proof-checking language) so a computer can verify it step by step.",
+   "job": "researchers, students, AI learners, developers",
+   "kahan": "Universities, cryptography research, software checking",
+   "kya": "A set of math proofs written in Lean 4 (a language where a computer checks every step).",
+   "need": "If you like research or AI reasoning, this shows what a machine-checked proof looks like. Example: a bank could use proofs like these to be sure a security routine is correct.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it is only proof files and the README asks for no account or script (questions 1-5 all no).",
+   "type": "Lean math proofs (formal verification)",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Math ke bade claims aksar sirf paper mein hote hain aur unhe check karna mushkil hota hai. Yahan har claim ko Lean (ek proof-checking language) mein likha gaya hai, taaki computer step-by-step verify kare.",
+   "job": "researchers, students, AI learners, developers",
+   "kahan": "Universities, cryptography research, software verification",
+   "kya": "Lean 4 mein likhe gaye math ke proofs ka collection, jise computer khud check karta hai.",
+   "lang": [
+    [
+     "Shell",
+     54.5
+    ],
+    [
+     "Python",
+     27.3
+    ],
+    [
+     "Ruby",
+     18.2
+    ]
+   ],
+   "need": "Agar aap research ya AI reasoning mein interest rakhte hain, to dekh sakte hain ki machine-checked proof kaisa dikhta hai. Example: koi bank ka cryptography module sahi hai ya nahi, ye isi tarah ke proofs se pakka kiya ja sakta hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf proof files hain; koi account ya script ki zarurat README mein nahi dikhti (sawaal 1-5 sab no).",
+   "t": "life",
+   "type": "Lean math proofs (formal verification)",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-10"
  },
  "ashhart/TensorFold": {
   "EN": {
@@ -2358,6 +2350,65 @@
   },
   "archived": "2026-11-10"
  },
+ "elastic/elasticsearch": {
+  "EN": {
+   "and": [
+    "The README does not say how to run it on Android.",
+    "Please see the official README: https://github.com/elastic/elasticsearch"
+   ],
+   "bani": "Finding things in millions of documents or logs was slow in a normal database. Elasticsearch arranges the data so answers come back at once.",
+   "job": "developers, data analysts, DevOps, security researchers",
+   "kahan": "Online shops, logging and monitoring teams, security teams and AI search apps.",
+   "kya": "A very fast server for search and data analysis, also used for vector search and RAG (AI answers that use your documents).",
+   "need": "Just as an online shop finds 'red shoes' right away, you can add the same kind of search to your own site or app.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the local setup command runs a script from the internet (question 3); the official download page or Elastic Cloud is safer.",
+   "type": "Search and analytics engine (server)",
+   "win": [
+    "See the official download page: elastic.co/downloads/elasticsearch",
+    "Please see the official README: this project's local installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par chalane ka tareeka README mein nahi diya gaya.",
+    "Please see the official README: https://github.com/elastic/elasticsearch"
+   ],
+   "bani": "Lakhon documents ya logs mein se kuch dhoondhna normal database se dheema tha. Elasticsearch data ko aise sajata hai ki jawab turant mile.",
+   "job": "developers, data analysts, DevOps, security researchers",
+   "kahan": "Online shops, logs aur monitoring teams, security teams, AI search apps.",
+   "kya": "Bahut tezi se search aur data analyse karne wala server; vector search aur RAG ke liye bhi.",
+   "lang": [
+    [
+     "Java",
+     99.4
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Jaise online shop mein 'red shoes' likhte hi sahi result aa jate hain, waise hi aapki website ya app mein search chalane ke liye ye use hota hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki local setup ki command internet se script chalati hai (sawaal 3); official download page ya Elastic Cloud ka tareeka safer hai.",
+   "t": "infra",
+   "type": "Search and analytics engine (server)",
+   "win": [
+    "Official download page dekhein: elastic.co/downloads/elasticsearch",
+    "Official README dekhein: is project ka local installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-10"
+ },
  "firecrawl/firecrawl": {
   "EN": {
    "and": [
@@ -2428,6 +2479,65 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "fluxcd/flux2": {
+  "EN": {
+   "and": [
+    "The README does not say how to run it on Android.",
+    "Please see the official README: https://github.com/fluxcd/flux2"
+   ],
+   "bani": "Changing a cluster by hand caused mistakes. Flux treats Git as the one true source and updates the cluster when new code arrives.",
+   "job": "DevOps, developers, founders",
+   "kahan": "Cloud providers, large online platforms and startups that use Kubernetes.",
+   "kya": "A tool that keeps a Kubernetes cluster (a group of computers running apps) matching the settings stored in Git.",
+   "need": "Say you put a new website version in Git. Flux puts it live by itself, like a delivery person bringing each new order to your door.",
+   "plat": [
+    "Linux",
+    "Mac",
+    "Windows"
+   ],
+   "rn": "Medium risk because Flux controls your whole cluster (question 2). It is a CNCF graduated project, but give permissions carefully.",
+   "type": "Kubernetes delivery tool (GitOps)",
+   "win": [
+    "Follow the official Quickstart: fluxcd.io/flux/get-started/",
+    "The README shows no install command here."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par chalane ka tareeka README mein nahi diya gaya.",
+    "Please see the official README: https://github.com/fluxcd/flux2"
+   ],
+   "bani": "Cluster mein haath se change karne se galtiyan hoti thin. Flux Git ko 'sach ka source' maanta hai aur naya code aate hi cluster ko update kar deta hai.",
+   "job": "DevOps, developers, founders",
+   "kahan": "Cloud providers, bade online platforms, startups jo Kubernetes use karte hain.",
+   "kya": "Git mein likhi settings ko Kubernetes cluster ke saath apne aap match rakhne wala tool.",
+   "lang": [
+    [
+     "Go",
+     97.8
+    ],
+    [
+     "Other",
+     2.2
+    ]
+   ],
+   "need": "Maan lijiye aap website ka naya version Git mein daalte hain. Flux use khud live kar deta hai, jaise koi delivery boy jo har naya order seedha ghar pahunchata hai.",
+   "plat": [
+    "Linux",
+    "Mac",
+    "Windows"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki Flux aapke poore cluster ko control karta hai (sawaal 2); ye CNCF graduated project hai, par permission soch-samajh kar dein.",
+   "t": "infra",
+   "type": "Kubernetes delivery tool (GitOps)",
+   "win": [
+    "Official Quickstart guide dekhein: fluxcd.io/flux/get-started/",
+    "README mein install command nahi di gayi."
+   ]
+  },
+  "archived": "2026-12-10"
  },
  "garrytan/gbrain": {
   "EN": {
@@ -2968,6 +3078,69 @@
    ]
   },
   "archived": "2026-11-14"
+ },
+ "helm/helm": {
+  "EN": {
+   "and": [
+    "The README does not give a way to run it directly on Android.",
+    "Please see the official README: https://github.com/helm/helm"
+   ],
+   "bani": "Putting an app on Kubernetes meant writing many separate settings files by hand. Helm bundles them into one package that you can install, update and remove.",
+   "job": "DevOps, developers, founders, small business owners",
+   "kahan": "Cloud companies, online shops, bank IT teams and startups that run apps on clusters.",
+   "kya": "An app installer for Kubernetes (a system that runs apps on many computers): one package, called a Chart, sets up a whole app.",
+   "need": "If your team runs a website on a cluster, editing ten files each time is tiring. With Helm one command rebuilds the same setup, like installing an app on a phone.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because it is a well-known tool and the README points to the official Releases page or package managers, not a script from the internet. Be careful with permissions when it works on a real cluster.",
+   "type": "Kubernetes package manager (command-line tool)",
+   "win": [
+    "Download the helm file from the Releases page and add it to PATH, or run `winget install Helm.Helm`",
+    "Other ways: `choco install kubernetes-helm` or `scoop install helm`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone/tablet par seedha chalane ka tareeka README mein nahi diya gaya.",
+    "Please see the official README: https://github.com/helm/helm"
+   ],
+   "bani": "Kubernetes mein ek app lagane ke liye kayi alag config files (settings ki files) haath se likhni padti thin. Helm ne unhe ek package mein bandh kar diya, jise install, update aur hata sakte hain.",
+   "job": "DevOps, developers, founders, small business owners",
+   "kahan": "Cloud companies, online shopping sites, banks ke IT teams, startups jo apni apps cluster par chalate hain.",
+   "kya": "Kubernetes ke liye app-installer: ek package (Chart) se poori app cluster mein lag jati hai.",
+   "lang": [
+    [
+     "Go",
+     96.1
+    ],
+    [
+     "Shell",
+     3.6
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "need": "Agar aapki team ek website cluster par chalati hai, to har baar 10 files badalna thakane wala hai. Helm se ek command mein same setup dubara lag jata hai, jaise phone mein app install karna.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye bada, jaana-maana CNCF-style tool hai aur README mein official Releases page ya package managers se install bataya gaya hai (koi script seedhi nahi chalti). Cluster par kaam karte time permission dhyaan se dein.",
+   "t": "infra",
+   "type": "Kubernetes package manager (command-line tool)",
+   "win": [
+    "Releases page se helm binary download karke PATH mein daalein, ya `winget install Helm.Helm`",
+    "Dusra tareeka: `choco install kubernetes-helm` ya `scoop install helm`"
+   ]
+  },
+  "archived": "2026-12-10"
  },
  "heygen-com/hyperframes": {
   "EN": {
@@ -3648,6 +3821,73 @@
   },
   "archived": "2026-12-05"
  },
+ "nodejs/node": {
+  "EN": {
+   "and": [
+    "Please see the official README."
+   ],
+   "bani": "JavaScript used to run only in browsers. Node.js made it run on servers and in tools.",
+   "job": "developers, automation builders, AI learners, freelancers",
+   "kahan": "Websites, APIs, startups, build tools.",
+   "kya": "Node.js is an engine that runs JavaScript outside the browser, on servers and computers.",
+   "need": "Many AI and automation tools run on Node.js. Example: n8n or npm packages need Node.js.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. Download it only from the official website.",
+   "type": "JavaScript runtime",
+   "win": [
+    "Please see the official README (installer from nodejs.org)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein."
+   ],
+   "bani": "JavaScript pehle sirf browser mein chalti thi. Node.js ne use server aur tools ke liye chalane layak banaya.",
+   "job": "Developers, automation builders, AI learners, freelancers.",
+   "kahan": "Websites, APIs, startups, build tools.",
+   "kya": "Node.js JavaScript ko browser ke bahar server aur computer par chalane wala engine hai.",
+   "lang": [
+    [
+     "JavaScript",
+     57.6
+    ],
+    [
+     "C",
+     24.2
+    ],
+    [
+     "C++",
+     9.7
+    ],
+    [
+     "HTML",
+     3.7
+    ],
+    [
+     "Other",
+     4.8
+    ]
+   ],
+   "need": "Bahut saare AI aur automation tools Node.js par chalte hain. Example: n8n ya npm packages chalane ke liye Node.js chahiye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Official website se download karein, kisi aur jagah se nahi.",
+   "t": "infra",
+   "type": "JavaScript runtime",
+   "win": [
+    "Official README dekhein (nodejs.org se installer)."
+   ]
+  },
+  "archived": "2026-12-10"
+ },
  "nvm-sh/nvm": {
   "EN": {
    "and": [
@@ -3981,6 +4221,77 @@
   },
   "archived": "2026-11-26"
  },
+ "prettier/prettier": {
+  "EN": {
+   "and": [
+    "The README does not say how to use it on an Android phone.",
+    "Please see the official README: https://github.com/prettier/prettier"
+   ],
+   "bani": "On teams, everyone wrote code in a different style, and reviews turned into spacing arguments. Prettier reads the code and prints it again using its own rules.",
+   "job": "developers, web developers, QA testers, students",
+   "kahan": "Web agencies, software teams and open-source projects.",
+   "kya": "A tool that tidies code so it all looks the same: JavaScript, CSS, HTML, Markdown, YAML and more.",
+   "need": "Like pressing Format in Word to clean a document, one click cleans the code. Reviews then skip tiny nit-picks (small style complaints).",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because it only changes the layout of your code files and installs from the official site or npm; it asks for no account control.",
+   "type": "Code formatter (editor / command-line tool)",
+   "win": [
+    "Follow the official Install guide: prettier.io/docs/install",
+    "The README shows no command, so use that guide."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone par code editor chalana README mein nahi bataya gaya.",
+    "Please see the official README: https://github.com/prettier/prettier"
+   ],
+   "bani": "Team mein har kisi ka code alag style mein hota tha aur review mein spacing par behes hoti thi. Prettier code ko padh kar apne rules se dobara likh deta hai.",
+   "job": "developers, web developers, QA testers, students",
+   "kahan": "Web agencies, software teams, open-source projects.",
+   "kya": "Code ko apne aap saaf aur ek jaisa banane wala tool: JavaScript, CSS, HTML, Markdown, YAML sab.",
+   "lang": [
+    [
+     "JavaScript",
+     79.2
+    ],
+    [
+     "TypeScript",
+     10.6
+    ],
+    [
+     "CSS",
+     4.3
+    ],
+    [
+     "HTML",
+     4.1
+    ],
+    [
+     "Other",
+     1.8
+    ]
+   ],
+   "need": "Jaise Word mein 'Format' dabate hi document saaf ho jata hai, waise hi code ek click mein saaf ho jata hai. Isse review mein fazool nit-pick (chhoti baatein) nahi hoti.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf aapki code files ka layout badalta hai aur install official site/npm se hota hai; koi account control nahi maanga jata.",
+   "t": "infra",
+   "type": "Code formatter (editor / command-line tool)",
+   "win": [
+    "Official Install guide dekhein: prettier.io/docs/install",
+    "README mein command nahi di gayi, isliye guide se hi follow karein."
+   ]
+  },
+  "archived": "2026-12-10"
+ },
  "ranxianglei/billion-context": {
   "EN": {
    "and": [
@@ -4106,6 +4417,79 @@
    ]
   },
   "archived": "2026-12-06"
+ },
+ "rohitg00/ai-engineering-from-scratch": {
+  "EN": {
+   "and": [
+    "The website opens in a phone or tablet browser.",
+    "Please see the official README: https://github.com/rohitg00/ai-engineering-from-scratch"
+   ],
+   "bani": "Many people use AI only through an API (a ready-made online service) and never see the inside. This course builds everything from zero in small pieces of code.",
+   "job": "students, AI learners, developers, AI engineers",
+   "kahan": "Colleges, self-learners, coding bootcamps and AI teams that train new people.",
+   "kya": "A free course on AI engineering: 542 lessons in 20 phases where you build models, retrieval and agents yourself.",
+   "need": "If you want to build a chatbot, not just use one, it gives a clear path: setup first, then a model, then agents.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because it is learning material under the MIT licence; lessons run on the website or as local code, and no account control is needed.",
+   "type": "Free AI course (lessons + code)",
+   "win": [
+    "Learn on the website: aiengineeringfromscratch.com",
+    "To turn a coding agent into a tutor: `npx skills add rohitg00/ai-engineering-from-scratch`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Website phone ya tablet ke browser mein khul sakti hai.",
+    "Please see the official README: https://github.com/rohitg00/ai-engineering-from-scratch"
+   ],
+   "bani": "Log AI sirf API se chalate hain par andar ka kaam samajh nahi paate. Is course mein chhote-chhote code se sab kuch zero se banaya jata hai.",
+   "job": "students, AI learners, developers, AI engineers",
+   "kahan": "Colleges, self-learners, coding bootcamps, AI teams jo naye log train karte hain.",
+   "kya": "AI engineering sikhne ka free course: 542 lessons, 20 phases, jisme model, retrieval aur agents khud banate hain.",
+   "lang": [
+    [
+     "Python",
+     46.0
+    ],
+    [
+     "JavaScript",
+     20.1
+    ],
+    [
+     "TypeScript",
+     15.6
+    ],
+    [
+     "Shell",
+     6.3
+    ],
+    [
+     "Other",
+     12.0
+    ]
+   ],
+   "need": "Agar aap ek chatbot sirf use nahi, banana bhi seekhna chahte hain, to ye step-by-step raasta deta hai. Pehle setup, phir model, phir agents.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye seekhne ki cheez hai, MIT licence hai aur lessons website ya local code se chalte hain; koi account control nahi chahiye.",
+   "t": "life",
+   "type": "Free AI course (lessons + code)",
+   "win": [
+    "Website par seekhein: aiengineeringfromscratch.com",
+    "Coding agent ko tutor banane ke liye: `npx skills add rohitg00/ai-engineering-from-scratch`"
+   ]
+  },
+  "archived": "2026-12-10"
  },
  "ruvnet/RuView": {
   "EN": {
@@ -4602,67 +4986,6 @@
    ]
   },
   "archived": "2026-11-12"
- },
- "unslothai/unsloth": {
-  "EN": {
-   "and": [
-    "Not for Android."
-   ],
-   "bani": "Running and training models locally used to need many separate tools. Unsloth built one local interface that supports many model formats and families.",
-   "job": "AI engineers, developers, AI learners, researchers",
-   "kahan": "AI research, startups and students trying models on their own laptop or GPU.",
-   "kya": "A desktop app where you can both run and train AI models (teach them new things).",
-   "need": "If you want to tune a small model on your own notes, this gives a click-based screen instead of code. Like pressing buttons in a spreadsheet rather than writing formulas.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because the README offers an optional command that runs a script from the internet (question 3). The safer way is the app from the official download page.",
-   "type": "Local AI app (run and train)",
-   "win": [
-    "Download the Windows app (.exe) from the official page, or with Winget: `winget install --id UnslothAI.Unsloth -e`",
-    "The run-from-internet script command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "Models ko local chalane aur train karne ke liye alag-alag tools lagte the. Unsloth ne ek local UI banayi jo kai model formats aur families ko support karti hai.",
-   "job": "AI engineers, developers, AI learners, researchers",
-   "kahan": "AI research, startups, students jo apne laptop ya GPU par models try karte hain.",
-   "kya": "Desktop app jisme aap AI models chala bhi sakte hain aur train (naya seekhana) bhi.",
-   "lang": [
-    [
-     "Python",
-     61.5
-    ],
-    [
-     "TypeScript",
-     35.2
-    ],
-    [
-     "Other",
-     3.3
-    ]
-   ],
-   "need": "Agar aap apne notes par chhota model tune karna chahte hain, to ye buttons wala interface deta hai. Jaise Excel mein formula likhne ki jagah buttons dabana.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki README ek optional command deta hai jo internet se script chalati hai (sawaal 3). Safe raasta: app ko official download page se lein.",
-   "t": "agent",
-   "type": "Local AI app (run + train)",
-   "win": [
-    "Official page se Windows app (.exe) download karein, ya Winget se: `winget install --id UnslothAI.Unsloth -e`",
-    "Internet-script wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-09"
  },
  "vercel-labs/agent-browser": {
   "EN": {

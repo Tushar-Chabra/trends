@@ -119,6 +119,69 @@
   },
   "archived": "2026-12-07"
  },
+ "BitterSecurity/Decepticon": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, penetration-test firms",
+   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
+   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, pentest firms",
+   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
+   "lang": [
+    [
+     "Python",
+     74.7
+    ],
+    [
+     "TypeScript",
+     12.6
+    ],
+    [
+     "Go",
+     11.4
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ],
+   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
+   "t": "sec",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-11"
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
@@ -895,6 +958,75 @@
   },
   "archived": "2026-12-07"
  },
+ "PurpleDoubleD/locally-uncensored": {
+  "EN": {
+   "and": [
+    "Download the `.apk` from the official release page (the README lists Android)",
+    "Read the Download section of the README first"
+   ],
+   "bani": "Running AI on your own computer usually needs a terminal, Docker and config files. This app aims to let you install it, pick a model and start. In local mode everything runs on your own machine.",
+   "job": "content creators, artists, students, AI learners, developers",
+   "kahan": "Individual creators, students and small studios who want AI without the cloud.",
+   "kya": "A desktop app with local chat, images, video and a coding agent in one place.",
+   "need": "If you want to try AI but fear the command line, this gives you everything in one window. Example: a student chats, makes an image, and asks the coding agent for a small script.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android"
+   ],
+   "rn": "Medium risk because the name points to 'uncensored' models (question 5: content depends on the model), and the app is a download that may be unsigned (question 4). Download only from the official release page.",
+   "type": "Local AI studio",
+   "win": [
+    "Download `setup.exe` from the official GitHub release page (Windows 10/11)",
+    "Run it, pick a model and start"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official release page se `.apk` download karein (README mein Android listed hai)",
+    "Pehle README ka Download section dekhein"
+   ],
+   "bani": "Local AI chalane ke liye aksar terminal, Docker aur config files chahiye hoti hain. Is app ka goal hai ki aap install karo, model chuno aur seedha shuru karo. Local mode mein sab kuch aapki apni machine par chalta hai.",
+   "job": "content creators, artists, students, AI learners, developers",
+   "kahan": "Individual creators, students aur chhote studios jo cloud ke bina AI chalana chahte hain.",
+   "kya": "Ek desktop app jisme local chat, images, video aur coding agent sab ek jagah milte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     86.8
+    ],
+    [
+     "Rust",
+     4.6
+    ],
+    [
+     "HTML",
+     3.3
+    ],
+    [
+     "Other",
+     5.3
+    ]
+   ],
+   "need": "Agar aap AI try karna chahte hain par command line se darte hain, to yeh ek hi window mein sab deta hai. Example: ek student chat se poochta hai, wahi image banata hai, aur coding agent se chhota script likhwata hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki naam se 'uncensored' models ka sanket milta hai (sawaal 5: content rules model par nirbhar), aur app unsigned download ho sakti hai (sawaal 4). Sirf official release page se download karein.",
+   "t": "media",
+   "type": "Local AI studio",
+   "win": [
+    "Official GitHub release page se `setup.exe` download karein (Windows 10/11)",
+    "Install chalayein, model chunein aur shuru karein"
+   ]
+  },
+  "archived": "2026-12-11"
+ },
  "QwenLM/qwen-code": {
   "EN": {
    "and": [
@@ -969,67 +1101,6 @@
    ]
   },
   "archived": "2026-11-16"
- },
- "Renhuai123/ziwei-doushu": {
-  "EN": {
-   "and": [
-    "Not available on Android."
-   ],
-   "bani": "The maker says traditional knowledge should not be locked away. So they made the charting algorithm and the knowledge base open source. It is an open snapshot of the engine behind ouranic.cn.",
-   "job": "Web developers, app builders, makers of astrology and culture projects, AI dataset researchers.",
-   "kahan": "Astrology apps, culture websites, research projects.",
-   "kya": "This is an engine that makes Zi Wei Dou Shu (a Chinese astrology method) charts. You give a birth date and time and it builds the chart. It also comes with a big interpretation dataset (written readings).",
-   "need": "If you are building an astrology app or website, writing the chart math yourself is hard. For example, you make a small app where a user enters a birth date and sees a chart; this engine does the math.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk. It does not need control of any account or computer. Keep in mind: it is only a traditional method, not scientific proof, and the dataset is very big (56.6 GB according to the README).",
-   "type": "Zi Wei Dou Shu (Chinese astrology) chart engine",
-   "win": [
-    "You need Node.js. In the terminal: `git clone https://github.com/Renhuai123/ziwei-doushu.git`",
-    "Then: `cd ziwei-doushu` and `npm ci`",
-    "To run the demo: `npm run dev` (the chart demo opens at http://localhost:3000/chart)"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "Maker ka kehna hai ki traditional knowledge locked nahi hona chahiye. Isliye unhone charting algorithm aur knowledge base open source kar diye. Ye ouranic.cn ke engine ka open snapshot hai.",
-   "job": "Web developers, app builders, astrology aur culture projects wale makers, AI dataset researchers.",
-   "kahan": "Astrology apps, culture websites, research projects.",
-   "kya": "Ye Zi Wei Dou Shu (Chinese astrology ka ek tarika) ka chart banane wala engine hai. Janam ki date aur time dene par chart banta hai, aur saath mein bada interpretation dataset (padhne ke liye likhe hue jawab) bhi hai.",
-   "lang": [
-    [
-     "TypeScript",
-     98
-    ],
-    [
-     "Other",
-     2
-    ]
-   ],
-   "need": "Agar aap astrology app ya website bana rahe hain, to chart ka hisaab khud likhna mushkil hai. Jaise aap ek chhota app banate hain jisme user apni janam date daale aur chart dekhe; ye engine wo hisaab de deta hai.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk. Koi account ya computer control nahi chahiye. Dhyan rahe: ye sirf ek tradition ka way hai, science ka proof nahi, aur dataset bahut bada hai (README ke hisaab se 56.6 GB).",
-   "t": "life",
-   "type": "Zi Wei Dou Shu (Chinese astrology) chart engine",
-   "win": [
-    "Node.js chahiye. Terminal mein: `git clone https://github.com/Renhuai123/ziwei-doushu.git`",
-    "Phir: `cd ziwei-doushu` aur `npm ci`",
-    "Demo chalane ke liye: `npm run dev` (chart demo http://localhost:3000/chart par khulta hai)"
-   ]
-  },
-  "archived": "2026-11-10"
  },
  "RinDig/icm-architect": {
   "EN": {
@@ -2289,67 +2360,6 @@
   },
   "archived": "2026-11-19"
  },
- "dsx-ai-factory/nvke": {
-  "EN": {
-   "and": [
-    "It does not run on a phone; it is a tool for a Linux server or computer."
-   ],
-   "bani": "Big companies must run many clusters on GPU machines, and doing it by hand is hard. NVIDIA built a management layer that creates, grows and removes clusters.",
-   "job": "Platform engineers, DevOps, AI infrastructure teams.",
-   "kahan": "Data centers, AI companies, cloud teams.",
-   "kya": "Builds a 'managed Kubernetes' (a system for running groups of apps on many machines) on your own NVIDIA GPU servers. It is a preview version, not ready for real production yet.",
-   "need": "A platform team has to give each customer a separate cluster. Example: a company's AI team needs a GPU cluster right now, and this tool makes it for them.",
-   "plat": [
-    "Linux",
-    "Mac (with Colima)"
-   ],
-   "rn": "Medium risk because it takes control of whole servers and clusters (question 2). The README itself says: in preview, API login is off and plain HTTP is used, so do not run it in production.",
-   "type": "Kubernetes cluster manager (for NVIDIA GPU servers)",
-   "win": [
-    "`git clone https://github.com/dsx-ai-factory/nvke.git`",
-    "`make build`",
-    "Test with the local quickstart first (you need Docker and a Linux host)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Phone par nahi chalta; ye Linux server ya computer ka tool hai."
-   ],
-   "bani": "Badi companies ko GPU machines par kai cluster chalane padte hain, aur ye kaam haath se karna mushkil hai. NVIDIA ne ek management layer banayi jo clusters banati, badhati aur hatati hai.",
-   "job": "Platform engineers, DevOps, AI infrastructure teams.",
-   "kahan": "Data centers, AI companies, cloud teams.",
-   "kya": "NVIDIA ke apne GPU servers par 'managed Kubernetes' (cluster chalane ka system) banata hai. Preview version hai, abhi production ke liye nahi.",
-   "lang": [
-    [
-     "Go",
-     88.2
-    ],
-    [
-     "Shell",
-     10.2
-    ],
-    [
-     "Other",
-     1.6
-    ]
-   ],
-   "need": "Platform team ko apne customers ko alag-alag cluster dene hote hain. Example: ek company ke AI team ko turant GPU cluster chahiye, to ye tool use banakar de deta hai.",
-   "plat": [
-    "Linux",
-    "Mac (Colima ke saath)"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye poore servers aur clusters ka control leta hai (sawaal 2). README khud kehta hai: preview mein API authentication band hoti hai aur plain HTTP chalta hai, isliye production mein na chalayein.",
-   "t": "infra",
-   "type": "Kubernetes cluster manager (NVIDIA GPU servers ke liye)",
-   "win": [
-    "`git clone https://github.com/dsx-ai-factory/nvke.git`",
-    "`make build`",
-    "Pehle local quickstart se test karein (Docker aur Linux host chahiye)."
-   ]
-  },
-  "archived": "2026-11-10"
- },
  "elastic/elasticsearch": {
   "EN": {
    "and": [
@@ -2408,6 +2418,69 @@
    ]
   },
   "archived": "2026-12-10"
+ },
+ "ethanplusai/sellbird": {
+  "EN": {
+   "and": [
+    "Please see the official README (setup is done through Claude Code, which runs on a computer)"
+   ],
+   "bani": "Cold outreach takes a lot of time: finding companies, checking the right person's email and writing each mail. Sellbird runs this whole chain on your Claude or ChatGPT plan, and by default sends nothing without your approval.",
+   "job": "sales teams, marketers, small business owners, freelancers, founders",
+   "kahan": "B2B sales, agencies, freelancers and startups.",
+   "kya": "An open-source tool that finds customers, writes personal cold emails, sends them and handles replies.",
+   "need": "Small businesses need new customers all the time. Example: a web designer lets it list restaurants in their city and write a different mail to each, while approving every send first.",
+   "plat": [
+    "Claude Code",
+    "Claude desktop",
+    "Codex",
+    "Python 3.11+"
+   ],
+   "rn": "Medium risk because it sends email and works with your accounts and API keys (question 2), and cold-email rules differ by country (question 5). Keep approval mode on.",
+   "type": "Sales outreach agent",
+   "win": [
+    "Needs Python 3.11 or newer",
+    "`git clone https://github.com/ethanplusai/sellbird.git`",
+    "`cd sellbird`",
+    "`claude`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein (setup Claude Code se hota hai, jo computer par chalta hai)"
+   ],
+   "bani": "Cold outreach mein company dhoondhna, sahi person ka email check karna aur har ek ko alag mail likhna bahut time leta hai. Sellbird yeh poora chain aapke Claude ya ChatGPT plan par chalata hai, aur default mein approval ke bina kuch nahi bhejta.",
+   "job": "sales teams, marketers, small business owners, freelancers, founders",
+   "kahan": "B2B sales, agencies, freelancers aur startups.",
+   "kya": "Open-source tool jo customers dhoondhta hai, personal cold email likhta hai, bhejta hai aur replies sambhalta hai.",
+   "lang": [
+    [
+     "Python",
+     97.9
+    ],
+    [
+     "Other",
+     2.1
+    ]
+   ],
+   "need": "Chhote business ko roz naye customers chahiye hote hain. Example: ek web designer apne shehar ke restaurants ki list banwa kar har ek ko alag mail bhej sakta hai, par pehle aap approve karte hain.",
+   "plat": [
+    "Claude Code",
+    "Claude desktop",
+    "Codex",
+    "Python 3.11+"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh email bhejta hai aur aapke accounts/API keys se kaam karta hai (sawaal 2), aur cold email ke rules kuch deshon mein alag hote hain (sawaal 5). Approval mode on rakhein.",
+   "t": "agent",
+   "type": "Sales outreach agent",
+   "win": [
+    "Python 3.11 ya naya chahiye",
+    "`git clone https://github.com/ethanplusai/sellbird.git`",
+    "`cd sellbird`",
+    "`claude`"
+   ]
+  },
+  "archived": "2026-12-11"
  },
  "firecrawl/firecrawl": {
   "EN": {
@@ -4292,70 +4365,64 @@
   },
   "archived": "2026-12-10"
  },
- "ranxianglei/billion-context": {
+ "rancher/rancher": {
   "EN": {
    "and": [
-    "It does not run on a phone; it is a tool for a computer."
+    "Please see the official README (this is a server tool, not meant for phones)"
    ],
-   "bani": "In long coding sessions the AI's memory fills up and the cost grows. This plugin sits in the middle and shortens old talk.",
-   "job": "AI developers, power users of coding agents.",
-   "kahan": "Software teams, freelancers, agent automation.",
-   "kya": "Makes a long AI chat shorter so fewer tokens (the units an AI counts and charges by) are used. It claims 5 times fewer tokens and month-long single sessions.",
-   "need": "When an agent works on a big project, the chat gets very long. Example: running a week-long coding session without starting a new chat again and again.",
+   "bani": "When a company has many containers and servers, managing them in one place is hard. Rancher makes it easier to run Kubernetes anywhere and meet IT requirements.",
+   "job": "DevOps, developers, IT admins",
+   "kahan": "Large companies, cloud providers and IT teams running containers in production.",
+   "kya": "An open-source platform to manage containers and Kubernetes (a system for running many containers at scale).",
+   "need": "DevOps teams run apps on different clouds. Example: a company watches 10 clusters from one dashboard.",
    "plat": [
-    "Claude Code",
-    "Codex",
-    "OpenCode",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
+    "Docker",
+    "Kubernetes",
     "Linux"
    ],
-   "rn": "Medium risk because it can see all the traffic between your tool and the AI service, and some modes in the README use a certificate trick (cert-MITM) (question 2). Use it only in a setup you trust.",
-   "type": "Context compression plugin for AI agents",
+   "rn": "Medium risk because the Quick Start uses Docker's `--privileged` mode, which gives the container wide access to the computer (question 2). Try it on a test machine only.",
+   "type": "Container management",
    "win": [
-    "`npm install -g billion-context --prefix=~/.local`",
-    "For Windows, please see the official README."
+    "Needs Docker Desktop",
+    "`sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher`",
+    "Open https://localhost in a browser"
    ]
   },
   "R": {
    "and": [
-    "Phone par nahi; ye computer ka tool hai."
+    "Official README dekhein (yeh server tool hai, phone ke liye nahi)"
    ],
-   "bani": "Lambe coding sessions mein AI ki memory bhar jaati hai aur kharcha badhta hai. Is plugin ne beech mein baithkar purani baatein chhoti kar di.",
-   "job": "AI developers, power users of coding agents.",
-   "kahan": "Software teams, freelancers, agent automation.",
-   "kya": "Lambi AI chat ko chhota karta hai taaki kam tokens (AI ka kaam ginne ki unit) lagein. Claim hai: 5 guna kam tokens aur mahine bhar ek hi session.",
+   "bani": "Jab company ke paas bahut saare containers aur servers hote hain, to unhe ek jagah se sambhalna mushkil hota hai. Rancher Kubernetes ko kahin bhi chalana aur IT requirements poori karna aasan banata hai.",
+   "job": "DevOps, developers, IT admins",
+   "kahan": "Badi companies, cloud providers aur IT teams jo production mein containers chalate hain.",
+   "kya": "Container aur Kubernetes (containers ko bade level par chalane ka system) manage karne ka open-source platform.",
    "lang": [
     [
-     "TypeScript",
-     97.1
+     "Go",
+     98.9
     ],
     [
      "Other",
-     2.9
+     1.1
     ]
    ],
-   "need": "Agent se bada project karwate time chat bahut lambi ho jaati hai. Example: ek hafte ka coding session bina bar-bar nayi chat shuru kiye chalana.",
+   "need": "DevOps team ko alag-alag cloud par apps chalani hoti hain. Example: ek company ke 10 clusters ko ek hi dashboard se dekha ja sakta hai.",
    "plat": [
-    "Claude Code",
-    "Codex",
-    "OpenCode",
-    "Gemini CLI",
-    "Windows",
-    "Mac",
+    "Docker",
+    "Kubernetes",
     "Linux"
    ],
    "r": "med",
-   "rn": "Medium risk kyunki ye aapke tool aur AI service ke beech ka saara traffic dekh sakta hai, aur README ke kuch modes mein certificate (cert-MITM) use hota hai (sawaal 2). Sirf bharosemand setup mein chalayein.",
-   "t": "agent",
-   "type": "AI agent ke liye context compression plugin",
+   "rn": "Medium risk kyunki Quick Start command `--privileged` Docker mode chalati hai, yaani container ko computer par bahut access milta hai (sawaal 2). Test machine par hi try karein.",
+   "t": "infra",
+   "type": "Container management",
    "win": [
-    "`npm install -g billion-context --prefix=~/.local`",
-    "Windows ke liye Official README dekhein."
+    "Docker Desktop chahiye",
+    "`sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher`",
+    "Browser mein https://localhost kholein"
    ]
   },
-  "archived": "2026-11-10"
+  "archived": "2026-12-11"
  },
  "ravindu644/Droidspaces-OSS": {
   "EN": {
@@ -4559,6 +4626,75 @@
    ]
   },
   "archived": "2026-11-11"
+ },
+ "ruvnet/ruflo": {
+  "EN": {
+   "and": [
+    "The README does not give a way to run it directly on Android.",
+    "Please see the official README: https://github.com/ruvnet/ruflo"
+   ],
+   "bani": "One AI alone struggles with big jobs. This project builds a swarm (a group) of agents that share the work, plus a console where you can watch them.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software companies, startups and AI automation teams.",
+   "kya": "A layer on top of Claude Code and Codex that puts many AI agents to work together.",
+   "need": "Say you need to write, test and review an app. Different agents can do those three jobs at once while you watch on one screen.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Claude Code"
+   ],
+   "rn": "Medium risk because the one-line install in the README runs a script from the internet (question 3), and the agents work with your code and account permissions (question 2).",
+   "type": "AI agent harness (command-line + Claude Code add-on)",
+   "win": [
+    "`npx ruflo@latest init wizard`",
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par seedha chalne ka tareeka README mein nahi diya gaya.",
+    "Please see the official README: https://github.com/ruvnet/ruflo"
+   ],
+   "bani": "Ek AI se bada kaam karwana mushkil tha. Is project ne agents ka ek 'swarm' (jhund) banaya jo kaam baant kar karta hai, aur ek console jisme aap unhe dekh sakte hain.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software companies, startups, AI automation teams.",
+   "kya": "Claude Code aur Codex ke upar chalne wala system jo kayi AI agents ko ek saath kaam par lagata hai.",
+   "lang": [
+    [
+     "TypeScript",
+     79.1
+    ],
+    [
+     "JavaScript",
+     14.6
+    ],
+    [
+     "Shell",
+     3.7
+    ],
+    [
+     "Other",
+     2.6
+    ]
+   ],
+   "need": "Maan lijiye aapko ek app ka code likhna, test karna aur review karna hai. Alag-alag agents ye teeno kaam ek saath kar sakte hain, aur aap ek screen par dekhte hain.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Claude Code"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ki one-line install command internet se script chalati hai (sawaal 3) aur ye agents aapke code/account ki permission ke saath chalte hain (sawaal 2).",
+   "t": "agent",
+   "type": "AI agent harness (command-line + Claude Code add-on)",
+   "win": [
+    "`npx ruflo@latest init wizard`",
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-11"
  },
  "shadcn/improve": {
   "EN": {
@@ -4986,6 +5122,120 @@
    ]
   },
   "archived": "2026-11-12"
+ },
+ "tradermonty/claude-trading-skills": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Most investors have little time. This project gives ready workflows that build a disciplined process. It does not give buy/sell signals.",
+   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
+   "kahan": "Personal investing, finance learners, hobby traders.",
+   "kya": "A set of Claude skills that helps investors with market review, risk checks, trade plans and journaling.",
+   "need": "To give structure to your investing habit. Example: a daily market summary and a portfolio risk check in one flow.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai"
+   ],
+   "rn": "Medium risk because it relates to money decisions (you can lose money; this is not financial advice) and some skills need API keys (access passwords) (question 2).",
+   "type": "Claude Skills for investing",
+   "win": [
+    "Please see the official README: download a `.skill` file from the release and upload it in Claude"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Zyada tar investors ke paas time kam hota hai. Is project mein ready workflows hain jo ek disciplined process banate hain. Ye buy/sell signal nahi deta.",
+   "job": "Individual investors, ETF and dividend investors, traders, AI learners",
+   "kahan": "Personal investing, finance learners, hobby traders.",
+   "kya": "Claude ke liye skills ka set jo investors ko market review, risk check, trade plan aur journal banane mein madad karta hai.",
+   "lang": [
+    [
+     "Python",
+     99.1
+    ],
+    [
+     "Other",
+     0.9
+    ]
+   ],
+   "need": "Investing ki aadat ko structure dene ke liye. Example: roz subah market ka summary aur apne portfolio ka risk check ek hi flow mein.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye financial decisions se juda hai (loss ho sakta hai, ye financial advice nahi hai) aur kuch skills ke liye API keys chahiye (sawaal 2).",
+   "t": "agent",
+   "type": "Claude Skills for investing",
+   "win": [
+    "Official README dekhein: release se `.skill` file download karke Claude mein upload karein"
+   ]
+  },
+  "archived": "2026-12-11"
+ },
+ "unslothai/unsloth": {
+  "EN": {
+   "and": [
+    "Not for Android."
+   ],
+   "bani": "Running and training models locally used to need many separate tools. Unsloth built one local interface that supports many model formats and families.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "AI research, startups and students trying models on their own laptop or GPU.",
+   "kya": "A desktop app where you can both run and train AI models (teach them new things).",
+   "need": "If you want to tune a small model on your own notes, this gives a click-based screen instead of code. Like pressing buttons in a spreadsheet rather than writing formulas.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the README offers an optional command that runs a script from the internet (question 3). The safer way is the app from the official download page.",
+   "type": "Local AI app (run and train)",
+   "win": [
+    "Download the Windows app (.exe) from the official page, or with Winget: `winget install --id UnslothAI.Unsloth -e`",
+    "The run-from-internet script command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Models ko local chalane aur train karne ke liye alag-alag tools lagte the. Unsloth ne ek local UI banayi jo kai model formats aur families ko support karti hai.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "AI research, startups, students jo apne laptop ya GPU par models try karte hain.",
+   "kya": "Desktop app jisme aap AI models chala bhi sakte hain aur train (naya seekhana) bhi.",
+   "lang": [
+    [
+     "Python",
+     61.5
+    ],
+    [
+     "TypeScript",
+     35.2
+    ],
+    [
+     "Other",
+     3.3
+    ]
+   ],
+   "need": "Agar aap apne notes par chhota model tune karna chahte hain, to ye buttons wala interface deta hai. Jaise Excel mein formula likhne ki jagah buttons dabana.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ek optional command deta hai jo internet se script chalati hai (sawaal 3). Safe raasta: app ko official download page se lein.",
+   "t": "agent",
+   "type": "Local AI app (run + train)",
+   "win": [
+    "Official page se Windows app (.exe) download karein, ya Winget se: `winget install --id UnslothAI.Unsloth -e`",
+    "Internet-script wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-11"
  },
  "vercel-labs/agent-browser": {
   "EN": {

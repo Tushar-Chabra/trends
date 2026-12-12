@@ -119,69 +119,6 @@
   },
   "archived": "2026-12-07"
  },
- "BitterSecurity/Decepticon": {
-  "EN": {
-   "and": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ],
-   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, penetration-test firms",
-   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
-   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
-   "type": "Autonomous red-team (hacking) agent",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ],
-   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, pentest firms",
-   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
-   "lang": [
-    [
-     "Python",
-     74.7
-    ],
-    [
-     "TypeScript",
-     12.6
-    ],
-    [
-     "Go",
-     11.4
-    ],
-    [
-     "Other",
-     1.3
-    ]
-   ],
-   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
-   "t": "sec",
-   "type": "Autonomous red-team (hacking) agent",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-11"
- },
  "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
@@ -1403,6 +1340,53 @@
   },
   "archived": "2026-12-06"
  },
+ "XiaomingX/ai-money-maker-handbook": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "After AI arrived, people look for extra-income ideas but the info is scattered. The author collected links, cases and tips in one place.",
+   "job": "students, freelancers, content creators, founders, AI learners",
+   "kahan": "Freelancers, indie makers, small startups, content creators.",
+   "kya": "A list of ways, tools and platforms for earning side income with AI. The README is written in Chinese.",
+   "need": "Say you have a job and want a small side project. You find advice like 'build an audience with content' and 'sell the shovels, not dig the gold', plus links to startup articles. It is reading material, not an app.",
+   "plat": [
+    "Web app"
+   ],
+   "rn": "Low risk because it is only reading links; nothing to install and no account access. Judge any income promise with your own research.",
+   "type": "Resource list (a side-income guide written in Chinese)",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Log AI ke baad extra kamai ke idea dhoondhte hain par sab bikhra hua hai. Author ne links, case studies aur suggestions ek jagah jama kiye.",
+   "job": "students, freelancers, content creators, founders, AI learners",
+   "kahan": "Freelancers, indie makers, chhote startups, content creators.",
+   "kya": "AI se side income kamane ke tareeke, tools aur platforms ki ek list. README Chinese mein hai.",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100
+    ]
+   ],
+   "need": "Maan lijiye aap job ke saath kuch alag try karna chahte hain. Yahan 'content se traffic lao' aur 'tools becho, sone ki khudai nahi' jaisi salah aur startup articles ke links milte hain. Ye sirf padhne ki list hai, koi app nahi.",
+   "plat": [
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki isme sirf padhne ke links hain; install ya account access nahi chahiye. Kamai ke wade ko apni research se parakhein.",
+   "t": "life",
+   "type": "Resource list (Chinese mein likhi AI side-income guide)",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-12"
+ },
  "ZhuLinsen/daily_stock_analysis": {
   "EN": {
    "and": [
@@ -1925,6 +1909,73 @@
   },
   "archived": "2026-11-20"
  },
+ "bitcoin/bitcoin": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Bitcoin needs software that checks all payments without a middleman. Bitcoin Core does that and can also include a wallet and a window-based screen.",
+   "job": "developers, students, fintech founders, security researchers",
+   "kahan": "Fintech, payments, blockchain research",
+   "kya": "The official source code of Bitcoin Core, which joins the Bitcoin network and checks every block and payment.",
+   "need": "If you want to run your own node or learn how blockchains work, this is the base. Example: a small shop owner can run a node to confirm for themselves that a payment really arrived.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk: it is a well-known open source project and the README points to the official site for ready-made downloads. Note that it handles money, so download only from bitcoincore.org.",
+   "type": "Bitcoin Core software (full node + wallet)",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Bitcoin ko chalane ke liye aisa software chahiye jo bina kisi beech wale ke sab lenden verify kare. Bitcoin Core wahi kaam karta hai aur optional wallet aur window wala interface bhi deta hai.",
+   "job": "developers, students, fintech founders, security researchers",
+   "kahan": "Fintech, payments, blockchain research",
+   "kya": "Bitcoin Core ka official source code: ye Bitcoin network se judkar har block aur transaction check karta hai.",
+   "lang": [
+    [
+     "C++",
+     40.2
+    ],
+    [
+     "C",
+     32.6
+    ],
+    [
+     "Python",
+     18.1
+    ],
+    [
+     "TypeScript",
+     4.7
+    ],
+    [
+     "Other",
+     4.4
+    ]
+   ],
+   "need": "Agar aap node chalana ya blockchain samajhna chahte hain to ye base hai. Example: ek chhota dukaandaar apna node chalakar khud verify kar sakta hai ki payment sach mein aayi.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye well-known open source project hai; README bhi bolta hai ki ready binary official site se lein. Dhyan rahe: ye paisa sambhalne wala software hai, isliye sirf bitcoincore.org se download karein.",
+   "t": "infra",
+   "type": "Bitcoin Core software (full node + wallet)",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-12"
+ },
  "block/buzz": {
   "EN": {
    "and": [
@@ -2113,61 +2164,6 @@
    ]
   },
   "archived": "2026-12-09"
- },
- "cloudflare/security-audit-skill": {
-  "EN": {
-   "and": [
-    "It does not run on Android (it is a computer tool)."
-   ],
-   "bani": "Cloudflare's team saw that one agent alone misses things when it checks code. They built a skill where different agents do different jobs and check each other's work again.",
-   "job": "Developers, security engineers, AI automation learners.",
-   "kahan": "Software companies, security teams, open source projects.",
-   "kya": "This skill teaches the agent to check code security in 6 steps: first understand the code, then look for weak spots, then test each weak spot again, and finally write a report.",
-   "need": "For people who want to find a vulnerability (a weak spot in code that someone could misuse) in their own code. For example, you built a small app and want it checked before launch.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because this skill lets the agent read your whole code folder and run work on it (question 2). It is made for defence, but run it only on your own code.",
-   "type": "A skill (a ready-made instruction pack) that turns an AI coding agent into a security checker",
-   "win": [
-    "You need Node.js. In the terminal (the text window where you type commands) of your project folder, run:",
-    "`npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`",
-    "For the whole computer: add `--global` at the end of the same command."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi chalta (ye computer ka tool hai)."
-   ],
-   "bani": "Cloudflare ki team ne dekha ki ek agent akela code check kare to cheezein chhoot jati hain. Unhone ek skill banayi jisme alag-alag agents alag kaam karte hain aur ek doosre ki baat dobara check karte hain.",
-   "job": "Developers, security engineers, AI automation learners.",
-   "kahan": "Software companies, security teams, open source projects.",
-   "kya": "Ye skill agent ko 6 steps mein code ki security check karna sikhati hai: pehle code samajhna, phir kamiyan dhoondhna, phir har kami ko dobara test karna, aur end mein report banana.",
-   "lang": [
-    [
-     "Other",
-     100
-    ]
-   ],
-   "need": "Un logon ke liye jo apne code mein security vulnerability (code ki kami jise koi galat use kar sake) dhoondhna chahte hain. Jaise aapne ek chhota app banaya aur launch se pehle check karwana hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye skill agent ko aapke poore code folder ko padhne aur kaam chalane deti hai (sawaal 2). Ye defence ke liye bani hai, lekin sirf apne code par chalayein.",
-   "t": "sec",
-   "type": "Skill (ready-made instruction pack) jo AI coding agent ko security checker banata hai",
-   "win": [
-    "Node.js chahiye. Apne project folder ke terminal mein chalayein:",
-    "`npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`",
-    "Poore computer ke liye: ussi command ke end mein `--global` jodein."
-   ]
-  },
-  "archived": "2026-12-07"
  },
  "cursor/plugins": {
   "EN": {
@@ -2611,71 +2607,6 @@
    ]
   },
   "archived": "2026-12-10"
- },
- "garrytan/gbrain": {
-  "EN": {
-   "and": [
-    "Please see the official README: the README has no Android tablet steps."
-   ],
-   "bani": "AI agents forget everything when a chat ends. This project stores facts with their sources, lets you correct or remove them, and lets different agents like Claude Code and Codex use the same memory. Made by Garry Tan.",
-   "job": "AI automation developer, solo founder, product manager, researcher.",
-   "kahan": "Startups, consulting, and research teams that use AI agents daily.",
-   "kya": "Gives an AI agent a memory that saves facts with their sources and can be shared across agents.",
-   "need": "If you use AI often, repeating context is tiring. Example: you say once 'my client is Mr. Sharma, report due Friday', and the next agent remembers too.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "ChatGPT",
-    "Cursor",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Medium risk because the hosted install runs a script from the internet (question 3) and the memory connects to your agent accounts (question 2).",
-   "type": "AI memory layer",
-   "win": [
-    "`bun install -g github:garrytan/gbrain#stable`",
-    "Please see the official README: this project's hosted installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: README mein Android tablet ke steps nahi hain."
-   ],
-   "bani": "AI agents baat khatam hote hi sab bhool jate hain. Yeh project facts ko sahi source ke saath store karta hai, aap unhe sudhaar (correct) ya hata sakte hain, aur wahi memory Claude Code, Codex jaise alag agents use kar sakte hain. Made by Garry Tan.",
-   "job": "AI automation developer, solo founder, product manager, researcher.",
-   "kahan": "Startups, consulting, research teams jo AI agents roz use karte hain.",
-   "kya": "AI agent ke liye ek yaadasht (memory) banata hai jo facts ko unke source ke saath save karti hai aur kai agents mein share hoti hai.",
-   "lang": [
-    [
-     "TypeScript",
-     98.1
-    ],
-    [
-     "Other",
-     1.9
-    ]
-   ],
-   "need": "Agar aap AI se lagataar kaam karwate hain, to har baar context batana thakane wala hai. Example: aap ek baar likhein 'mera client Sharma ji hai, report Friday ko', agla agent bhi yaad rakhega.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "ChatGPT",
-    "Cursor",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki hosted install internet se seedhi script chalata hai (sawaal 3) aur memory aapke agents ke accounts se judti hai (sawaal 2).",
-   "t": "agent",
-   "type": "AI memory layer",
-   "win": [
-    "`bun install -g github:garrytan/gbrain#stable`",
-    "Official README dekhein: is project ka hosted installer internet se script chalata hai, isliye woh command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-11-11"
  },
  "getarcaneapp/arcane": {
   "EN": {
@@ -4558,75 +4489,6 @@
   },
   "archived": "2026-12-10"
  },
- "ruvnet/RuView": {
-  "EN": {
-   "and": [
-    "Please see the official README: it needs ESP32 hardware; tablet steps are not shown in the README excerpt."
-   ],
-   "bani": "Cameras raise privacy worries. This project reads changes in the WiFi signal (CSI, fine signal detail) to guess pose, movement and breathing. It connects to smart-home tools like Home Assistant.",
-   "job": "IoT engineer, smart-home developer, healthcare tech researcher, embedded developer.",
-   "kahan": "Smart homes, elder care, security and research labs.",
-   "kya": "Uses ordinary WiFi signals to detect people in a room and measure breathing and heart rate, with no camera.",
-   "need": "If you want to watch a room without a camera, this helps. Example: at night, an alert if an elderly person's breathing stops.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux",
-    "ESP32 hardware"
-   ],
-   "rn": "Medium risk because special hardware and models come from outside sites (question 4), and people's privacy needs care.",
-   "type": "WiFi sensing system",
-   "win": [
-    "`npx @ruvnet/ruview@0.9.1 doctor`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: ESP32 hardware chahiye, tablet par seedhe chalane ke steps README mein alag hain."
-   ],
-   "bani": "Camera privacy ka masla banate hain. Yeh project WiFi signal ke badalne (CSI, signal ka detail) ko padh kar pose, movement aur breathing ka andaza lagata hai. Smart home jaise Home Assistant se judta hai.",
-   "job": "IoT engineer, smart-home developer, healthcare tech researcher, embedded developer.",
-   "kahan": "Smart homes, elder care, security aur research labs.",
-   "kya": "Normal WiFi signal se kamre mein logon ko detect karta hai, saans aur heart rate naapta hai, bina camera ke.",
-   "lang": [
-    [
-     "Rust",
-     45.6
-    ],
-    [
-     "Python",
-     15.3
-    ],
-    [
-     "JavaScript",
-     14.8
-    ],
-    [
-     "TypeScript",
-     11.5
-    ],
-    [
-     "Other",
-     12.8
-    ]
-   ],
-   "need": "Agar aap bina camera ke room mein presence ya bimar vyakti ki saans monitor karna chahte hain, to yeh idea kaam aata hai. Example: raat ko dadi ji ke kamre mein saans ruk jaye to alert aa jaye.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux",
-    "ESP32 hardware"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki special hardware aur models bahar ki site se download hote hain (sawaal 4) aur logon ki privacy ka dhyan rakhna zaroori hai.",
-   "t": "device",
-   "type": "WiFi sensing system",
-   "win": [
-    "`npx @ruvnet/ruview@0.9.1 doctor`"
-   ]
-  },
-  "archived": "2026-11-11"
- },
  "ruvnet/ruflo": {
   "EN": {
    "and": [
@@ -4811,6 +4673,63 @@
    ]
   },
   "archived": "2026-11-23"
+ },
+ "stablyai/orca": {
+  "EN": {
+   "and": [
+    "The README mentions a mobile app; see the official README for tablets."
+   ],
+   "bani": "Watching one coding agent do one task is slow. Orca made parallel workspaces where a coordinator agent runs several worker agents and you watch all of them in one place.",
+   "job": "developers, Claude Code users, automation builders, founders",
+   "kahan": "Software teams, startups and solo developers who use their own Claude Code or Codex.",
+   "kya": "An agent IDE where bots work in parallel; you can give them work from Slack or your phone.",
+   "need": "You write a bug report in Slack and come back to a tested pull request (a proposed code change). Like giving a task to an assistant and finding the report on your desk later.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because it lets your Claude Code or Codex act from Slack, Linear or GitHub, so agents get access to your code and accounts (question 2).",
+   "type": "Agent IDE (desktop and mobile)",
+   "win": [
+    "Get the Windows build from Orca's official download page.",
+    "After installing, connect your own Claude Code or Codex."
+   ]
+  },
+  "R": {
+   "and": [
+    "README mein mobile app ka zikr hai; tablet ke liye official README dekhein."
+   ],
+   "bani": "Ek coding agent ko ek kaam par dekhna slow hota hai. Orca ne parallel workspaces banaye jahan coordinator agent kai worker agents chalata hai aur aap sab ek jagah dekhte hain.",
+   "job": "developers, Claude Code users, automation builders, founders",
+   "kahan": "Software teams, startups, solo developers jo apna Claude Code ya Codex use karte hain.",
+   "kya": "Agent IDE jisme bots ek saath kaam karte hain; aap Slack ya phone se unhe kaam de sakte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     96.9
+    ],
+    [
+     "Other",
+     3.1
+    ]
+   ],
+   "need": "Aap Slack mein bug likh dein aur lautkar tested pull request (code change ki request) payein. Jaise assistant ko kaam bolkar nikal jana aur report mez par milna.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye aapke Claude Code ya Codex ko Slack, Linear ya GitHub se kaam karne deta hai, yaani agents ko aapke code aur accounts tak access milti hai (sawaal 2).",
+   "t": "agent",
+   "type": "Agent IDE (desktop + mobile)",
+   "win": [
+    "Orca ke official download page se Windows build lein.",
+    "Install ke baad apna Claude Code ya Codex jodein."
+   ]
+  },
+  "archived": "2026-12-12"
  },
  "storytold/artcraft": {
   "EN": {
@@ -5500,6 +5419,69 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "zed-industries/gpui": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Fast desktop apps were hard to build. GPUI draws straight through the graphics system (Metal, DirectX 11, wgpu) at 120fps and lets you write layout in a Tailwind-like style.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "A GPU-powered UI framework for Rust from the makers of the Zed editor and Delta. It runs on desktop and in the browser (WebAssembly).",
+   "need": "If you want to build your own text editor or a small tool that feels smooth, GPUI handles the screen work. Like getting a ready foundation instead of digging your own. The README says it is pre-1.0, so the API can change.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "rn": "Low risk because it is an open-source library (Apache-2.0) and asks for no account or install script. Being pre-1.0, updates may break things.",
+   "type": "UI framework (a code toolkit for building app screens in Rust)",
+   "win": [
+    "Install Rust (`rustup update stable`).",
+    "To run an example, clone the repo and use: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Tez desktop apps banana mushkil tha. GPUI seedha graphics system (Metal, DirectX 11, wgpu) se 120fps par draw karta hai aur layout Tailwind jaisa likhne deta hai.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "GPU se chalne wala UI framework Rust ke liye, jo Zed editor aur Delta ke makers ne banaya. Desktop aur browser (WebAssembly) dono par chalta hai.",
+   "lang": [
+    [
+     "Rust",
+     89.0
+    ],
+    [
+     "TypeScript",
+     4.3
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Agar aap apna text editor ya chhota tool banana chahte hain jo bilkul smooth chale, to GPUI screen ka kaam sambhalta hai. Jaise ghar banate time naya plot nahi, ready neev mil jaye. README batata hai ki ye abhi pre-1.0 hai aur API badal sakti hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek open-source library hai (Apache-2.0) aur koi account ya install-script nahi maangti. Bas pre-1.0 hone se updates mein cheezein toot sakti hain.",
+   "t": "infra",
+   "type": "UI framework (Rust mein app ki screen banane ka code-toolkit)",
+   "win": [
+    "Rust install karein (`rustup update stable`).",
+    "Example chalane ke liye repo clone karke: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "archived": "2026-12-12"
  },
  "zed-industries/zed": {
   "EN": {

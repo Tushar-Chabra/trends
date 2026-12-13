@@ -696,6 +696,207 @@
   },
   "archived": "2026-11-16"
  },
+ "KKKKhazix/khazix-skills": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "A well-known Chinese AI writer used these skills in his own projects for a long time. When they proved useful, he shared them openly. One skill scans your disk and suggests cleanup, one lets several AI helpers work together, and one writes a long research report.",
+   "job": "AI learners, Claude Code users, content creators, researchers, automation builders",
+   "kahan": "Content writing, market research, computer cleanup, AI agent teams.",
+   "kya": "A set of 7 everyday AI skills from one creator. A skill is a ready-made set of instructions you give to an AI agent.",
+   "need": "If you ask an AI for the same kind of job again and again, rewriting the prompt gets tiring. For example, a blogger could ask the same skill for a topic research report each week. The README is mostly in Chinese.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because a skill like storage-analyzer reads the whole disk and can remove files, so the agent needs file permission (question 2). Read each skill's folder yourself before installing.",
+   "type": "Collection of 7 AI skills",
+   "win": [
+    "In Claude Code, run: `/plugin marketplace add KKKKhazix/khazix-skills`",
+    "Then: `/plugin install khazix-skills@khazix-skills`",
+    "Keep the whole skill folder together; the SKILL.md file alone is not enough."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Made by ek Chinese AI creator, jo apne projects mein ye skills kaafi time se chala raha tha. Jab kaam kar gaye, to open-source kar diye. Ek skill disk scan karke safai batata hai, ek AI agents ko aapas mein milakar kaam karwata hai, ek lambi research report banata hai.",
+   "job": "AI learners, Claude Code users, content creators, researchers, automation builders",
+   "kahan": "Content writing, market research, computer ki safai, AI agent teams.",
+   "kya": "Ek creator ke 7 roz ke kaam aane wale AI Skills ka set. Skill matlab AI agent ko diye jaane wale ready-made instructions.",
+   "lang": [
+    [
+     "Python",
+     48.4
+    ],
+    [
+     "JavaScript",
+     19.4
+    ],
+    [
+     "TypeScript",
+     16.1
+    ],
+    [
+     "Shell",
+     9.7
+    ],
+    [
+     "Other",
+     6.4
+    ]
+   ],
+   "need": "Agar aap bar-bar AI se ek hi tarah ka kaam karwate ho, to har baar prompt likhna thaka deta hai. Example: ek blogger har hafte topic research ke liye ek hi skill se report mangwa sakta hai. README zyada tar Chinese mein hai.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki storage-analyzer jaisa skill poori disk padhta hai aur files hata sakta hai, to agent ko files ki permission deni padti hai (sawaal 2). Install se pehle har skill ka folder khud padh lein.",
+   "t": "agent",
+   "type": "AI Skills collection (7 skills)",
+   "win": [
+    "Claude Code mein ye command chalayein: `/plugin marketplace add KKKKhazix/khazix-skills`",
+    "Phir: `/plugin install khazix-skills@khazix-skills`",
+    "Skill ka poora folder ek saath rakhein, sirf SKILL.md kaafi nahi."
+   ]
+  },
+  "archived": "2026-12-13"
+ },
+ "MervinPraison/PraisonAI": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Banks and hospitals do not want to send private data outside. So this project puts agents, memory, tools and chat bots in one place, and it can also use a model that lives on your own machine.",
+   "job": "developers, AI engineers, automation builders, founders, AI learners",
+   "kahan": "Banking, insurance, hospitals, customer support bots.",
+   "kya": "A Python toolkit for building AI agents that can run on your own computer, even without internet.",
+   "need": "If you want an AI helper on Telegram or Slack around the clock without handing data to others, this fits. For example, a small clinic could answer patient questions with a local agent.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the README's one-line installer runs a script from the internet (question 3), and the bot connects to accounts such as Telegram or Slack (question 2). Installing with pip is safer.",
+   "type": "AI agent framework (Python)",
+   "win": [
+    "Install Python, then run: `pip install praisonai`",
+    "Set your API key: `export OPENAI_API_KEY=\"your-api-key\"` (Windows PowerShell uses a different way, see the README).",
+    "For the desktop app, take the Windows version from the releases page on github.com."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Banks aur hospitals jaisi jagah apna data bahar bhejna nahi chahti. Isliye ek aisa framework banaya gaya jisme agents, memory, tools aur bots ek hi jagah milte hain, aur local model bhi chalta hai.",
+   "job": "developers, AI engineers, automation builders, founders, AI learners",
+   "kahan": "Banking, insurance, hospitals, customer support bots.",
+   "kya": "Python mein AI agents banane ka framework, jo aapke apne computer par, internet ke bina bhi chal sakta hai.",
+   "lang": [
+    [
+     "Python",
+     83.8
+    ],
+    [
+     "TypeScript",
+     12.8
+    ],
+    [
+     "Other",
+     3.4
+    ]
+   ],
+   "need": "Agar aap apna AI assistant Telegram ya Slack par 24 ghante chalana chahte ho, bina data kisi ko diye, to ye kaam aata hai. Example: ek clinic apne patients ke sawaalon ka jawab local agent se de sakti hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ka one-line installer internet se script chalata hai (sawaal 3), aur bot Telegram, Slack jaise accounts se jud jata hai (sawaal 2). Pip se install karna zyada safe hai.",
+   "t": "agent",
+   "type": "AI agent framework (Python)",
+   "win": [
+    "Python install karke chalayein: `pip install praisonai`",
+    "Apni API key set karein: `export OPENAI_API_KEY=\"your-api-key\"` (Windows PowerShell mein alag tarika hota hai, README dekhein).",
+    "Desktop app ke liye github.com par releases page se Windows version lein."
+   ]
+  },
+  "archived": "2026-12-13"
+ },
+ "MiniMax-AI/minimax-code": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "In long coding sessions agents forgot earlier work. This project added the Bunny coordinator (preview) with a working-state ledger, and compacts context so the thread of work is not lost.",
+   "job": "developers, AI engineers, automation builders, DevOps",
+   "kahan": "Software teams, CI pipelines, companies building editor plugins.",
+   "kya": "Open-source coding agent `mcode`: a terminal screen (TUI), a headless CLI (for CI), TypeScript and Python SDKs, and an ACP server for editors. Works with a MiniMax account or your own API key.",
+   "need": "If you add something new to a big project every day, you do not have to explain everything again. Like an assistant who keeps a diary. It can also run with OpenAI, Anthropic and Gemini protocols.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Terminal"
+   ],
+   "rn": "Medium risk because the agent works on your computer's files and commands (question 2), and the official installers in the README run a script from the internet (question 3).",
+   "type": "Coding agent (an AI programmer that runs in the terminal)",
+   "win": [
+    "Install Node.js 22.19 or newer.",
+    "In Command Prompt run: `npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3`",
+    "Reopen the terminal and run `mcode --version`.",
+    "For the PowerShell installer: Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Lambi coding sessions mein agent purani baatein bhool jata tha. Is project ne Bunny coordinator (preview) banaya jo working-state ledger rakhta hai, aur context ko compact karta hai taaki kaam ka thread na toote.",
+   "job": "developers, AI engineers, automation builders, DevOps",
+   "kahan": "Software teams, CI pipelines, editor plugins banane wali companies.",
+   "kya": "Open-source coding agent `mcode`: terminal TUI, headless CLI (CI ke liye), TypeScript aur Python SDKs, aur editors ke liye ACP server. MiniMax account ya apni API key se chalta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     95.3
+    ],
+    [
+     "Other",
+     4.7
+    ]
+   ],
+   "need": "Agar aap ek bade project mein roz kuch naya jodte hain, to agent ko har baar sab samjhana nahi padta. Jaise ek assistant jiske paas diary ho. Ye OpenAI, Anthropic aur Gemini protocols ke saath bhi chal sakta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Terminal"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke computer ki files aur commands par kaam karta hai (sawaal 2), aur README ke official installers internet se script chalate hain (sawaal 3).",
+   "t": "agent",
+   "type": "Coding agent (terminal mein chalne wala AI programmer)",
+   "win": [
+    "Node.js 22.19+ install karein.",
+    "Command Prompt mein: `npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3`",
+    "Terminal dobara kholkar `mcode --version` chalayein.",
+    "PowerShell installer ke liye: Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-13"
+ },
  "NVIDIA/SkillEvaluator": {
   "EN": {
    "and": [
@@ -1175,69 +1376,6 @@
   },
   "archived": "2026-11-19"
  },
- "The-PR-Agent/pr-agent": {
-  "EN": {
-   "and": [
-    "Please see the official README: on a tablet it can be set up through the GitHub Action in a browser"
-   ],
-   "bani": "Code review takes time and teams wait long for first feedback. The community continued Qodo's legacy project, which reads PRs on GitHub, GitLab and others and gives AI feedback.",
-   "job": "Developers, tech leads, DevOps engineers, open-source maintainers.",
-   "kahan": "Software teams, startups, open-source projects.",
-   "kya": "An open-source AI code reviewer. It comments on pull requests (proposed code changes) with a review, summary and suggestions.",
-   "need": "If you write code in a team or alone, it acts as a first reviewer. It is like asking a friend to check your exam paper before the teacher does.",
-   "plat": [
-    "GitHub Action",
-    "CLI",
-    "Docker",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because it needs access to your repo and an AI provider API key (question 2). Keep the key in a secret store.",
-   "type": "AI code review",
-   "win": [
-    "Install Python, then run `pip install \"pr-agent[github]\"`",
-    "See the official README"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: tablet par GitHub Action ke through browser se set up ho sakta hai"
-   ],
-   "bani": "Code review mein time lagta hai aur team ko pehla feedback der se milta hai. Qodo ka legacy project community ne sambhal liya, jo GitHub, GitLab jaise platforms par PR ko AI se padhkar feedback deta hai.",
-   "job": "Developers, tech leads, DevOps engineers, open-source maintainers.",
-   "kahan": "Software teams, startups, open-source projects.",
-   "kya": "Open-source AI code reviewer: pull request (code badlav ka proposal) par comment karke review, summary aur suggestions deta hai.",
-   "lang": [
-    [
-     "Python",
-     97.3
-    ],
-    [
-     "Other",
-     2.7
-    ]
-   ],
-   "need": "Agar aap team mein code likhte hain ya akele project chalate hain, to ye pehla reviewer ban jata hai. Jaise exam copy teacher ko dene se pehle dost se check karwa lena.",
-   "plat": [
-    "GitHub Action",
-    "CLI",
-    "Docker",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ise aapke repo ka access aur AI provider ki API key (OpenAI_KEY) chahiye (sawaal 2). Key ko secret mein rakhein.",
-   "t": "agent",
-   "type": "AI code review",
-   "win": [
-    "Python install karein, phir `pip install \"pr-agent[github]\"` chalayein",
-    "Official README dekhein"
-   ]
-  },
-  "archived": "2026-11-12"
- },
  "TheAlgorithms/Java": {
   "EN": {
    "and": [
@@ -1339,6 +1477,55 @@
    ]
   },
   "archived": "2026-12-06"
+ },
+ "VoltAgent/awesome-design-md": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "AI-built pages often look different every time. A DESIGN.md is a plain text file with colors, fonts and rules, so the AI keeps one consistent style.",
+   "job": "designers, web developers, freelancers, founders",
+   "kahan": "Web design agencies, startups, solo builders",
+   "kya": "A collection of DESIGN.md files that describe the design style of well-known websites.",
+   "need": "If you ask AI to build screens, drop the file into your project. Example: a freelancer can give a client's landing page the look of a site they like.",
+   "plat": [
+    "Web app",
+    "Claude Code"
+   ],
+   "rn": "Low risk because these are only text files (questions 1-5 all no); just respect a brand's rules when copying its style.",
+   "type": "Design reference files for AI agents",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "AI se page banwaane par look aksar alag-alag aata hai. DESIGN.md ek simple text file hai jisme colors, fonts aur rules likhe hote hain, taaki AI wahi style follow kare.",
+   "job": "designers, web developers, freelancers, founders",
+   "kahan": "Web design agencies, startups, solo builders",
+   "kya": "Mashhoor websites ke design style ko DESIGN.md files mein likhkar diya gaya collection.",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100
+    ]
+   ],
+   "need": "Agar aap AI se UI banwate hain to file project mein daal dein. Example: ek freelancer client ke landing page ko kisi pasand ki site jaisa look dilwa sakta hai.",
+   "plat": [
+    "Web app",
+    "Claude Code"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf markdown text files hain (sawaal 1-5 sab no); bas kisi brand ka design copy karte time unke rules ka dhyan rakhein.",
+   "t": "life",
+   "type": "Design reference files for AI agents",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-13"
  },
  "XiaomingX/ai-money-maker-handbook": {
   "EN": {
@@ -1652,71 +1839,6 @@
    ]
   },
   "archived": "2026-12-05"
- },
- "anthropics/claude-quickstarts": {
-  "EN": {
-   "and": [
-    "It does not run on a phone; these are demos for a computer."
-   ],
-   "bani": "Developers wanted to build apps with the Claude API, but starting from a blank page is hard. So Anthropic gave small examples that already run.",
-   "job": "Developers, AI automation learners, freelancers.",
-   "kahan": "Support teams, data teams, automation projects.",
-   "kya": "Anthropic's official demo projects: ready examples like a customer support agent, a financial data analyst, computer use, browser use and a coding agent, all using the Claude API.",
-   "need": "If you are learning to build agents, you can start from a ready example. Example: open the customer support agent folder and add your own company FAQ.",
-   "plat": [
-    "Demos that run on a computer (Python / TypeScript)"
-   ],
-   "rn": "Medium risk because the demos need a Claude API key (a secret password for the service) and the computer use demo can control a whole desktop (question 2). Run it in a VM (a safe pretend computer) or a separate machine.",
-   "type": "A collection of official starter projects",
-   "win": [
-    "First create a Claude API key (from the Anthropic console).",
-    "Open the folder of the quickstart you want and follow the steps in its README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Phone par nahi; ye computer par chalne wale demos hain."
-   ],
-   "bani": "Developers ko Claude API se app banana seekhna tha, lekin khali page se shuru karna mushkil hai. Isliye Anthropic ne chhote, chalne wale examples diye.",
-   "job": "Developers, AI automation learners, freelancers.",
-   "kahan": "Support teams, data teams, automation projects.",
-   "kya": "Anthropic ke official demo projects: customer support agent, financial data analyst, computer use, browser use aur coding agent jaise ready examples Claude API ke saath.",
-   "lang": [
-    [
-     "TypeScript",
-     43.6
-    ],
-    [
-     "Python",
-     38.7
-    ],
-    [
-     "Shell",
-     10.3
-    ],
-    [
-     "JavaScript",
-     4.0
-    ],
-    [
-     "Other",
-     3.4
-    ]
-   ],
-   "need": "Aap agent banana seekh rahe hain to ready example se shuru kar sakte hain. Example: customer support agent ka folder kholkar apni company ka FAQ jod dein.",
-   "plat": [
-    "Computer par chalne wale demo (Python / TypeScript)"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki demos ko Claude API key chahiye aur computer use demo poore desktop ko control kar sakta hai (sawaal 2). VM ya alag machine mein chalayein.",
-   "t": "agent",
-   "type": "Official starter projects ka collection",
-   "win": [
-    "Pehle Claude API key banayein (Anthropic console se).",
-    "Jo quickstart chahiye uska folder kholein aur uski README ke steps follow karein."
-   ]
-  },
-  "archived": "2026-11-12"
  },
  "anthropics/formal-math": {
   "EN": {
@@ -2608,6 +2730,81 @@
   },
   "archived": "2026-12-10"
  },
+ "forcedotcom/sf-skills": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "AI agents often got newer Salesforce methods wrong. Salesforce and the community wrote skills (guides written for the agent) and packed them into plugins with hooks and MCP servers (connectors to other tools).",
+   "job": "developers, AI engineers, Claude Code users, automation builders, Salesforce admins",
+   "kahan": "Companies that use Salesforce, CRM and sales teams, IT service firms.",
+   "kya": "A library of AI agent skills for Salesforce: topics such as Apex, Flow, SOQL, Lightning Web Components, permission sets and Agentforce agents.",
+   "need": "Say your company keeps customer data in Salesforce and needs a new form. The agent reads these skills and builds and deploys the app the right way. The README warns that things can change fast.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Agentforce Vibes"
+   ],
+   "rn": "Medium risk because the agent can log in to your Salesforce org and deploy apps (question 2). Try it in a sandbox (a test org) first.",
+   "type": "Library of skills and plugins (add-ons that teach an AI agent about Salesforce)",
+   "win": [
+    "Install Node.js.",
+    "In Command Prompt run: `npx skills add forcedotcom/sf-skills`",
+    "For Claude Code, follow the official installation guide linked in the README."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "AI agent Salesforce ke naye tareeke aksar galat likhta tha. Salesforce aur community ne skills (agent ke liye likhi guides) banayi, jo plugins mein pack hokar hooks aur MCP servers ke saath aati hain.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, Salesforce admins",
+   "kahan": "Salesforce use karne wali companies, CRM aur sales teams, IT services firms.",
+   "kya": "Salesforce ke liye AI agent skills ki library: Apex, Flow, SOQL, Lightning Web Components, permission sets aur Agentforce agents jaise topics par.",
+   "lang": [
+    [
+     "Python",
+     35.1
+    ],
+    [
+     "JavaScript",
+     22.3
+    ],
+    [
+     "Shell",
+     20.2
+    ],
+    [
+     "TypeScript",
+     20.2
+    ],
+    [
+     "Other",
+     2.2
+    ]
+   ],
+   "need": "Maan lijiye aapki company Salesforce par customer data rakhti hai aur ek naya form chahiye. Agent in skills ko padhkar sahi tareeke se app banata aur deploy karta hai. README kehta hai ki cheezein tezi se badal sakti hain.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Agentforce Vibes"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke Salesforce org mein login karke apps deploy kar sakta hai (sawaal 2). Pehle sandbox (test org) mein try karein.",
+   "t": "agent",
+   "type": "Skills aur plugins ki library (AI agent ko Salesforce sikhane wale add-ons)",
+   "win": [
+    "Node.js install karein.",
+    "Command Prompt mein: `npx skills add forcedotcom/sf-skills`",
+    "Claude Code ke liye README ka official installation guide dekhein."
+   ]
+  },
+  "archived": "2026-12-13"
+ },
  "getarcaneapp/arcane": {
   "EN": {
    "and": [
@@ -3213,6 +3410,77 @@
   },
   "archived": "2026-11-23"
  },
+ "hindsightai/hindsight": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "AI agents often forget things or only replay old chat history. Hindsight builds a memory that helps the agent get better from experience, in a different way from RAG (searching documents) and knowledge graphs.",
+   "job": "developers, AI engineers, automation builders, researchers",
+   "kahan": "Customer support, AI assistant makers and research labs. Client libraries exist for Python and NPM.",
+   "kya": "A memory system for AI agents that does not just remember chats but learns over time.",
+   "need": "If your AI helper does different jobs every day, it should remember past mistakes and your preferences. Example: a support bot knows what problem a customer had before, so it does not ask the same questions again.",
+   "plat": [
+    "Docker",
+    "Python (pip)",
+    "Web app"
+   ],
+   "rn": "Low risk because it installs from an official Docker image or pip package and runs no internet script. Keep your own LLM API key private.",
+   "type": "Agent memory",
+   "win": [
+    "`pip install hindsight-api`",
+    "`export HINDSIGHT_API_LLM_API_KEY=sk-xxx`",
+    "A Docker way is also in the README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "AI agents aksar purani baat bhool jate hain ya sirf chat history dohrate hain. Hindsight ek aisi memory banata hai jo experience se agent ko behtar banati hai, RAG (documents mein search) aur knowledge graph se alag tareeke se.",
+   "job": "developers, AI engineers, automation builders, researchers",
+   "kahan": "Customer support, AI assistants banane wali companies, research labs. Client libraries Python aur NPM dono ke liye hain.",
+   "kya": "Agent ke liye memory system, jo sirf baat yaad nahi rakhta balki time ke saath seekhta bhi hai.",
+   "lang": [
+    [
+     "Python",
+     60.1
+    ],
+    [
+     "TypeScript",
+     22.4
+    ],
+    [
+     "Go",
+     8.1
+    ],
+    [
+     "MDX",
+     3.6
+    ],
+    [
+     "Other",
+     5.8
+    ]
+   ],
+   "need": "Agar aapka AI assistant roz alag-alag kaam karta hai, to use pichli galtiyan aur aapki pasand yaad rakhni chahiye. Example: customer-support bot ko pata ho ki ek customer pehle kaunsi problem se guzra tha, to wo dobara wahi sawaal nahi puchega.",
+   "plat": [
+    "Docker",
+    "Python (pip)",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official Docker image ya pip package se hota hai aur koi internet-script nahi chalti. Bas apni LLM API key apne paas surakshit rakhein.",
+   "t": "agent",
+   "type": "Agent memory",
+   "win": [
+    "`pip install hindsight-api`",
+    "`export HINDSIGHT_API_LLM_API_KEY=sk-xxx`",
+    "Docker ka tareeka bhi README mein hai"
+   ]
+  },
+  "archived": "2026-12-13"
+ },
  "homeassistant-ai/ha-mcp": {
   "EN": {
    "and": [
@@ -3320,6 +3588,61 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "jundot/omlx": {
+  "EN": {
+   "and": [
+    "Not for Android."
+   ],
+   "bani": "The author felt every LLM server forced a choice between ease and control. So they built one where everyday models stay pinned in memory and heavier ones swap in when needed.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "Coding on a Mac, personal AI assistants, small teams that do not want to send data outside.",
+   "kya": "An LLM server (a program that runs AI models) for Mac, controlled from the menu bar, that keeps earlier chat context cached.",
+   "need": "If you run a local model on a Mac with tools like Claude Code, re-reading the whole context each time feels slow. This reuses a cache, like keeping the last notebook page open.",
+   "plat": [
+    "Mac (Apple Silicon)"
+   ],
+   "rn": "Low risk. It runs models on your own Mac and installs from a .dmg or Homebrew; no run-from-internet script is shown in the README. Still, download only from the official Releases page.",
+   "type": "Local AI server (Mac app)",
+   "win": [
+    "This app is only for Apple Silicon Macs and does not run on a Windows laptop."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Author ko har LLM server mein convenience ya control, dono mein se ek chunna padta tha. Isliye unhone aisa server banaya jisme roz ke models memory mein pin rehte hain aur bhaari models zaroorat par swap hote hain.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "Mac par coding, personal AI assistants, chhoti teams jo data bahar nahi bhejna chahtin.",
+   "kya": "Mac ke liye LLM server (AI models chalane wala program) jo menu bar se control hota hai aur baatcheet ka purana hissa cache mein bacha leta hai.",
+   "lang": [
+    [
+     "Python",
+     80.7
+    ],
+    [
+     "Swift",
+     10.4
+    ],
+    [
+     "Other",
+     8.9
+    ]
+   ],
+   "need": "Agar aap Mac par Claude Code jaise tools ke saath local model chalate hain, to har baar poora context dobara padhna slow lagta hai. Ye cache se wahi kaam tezi se karta hai, jaise notebook ka pichla page khula rakhna.",
+   "plat": [
+    "Mac (Apple Silicon)"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye aapke Mac par model chalata hai aur .dmg ya Homebrew se install hota hai; README mein koi internet-script command nahi dikhi. Phir bhi download sirf official Releases page se karein.",
+   "t": "infra",
+   "type": "Local AI server (Mac app)",
+   "win": [
+    "Ye app sirf Apple Silicon Mac ke liye hai, Windows laptop par nahi chalta."
+   ]
+  },
+  "archived": "2026-12-13"
  },
  "kunkundi/crossdesk": {
   "EN": {
@@ -3521,69 +3844,6 @@
    ]
   },
   "archived": "2026-12-09"
- },
- "max-sixty/worktrunk": {
-  "EN": {
-   "and": [
-    "It does not run on Android (it is a computer tool)."
-   ],
-   "bani": "When several AI agents work at the same time, they bump into each other in one folder. This developer made a small tool that gives each job its own folder and branch.",
-   "job": "Developers, DevOps engineers (people who keep software running), people learning AI automation.",
-   "kahan": "Software teams, open source projects, getting coding done by AI agents.",
-   "kya": "It creates and switches Git worktrees (extra folder copies of one project, each on its own branch) with simple commands.",
-   "need": "For people who run many AI agents or work on many features at once. For example, one agent fixes a bug while another builds a new page, and they do not mess up each other's work.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk. It only runs on your own Git folders. The README (the project's main guide page) says you install it with Homebrew, Cargo or winget, and the Windows file is signed (SignPath).",
-   "type": "Command-line tool (Git worktree manager)",
-   "win": [
-    "In Windows Terminal (the text window where you type commands): `winget install max-sixty.worktrunk`",
-    "Then: `git-wt config shell install`",
-    "On Mac or Linux: `brew install worktrunk && wt config shell install`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par ye nahi chalta (ye computer ka tool hai)."
-   ],
-   "bani": "Jab AI agents ek saath kai kaam karte hain, to ek hi folder mein sab takra jate hain. Is developer ne ek chhota tool banaya jo har kaam ke liye alag folder aur branch deta hai.",
-   "job": "Developers, DevOps engineers, AI automation learners.",
-   "kahan": "Software teams, open source projects, AI agents se coding karwana.",
-   "kya": "Git worktree (ek hi project ke kai folder-copy, har ek par alag branch) ko aasaan commands se banata aur badalta hai.",
-   "lang": [
-    [
-     "Rust",
-     88.7
-    ],
-    [
-     "JavaScript",
-     3.9
-    ],
-    [
-     "Other",
-     7.4
-    ]
-   ],
-   "need": "Un logon ke liye jo ek saath kai AI agents ya features par kaam karte hain. Jaise ek agent bug fix kar raha hai aur doosra naya page bana raha hai, aur dono ek-doosre ka kaam kharab nahi karte.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk. Ye sirf aapke apne Git folders par chalta hai. README ke hisaab se install Homebrew, Cargo ya winget se hota hai, aur Windows file signed hai (SignPath).",
-   "t": "infra",
-   "type": "Command-line tool (Git worktree manager)",
-   "win": [
-    "Windows Terminal mein: `winget install max-sixty.worktrunk`",
-    "Phir: `git-wt config shell install`",
-    "Mac ya Linux par: `brew install worktrunk && wt config shell install`"
-   ]
-  },
-  "archived": "2026-11-12"
  },
  "meta/astryx": {
   "EN": {
@@ -4160,6 +4420,77 @@
   },
   "archived": "2026-11-30"
  },
+ "pingdotgg/t3code": {
+  "EN": {
+   "and": [
+    "There is a T3 Code app on Google Play (link in the README); it connects to the server (the program) running on your computer."
+   ],
+   "bani": "The makers wanted a better way to work with agents that is fast, works from far away and is fully open. The apps they found (Codex app, Conductor and others) did not meet their standard, so they built this one.",
+   "job": "Developers, freelancers who use Claude Code / Codex, and people learning AI automation.",
+   "kahan": "Software development, agencies, freelance coding.",
+   "kya": "An app that lets you control the AI coding agents running on your computer (Claude Code, Codex, Cursor, OpenCode and others) from one place, even from your phone. It uses your own subscriptions.",
+   "need": "If you use many agents, handling a separate terminal (text window for commands) for each one is tiring. For example, a freelancer can leave the computer at home and still check from the phone how far the agent's work has gone.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+   ],
+   "rn": "Medium risk. Be careful because the install uses commands like `curl ... | sh` and `irm ... | iex`, which run a script (a small program) straight from the internet; it is better to read the script before running it. The app controls your agents and your computer, so install it only from the official source.",
+   "type": "Agent control app (desktop, web and mobile app)",
+   "win": [
+    "First install one agent (like Claude Code) and log in.",
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "Or: `winget install T3Tools.T3Code`",
+    "To try it without installing: `npx t3@latest`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Google Play par T3 Code app hai (README ka link); wo aapke computer wale server se judti hai."
+   ],
+   "bani": "Makers ko agents ke saath kaam karne ka behtar tareeka chahiye tha jo tez ho, door se bhi chale aur poori tarah open ho. Jo apps mile (Codex app, Conductor waghera) wo unke standard par fit nahi hue, to unhone ye banayi.",
+   "job": "Developers, freelancers jo Claude Code / Codex use karte hain, AI automation seekhne wale.",
+   "kahan": "Software development, agencies, freelance coding.",
+   "kya": "Ek app jisse aap apne computer par chal rahe AI coding agents (Claude Code, Codex, Cursor, OpenCode waghera) ko ek hi jagah se control kar sakte hain, phone se bhi. Aapki apni subscriptions hi use hoti hain.",
+   "lang": [
+    [
+     "TypeScript",
+     95.0
+    ],
+    [
+     "C",
+     2.3
+    ],
+    [
+     "MDX",
+     1.8
+    ],
+    [
+     "Other",
+     0.9
+    ]
+   ],
+   "need": "Agar aap kai agents use karte hain to har ek ka alag terminal handle karna thaka deta hai. Jaise ek freelancer computer ghar chhod kar bhi phone se dekh sakta hai ki agent ka kaam kahan tak pahuncha.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Install ke liye `curl ... | sh` aur `irm ... | iex` jaise internet se seedha script chalane wale commands hain; unhe chalane se pehle script padhna behtar hai. App aapke agents aur computer ko control karti hai, isliye sirf official source se install karein.",
+   "t": "agent",
+   "type": "Agent control app (desktop, web aur mobile app)",
+   "win": [
+    "Pehle koi ek agent (jaise Claude Code) install karke login karein.",
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Ya: `winget install T3Tools.T3Code`",
+    "Bina install try karne ke liye: `npx t3@latest`"
+   ]
+  },
+  "archived": "2026-12-13"
+ },
  "pookjw/HermesEnabler": {
   "EN": {
    "and": [
@@ -4674,63 +5005,6 @@
   },
   "archived": "2026-11-23"
  },
- "stablyai/orca": {
-  "EN": {
-   "and": [
-    "The README mentions a mobile app; see the official README for tablets."
-   ],
-   "bani": "Watching one coding agent do one task is slow. Orca made parallel workspaces where a coordinator agent runs several worker agents and you watch all of them in one place.",
-   "job": "developers, Claude Code users, automation builders, founders",
-   "kahan": "Software teams, startups and solo developers who use their own Claude Code or Codex.",
-   "kya": "An agent IDE where bots work in parallel; you can give them work from Slack or your phone.",
-   "need": "You write a bug report in Slack and come back to a tested pull request (a proposed code change). Like giving a task to an assistant and finding the report on your desk later.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because it lets your Claude Code or Codex act from Slack, Linear or GitHub, so agents get access to your code and accounts (question 2).",
-   "type": "Agent IDE (desktop and mobile)",
-   "win": [
-    "Get the Windows build from Orca's official download page.",
-    "After installing, connect your own Claude Code or Codex."
-   ]
-  },
-  "R": {
-   "and": [
-    "README mein mobile app ka zikr hai; tablet ke liye official README dekhein."
-   ],
-   "bani": "Ek coding agent ko ek kaam par dekhna slow hota hai. Orca ne parallel workspaces banaye jahan coordinator agent kai worker agents chalata hai aur aap sab ek jagah dekhte hain.",
-   "job": "developers, Claude Code users, automation builders, founders",
-   "kahan": "Software teams, startups, solo developers jo apna Claude Code ya Codex use karte hain.",
-   "kya": "Agent IDE jisme bots ek saath kaam karte hain; aap Slack ya phone se unhe kaam de sakte hain.",
-   "lang": [
-    [
-     "TypeScript",
-     96.9
-    ],
-    [
-     "Other",
-     3.1
-    ]
-   ],
-   "need": "Aap Slack mein bug likh dein aur lautkar tested pull request (code change ki request) payein. Jaise assistant ko kaam bolkar nikal jana aur report mez par milna.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye aapke Claude Code ya Codex ko Slack, Linear ya GitHub se kaam karne deta hai, yaani agents ko aapke code aur accounts tak access milti hai (sawaal 2).",
-   "t": "agent",
-   "type": "Agent IDE (desktop + mobile)",
-   "win": [
-    "Orca ke official download page se Windows build lein.",
-    "Install ke baad apna Claude Code ya Codex jodein."
-   ]
-  },
-  "archived": "2026-12-12"
- },
  "storytold/artcraft": {
   "EN": {
    "and": [
@@ -4976,71 +5250,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "tokio-rs/topcoat": {
-  "EN": {
-   "and": [
-    "Please see the official README: Rust development works better on a computer"
-   ],
-   "bani": "Web apps usually need a separate backend API and frontend with lots of boilerplate (repeated code). Topcoat lets components query the database directly, so less API code is needed.",
-   "job": "Rust developers, backend engineers, systems programmers.",
-   "kahan": "Web apps, internal tools, startups that use Rust.",
-   "kya": "A framework for building full-stack web apps in the Rust language. Pages render on the server and small bits of Rust turn into JavaScript for interactivity.",
-   "need": "If you are learning Rust and want to build a whole website in one language, this helps. The README says it is early-stage and may change, so think before using it in production.",
-   "plat": [
-    "Rust",
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk because this is a normal developer library with no accounts or internet scripts needed. It is early-stage, so breaking changes can happen.",
-   "type": "Rust framework",
-   "win": [
-    "See the official README",
-    "Install Rust, then follow the Learn Topcoat guide"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Rust development computer par behtar chalta hai"
-   ],
-   "bani": "Aam taur par web app ke liye alag backend API aur frontend likhna padta hai, jisme bahut boilerplate (baar-baar ka code) hota hai. Topcoat components se seedha database query karne deta hai, to API layer ki zaroorat kam ho jati hai.",
-   "job": "Rust developers, backend engineers, system programmers.",
-   "kahan": "Web apps, internal tools, startups jo Rust use karte hain.",
-   "kya": "Rust language mein full-stack web apps banane ka framework: server par page render hota hai aur chhoti interactivity ke liye Rust code JavaScript mein translate ho jata hai.",
-   "lang": [
-    [
-     "Rust",
-     89.3
-    ],
-    [
-     "TypeScript",
-     8.9
-    ],
-    [
-     "Other",
-     1.8
-    ]
-   ],
-   "need": "Agar aap Rust seekh rahe hain aur ek hi language mein poori website banana chahte hain, to ye kaam aata hai. README bolta hai ki ye early-stage hai aur cheezein badal sakti hain, isliye production se pehle soch lein.",
-   "plat": [
-    "Rust",
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye normal developer library hai, koi account ya internet script nahi chahiye. Bas early-stage hai, to breaking changes ho sakte hain.",
-   "t": "infra",
-   "type": "Rust framework",
-   "win": [
-    "Official README dekhein",
-    "Rust install karke Learn Topcoat guide follow karein"
-   ]
-  },
-  "archived": "2026-11-12"
  },
  "tradermonty/claude-trading-skills": {
   "EN": {
@@ -5419,69 +5628,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "zed-industries/gpui": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Fast desktop apps were hard to build. GPUI draws straight through the graphics system (Metal, DirectX 11, wgpu) at 120fps and lets you write layout in a Tailwind-like style.",
-   "job": "developers, students, AI learners",
-   "kahan": "Code editors, desktop software companies, Rust developers.",
-   "kya": "A GPU-powered UI framework for Rust from the makers of the Zed editor and Delta. It runs on desktop and in the browser (WebAssembly).",
-   "need": "If you want to build your own text editor or a small tool that feels smooth, GPUI handles the screen work. Like getting a ready foundation instead of digging your own. The README says it is pre-1.0, so the API can change.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "rn": "Low risk because it is an open-source library (Apache-2.0) and asks for no account or install script. Being pre-1.0, updates may break things.",
-   "type": "UI framework (a code toolkit for building app screens in Rust)",
-   "win": [
-    "Install Rust (`rustup update stable`).",
-    "To run an example, clone the repo and use: `cargo run -p gpui --example hello_world`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Tez desktop apps banana mushkil tha. GPUI seedha graphics system (Metal, DirectX 11, wgpu) se 120fps par draw karta hai aur layout Tailwind jaisa likhne deta hai.",
-   "job": "developers, students, AI learners",
-   "kahan": "Code editors, desktop software companies, Rust developers.",
-   "kya": "GPU se chalne wala UI framework Rust ke liye, jo Zed editor aur Delta ke makers ne banaya. Desktop aur browser (WebAssembly) dono par chalta hai.",
-   "lang": [
-    [
-     "Rust",
-     89.0
-    ],
-    [
-     "TypeScript",
-     4.3
-    ],
-    [
-     "Other",
-     6.7
-    ]
-   ],
-   "need": "Agar aap apna text editor ya chhota tool banana chahte hain jo bilkul smooth chale, to GPUI screen ka kaam sambhalta hai. Jaise ghar banate time naya plot nahi, ready neev mil jaye. README batata hai ki ye abhi pre-1.0 hai aur API badal sakti hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye ek open-source library hai (Apache-2.0) aur koi account ya install-script nahi maangti. Bas pre-1.0 hone se updates mein cheezein toot sakti hain.",
-   "t": "infra",
-   "type": "UI framework (Rust mein app ki screen banane ka code-toolkit)",
-   "win": [
-    "Rust install karein (`rustup update stable`).",
-    "Example chalane ke liye repo clone karke: `cargo run -p gpui --example hello_world`"
-   ]
-  },
-  "archived": "2026-12-12"
  },
  "zed-industries/zed": {
   "EN": {

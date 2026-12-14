@@ -190,64 +190,72 @@
   },
   "archived": "2026-12-10"
  },
- "D4Vinci/Scrapling": {
+ "CopilotKit/OpenBot": {
   "EN": {
    "and": [
-    "Not available on Android."
+    "The README says there is an Android app on Google Play; the link is in the README.",
+    "Please see the official README: the Android app may still be early access, so check the details there."
    ],
-   "bani": "Websites keep changing and bot checks block them, so scraping code kept breaking. The maker built a framework that can still find an element after a page changes, and helps get past bot checks.",
-   "job": "Data engineers, Python developers, researchers, people learning AI automation.",
-   "kahan": "Price tracking, market research, lead lists, AI data collection.",
-   "kya": "Scrapling is a Python framework for pulling data from websites (web scraping). It has fast HTTP requests, stealth browsers (that look like a real user), parsing, and features to crawl many pages at once.",
-   "need": "If you need data from many websites, like prices or job listings, copying by hand is a long job. For example, you want the prices of 100 shops in one sheet every day; this becomes automatic.",
+   "bani": "Most AI bots run under one company's control, so you cannot change their data or settings. This project built an open workspace where you choose the model and the tools yourself.",
+   "job": "developers, AI engineers, DevOps, founders, small business owners",
+   "kahan": "Software firms, agencies and team workspaces that need company sign-in, tool permissions and an audit (a record of who did what).",
+   "kya": "An open workspace you can host yourself where AI coworkers (AI helpers that share your workload) live. You pick the model, the agents and the server.",
+   "need": "A small company or team that wants AI agents but wants to keep its data on its own server. For example, an agency can ask an AI coworker to draft client reports without sending the documents outside.",
    "plat": [
     "Windows",
     "Mac",
-    "Linux"
+    "iPhone (App Store)",
+    "Android (Google Play)",
+    "Web app",
+    "Slack",
+    "Teams"
    ],
-   "rn": "Medium risk because it has features that get past bot checks and scraping can break a website's rules (question 5). On some sites this can become a legal issue. Scrape only sites whose rules allow it.",
-   "type": "Python web scraping framework",
+   "rn": "Medium risk because the AI agents get permission to use tools, and the desktop app is downloaded from the project's own website (downloads.copilotkit.ai), not from GitHub (questions 2 and 4). It also needs Docker (a tool that runs programs in sealed boxes).",
+   "type": "AI coworker workspace (self-hosted app for desktop, web and mobile)",
    "win": [
-    "You need Python. In the terminal: `pip install scrapling`",
-    "For the browser features: `pip install \"scrapling[fetchers]\"` then `scrapling install`",
-    "For AI or shell features see the other options in the README (like `pip install \"scrapling[shell]\"`)."
+    "Download the Windows installer (OpenBot-windows-x64-setup.exe) from the official download link in the README's Getting started part; the app comes with a Docker-based backend.",
+    "To run from source, the README mentions Docker and `scripts/start.sh`; read its Run from source part first."
    ]
   },
   "R": {
    "and": [
-    "Android par nahi."
+    "README mein bataya hai ki Android ke liye Google Play par app hai; link README mein diya gaya hai.",
+    "Official README dekhein: Android app abhi early access ho sakti hai, details README mein dekhein."
    ],
-   "bani": "Websites badalti rehti hain aur bot-check unhe rok deta hai, isliye scraping code baar baar toot jata tha. Maker ne aisa framework banaya jo page badalne par bhi element dhundh leta hai aur bot-check se bachne mein madad karta hai.",
-   "job": "Data engineers, Python developers, researchers, AI automation learners.",
-   "kahan": "Price tracking, market research, lead lists, AI data collection.",
-   "kya": "Scrapling websites se data nikalne (web scraping) ka Python framework hai. Isme tez HTTP requests, stealth browsers (jo asli user jaise dikhte hain), parsing aur ek saath kai pages crawl karne ke features hain.",
+   "bani": "Zyada tar AI bots band company ke control mein chalte hain aur aap unka data aur settings nahi badal sakte. Is project ne ek khula workspace banaya jahan model aur tools aap khud chunte ho.",
+   "job": "developers, AI engineers, DevOps, founders, small business owners",
+   "kahan": "Software companies, agencies, team workspaces jahan sign-in, tool permissions aur audit (kisne kya kiya ka record) chahiye.",
+   "kya": "Ek open aur self-hostable workspace jahan AI coworkers (AI assistants jo kaam mein haath bantate hain) rehte hain. Aap apna model, apne agents aur apna server khud chun sakte ho.",
    "lang": [
     [
-     "Python",
-     90
+     "TypeScript",
+     94.7
     ],
     [
      "Other",
-     10
+     5.3
     ]
    ],
-   "need": "Agar aapko kai websites se data chahiye, jaise prices ya job listings, to haath se copy karna lamba kaam hai. Jaise aap 100 shops ke daam roz ek sheet mein jama karna chahte hain; ye kaam automatic ho jata hai.",
+   "need": "Ek chhoti company ya team jo AI agents use karna chahti hai par apna data apne server par rakhna chahti hai. Jaise: ek agency apne clients ke documents bahar bheje bina ek AI coworker se reports ka draft banwa sakti hai.",
    "plat": [
     "Windows",
     "Mac",
-    "Linux"
+    "iPhone (App Store)",
+    "Android (Google Play)",
+    "Web app",
+    "Slack",
+    "Teams"
    ],
    "r": "med",
-   "rn": "Medium risk kyunki ye bot-check se bachne ke features deta hai aur scraping se website rules tod sakte hain (sawaal 5). Kuch sites par ye legal issue ban sakta hai. Sirf wahi sites scrape karein jinke rules ise allow karte hain.",
-   "t": "infra",
-   "type": "Python web scraping framework",
+   "rn": "Medium risk kyunki AI agents ko tools ki permission milti hai aur desktop app project ki apni website (downloads.copilotkit.ai) se download hoti hai, GitHub se nahi (sawaal 2 aur 4). Install ke liye Docker bhi chahiye.",
+   "t": "agent",
+   "type": "AI coworker workspace (self-hosted app for desktop, web and mobile)",
    "win": [
-    "Python chahiye. Terminal mein: `pip install scrapling`",
-    "Browser wale features chahiye to: `pip install \"scrapling[fetchers]\"` phir `scrapling install`",
-    "AI ya shell features ke liye README ke aur options dekhein (jaise `pip install \"scrapling[shell]\"`)."
+    "README ke Getting started mein diya Windows installer (OpenBot-windows-x64-setup.exe) project ki official download link se download karein; ye app Docker based backend ke saath aati hai.",
+    "Source se chalane ke liye README mein Docker aur `scripts/start.sh` ka zikr hai; pehle README ka Run from source hissa dekhein."
    ]
   },
-  "archived": "2026-11-13"
+  "archived": "2026-12-14"
  },
  "DeanChensj/jiangshan-map": {
   "EN": {
@@ -311,63 +319,6 @@
    ]
   },
   "archived": "2026-11-18"
- },
- "Donchitos/Claude-Code-Game-Studios": {
-  "EN": {
-   "and": [
-    "Not available on Android."
-   ],
-   "bani": "Building a game alone with AI is powerful, but one chat has no structure. Nobody asks for a design document and nobody does testing. The maker built a studio-like team: directors, leads and specialists, each with their own job.",
-   "job": "Indie game developers, game designers, people learning AI automation.",
-   "kahan": "Indie game studios, game jams, hobby projects, students learning game design.",
-   "kya": "This is a project template that makes one Claude Code session work like a full game studio team: 49 agents (separate AI helpers for separate jobs), 74 skills (slash commands) and 15 hooks (checks that run on their own).",
-   "need": "If you are building a game alone, it asks the right questions at each step and catches mistakes early. For example, you make a small 2D game; design review and testing are handled by separate agents, and the final decision stays yours.",
-   "plat": [
-    "Claude Code",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk because none of the questions 1-5 apply. Still, it adds hooks (scripts that run on their own) and the agents write files in your project folder, so try it first in a new empty folder.",
-   "type": "Files that turn Claude Code into a game studio",
-   "win": [
-    "You need Claude Code installed first. In the terminal (the text window where you type commands): `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game`",
-    "Then: `cd my-game`",
-    "Run `claude` in that folder, and begin with the `/start` command."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "AI ke saath akele game banana strong hai, par ek chat mein koi structure nahi hota. Koi design doc nahi maangta, koi QA nahi karta. Maker ne studio jaisi team banayi: directors, leads aur specialists, har ek ka apna kaam.",
-   "job": "Indie game developers, game designers, AI automation learners.",
-   "kahan": "Indie game studios, game jams, hobby projects, game design seekhne wale students.",
-   "kya": "Ye ek project template hai jo ek Claude Code session ko poori game studio team jaisa bana deta hai: 49 agents (alag alag kaam ke AI helpers), 74 skills (slash commands) aur 15 hooks (apne aap chalne wale checks).",
-   "lang": [
-    [
-     "Shell",
-     100
-    ]
-   ],
-   "need": "Agar aap solo game bana rahe hain, to ye har step par sahi sawaal puchhta hai aur galti jaldi pakadta hai. Jaise aap ek chhota 2D game banate hain; design review aur testing ka kaam alag agents sambhal lete hain, aur final decision aapka rehta hai.",
-   "plat": [
-    "Claude Code",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki isme koi sawaal 1-5 wala issue nahi mila. Phir bhi ye hooks (apne aap chalne wale scripts) lagata hai aur agents aapke project folder mein files likhte hain, isliye pehle naye khali folder mein try karein.",
-   "t": "agent",
-   "type": "Claude Code ko game studio banane wali files",
-   "win": [
-    "Pehle Claude Code install hona chahiye. Terminal mein: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game`",
-    "Phir: `cd my-game`",
-    "Us folder mein `claude` chalayein, aur pehle `/start` command se shuru karein."
-   ]
-  },
-  "archived": "2026-11-13"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
   "EN": {
@@ -561,6 +512,73 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "Infisical/infisical": {
+  "EN": {
+   "and": [
+    "A server does not run on a phone. Open Infisical Cloud or your own hosted server in a browser (see the README)."
+   ],
+   "bani": "Teams often paste passwords into code or chat, which can leak them. Infisical built one dashboard where secrets keep versions, rotation (swapping old keys for new ones) and leak protection.",
+   "job": "developers, DevOps, security researchers, founders, small business owners",
+   "kahan": "Software companies, startups, cloud and DevOps teams that also need to give AI agents limited access.",
+   "kya": "An open-source platform that keeps app secrets (passwords, API keys), certificates and AI agent access in one place.",
+   "need": "If your team has separate passwords for testing and for the live site, they are hard to track. Think of a shop with many locks: this keeps every key in one locker and shows who opened what.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "rn": "Medium risk because it stores your passwords and keys (secrets), so a wrong setup could leak them (question 2). If you host it yourself, keeping the server safe is your job.",
+   "type": "Secrets manager (a locker for keys)",
+   "win": [
+    "Install Git and Docker.",
+    "In Command Prompt run: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Phone par server nahi chalta. Infisical Cloud ya apna self-host server browser se kholein (README dekhein)."
+   ],
+   "bani": "Teams passwords ko code ya chat mein paste kar deti hain, jisse leak ka darr rehta hai. Infisical ne ek dashboard banaya jahan secrets versions, rotation (purani key badalna) aur leak se bachav ke saath rehte hain.",
+   "job": "developers, DevOps, security researchers, founders, small business owners",
+   "kahan": "Software companies, startups, cloud aur DevOps teams, jahan AI agents ko bhi limited access dena hota hai.",
+   "kya": "Open-source platform jahan app ke secrets (passwords, API keys), certificates aur AI agents ki access ek jagah manage hoti hai.",
+   "lang": [
+    [
+     "TypeScript",
+     74.0
+    ],
+    [
+     "MDX",
+     19.0
+    ],
+    [
+     "Go",
+     6.2
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Agar team ke paas testing aur live site ke alag passwords hain, to unhe yaad rakhna mushkil hai. Jaise dukaan mein kai taale hon: ye sab chaabiyan ek locker mein rakhta hai aur batata hai kisne kaunsi kholi.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye aapke passwords aur keys (secrets) sambhalta hai, isliye galat setup se leak ho sakte hain (sawaal 2). Self-host karein to server ki security aapki responsibility hai.",
+   "t": "infra",
+   "type": "Secrets manager (chaabi ka locker)",
+   "win": [
+    "Git aur Docker install karein.",
+    "Command Prompt mein: `git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up`"
+   ]
+  },
+  "archived": "2026-12-14"
  },
  "Jakeschincariol/instagram-agent-skill": {
   "EN": {
@@ -767,69 +785,6 @@
     "Claude Code mein ye command chalayein: `/plugin marketplace add KKKKhazix/khazix-skills`",
     "Phir: `/plugin install khazix-skills@khazix-skills`",
     "Skill ka poora folder ek saath rakhein, sirf SKILL.md kaafi nahi."
-   ]
-  },
-  "archived": "2026-12-13"
- },
- "MervinPraison/PraisonAI": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Banks and hospitals do not want to send private data outside. So this project puts agents, memory, tools and chat bots in one place, and it can also use a model that lives on your own machine.",
-   "job": "developers, AI engineers, automation builders, founders, AI learners",
-   "kahan": "Banking, insurance, hospitals, customer support bots.",
-   "kya": "A Python toolkit for building AI agents that can run on your own computer, even without internet.",
-   "need": "If you want an AI helper on Telegram or Slack around the clock without handing data to others, this fits. For example, a small clinic could answer patient questions with a local agent.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because the README's one-line installer runs a script from the internet (question 3), and the bot connects to accounts such as Telegram or Slack (question 2). Installing with pip is safer.",
-   "type": "AI agent framework (Python)",
-   "win": [
-    "Install Python, then run: `pip install praisonai`",
-    "Set your API key: `export OPENAI_API_KEY=\"your-api-key\"` (Windows PowerShell uses a different way, see the README).",
-    "For the desktop app, take the Windows version from the releases page on github.com."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Banks aur hospitals jaisi jagah apna data bahar bhejna nahi chahti. Isliye ek aisa framework banaya gaya jisme agents, memory, tools aur bots ek hi jagah milte hain, aur local model bhi chalta hai.",
-   "job": "developers, AI engineers, automation builders, founders, AI learners",
-   "kahan": "Banking, insurance, hospitals, customer support bots.",
-   "kya": "Python mein AI agents banane ka framework, jo aapke apne computer par, internet ke bina bhi chal sakta hai.",
-   "lang": [
-    [
-     "Python",
-     83.8
-    ],
-    [
-     "TypeScript",
-     12.8
-    ],
-    [
-     "Other",
-     3.4
-    ]
-   ],
-   "need": "Agar aap apna AI assistant Telegram ya Slack par 24 ghante chalana chahte ho, bina data kisi ko diye, to ye kaam aata hai. Example: ek clinic apne patients ke sawaalon ka jawab local agent se de sakti hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki README ka one-line installer internet se script chalata hai (sawaal 3), aur bot Telegram, Slack jaise accounts se jud jata hai (sawaal 2). Pip se install karna zyada safe hai.",
-   "t": "agent",
-   "type": "AI agent framework (Python)",
-   "win": [
-    "Python install karke chalayein: `pip install praisonai`",
-    "Apni API key set karein: `export OPENAI_API_KEY=\"your-api-key\"` (Windows PowerShell mein alag tarika hota hai, README dekhein).",
-    "Desktop app ke liye github.com par releases page se Windows version lein."
    ]
   },
   "archived": "2026-12-13"
@@ -1096,6 +1051,59 @@
   },
   "archived": "2026-12-07"
  },
+ "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+  "EN": {
+   "and": [
+    "Please see the official README: it does not mention an Android version."
+   ],
+   "bani": "Path of Exile 2 has thousands of passive nodes (small points on a skill tree), gems and items. Working out how they combine by hand was very hard. The community built one program that shows the result at once.",
+   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
+   "kahan": "Gaming communities, guide writers, streamers and YouTube creators who share builds.",
+   "kya": "An offline build planner for the game Path of Exile 2. You plan your character, skills and items, and the program works out your damage and defence numbers.",
+   "need": "Useful for a player who wants a strong character without having to restart the game after a mistake. For example, you paste a new item (a piece of game gear) and instantly see whether your damage goes up or down.",
+   "plat": [
+    "Windows"
+   ],
+   "rn": "Low risk because it is only an offline planner and the download comes from the official Releases page on GitHub. It does not hack or change the game; items arrive by copy and paste (questions 1 to 5 are all no).",
+   "type": "Game helper program (offline build planner, desktop)",
+   "win": [
+    "From this repo's Releases page on GitHub, download the install wizard or the portable zip (as the README says).",
+    "Run the install wizard, or unzip the file and open the program; it updates itself."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android ke liye koi version README mein nahi bataya gaya."
+   ],
+   "bani": "Path of Exile 2 mein hazaaron passive nodes (skill tree ke chhote points), gems aur items hain. Inka asar haath se hisaab lagana bahut mushkil tha. Community ne ek aisa program banaya jo sab combination ka result turant dikhata hai.",
+   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
+   "kahan": "Gaming community, game guide aur build share karne wale streamers, YouTube creators.",
+   "kya": "Path of Exile 2 game ke liye offline build planner: aap apna character, skills aur items plan karte ho aur program damage aur defence ke numbers nikaal deta hai.",
+   "lang": [
+    [
+     "Lua",
+     99.7
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "need": "Jo player apna character sahi banana chahta hai, par game ke andar galti karke dubara shuru nahi karna chahta, use ye kaam aata hai. Jaise: aap ek naya item (game ka saaman) paste karte ho aur turant dekh lete ho ki damage badhega ya ghatega.",
+   "plat": [
+    "Windows"
+   ],
+   "r": "low",
+   "rn": "Low risk: ye sirf ek offline planner hai aur download GitHub ke official Releases page se aata hai. Game ko hack ya change nahi karta; items copy-paste se aate hain (sawaal 1 se 5 sab no).",
+   "t": "life",
+   "type": "Game helper program (offline build planner, desktop)",
+   "win": [
+    "GitHub par is repo ke Releases page se install wizard ya portable zip download karein (README ke anusaar).",
+    "Install wizard chalayein ya zip ko extract karke program kholein; update khud ho jata hai."
+   ]
+  },
+  "archived": "2026-12-14"
+ },
  "PurpleDoubleD/locally-uncensored": {
   "EN": {
    "and": [
@@ -1240,67 +1248,6 @@
   },
   "archived": "2026-11-16"
  },
- "RinDig/icm-architect": {
-  "EN": {
-   "and": [
-    "Claude app: zip the folder and upload it under Customize → Skills.",
-    "There is no separate phone app."
-   ],
-   "bani": "Multi-agent systems often need a lot of code. This project's idea is that the folder layout itself guides the agent: numbered folders give the order and plain files remember progress. One agent reads the right file at the right moment and does the job.",
-   "job": "AI engineers, automation builders, Claude Code users, founders, AI learners",
-   "kahan": "Content teams, research notes, agency workflows, solo founders' daily operations.",
-   "kya": "A skill that turns your work or idea into a set of numbered folders and simple text files, so an AI agent can follow it easily.",
-   "need": "For people who want an AI agent to run a bigger task without writing code. Example: a content creator splits a weekly video routine into stages and hands it to an agent.",
-   "plat": [
-    "Claude Code",
-    "Claude.ai",
-    "Codex",
-    "Gemini CLI",
-    "Cursor"
-   ],
-   "rn": "Low risk (all five risk questions are no). It is only folders and text files, and the install does not run a script from the internet.",
-   "type": "Agent skill (folder + markdown guide)",
-   "win": [
-    "Keep the folder named `icm-architect`.",
-    "For Claude Code, put the folder in `~/.claude/skills/`.",
-    "Then tell your agent: \"ICM this\"."
-   ]
-  },
-  "R": {
-   "and": [
-    "Claude app: folder ko zip karke Customize → Skills mein upload karein.",
-    "Phone par alag app nahi hai."
-   ],
-   "bani": "Multi-agent frameworks mein bahut code lagta hai. Is project ka idea hai ki folder structure hi agent ka dimaag bane: numbered folders order batate hain, files state yaad rakhti hain. Ek agent sahi file sahi time par padhkar poora kaam kar leta hai.",
-   "job": "AI engineers, automation builders, Claude Code users, founders, AI learners",
-   "kahan": "Content teams, research notes, agency workflows, solo founders ke operations.",
-   "kya": "Ye ek skill hai jo aapke kaam ya idea ko numbered folders aur simple markdown files ke workspace mein badal deta hai, jise AI agent aasani se samajh sake.",
-   "lang": [
-    [
-     "Python",
-     100.0
-    ]
-   ],
-   "need": "Jo log AI agent se bada kaam karwana chahte hain par code nahi likhna. Example: ek content creator apne weekly video process ko stages mein bantkar agent ko dena chahta hai.",
-   "plat": [
-    "Claude Code",
-    "Claude.ai",
-    "Codex",
-    "Gemini CLI",
-    "Cursor"
-   ],
-   "r": "low",
-   "rn": "Low risk (sawaal 1-5 sab no). Sirf folder aur text files hain; install mein koi script internet se nahi chalti.",
-   "t": "agent",
-   "type": "Agent skill (folder + markdown guide)",
-   "win": [
-    "Folder ka naam `icm-architect` hi rakhein.",
-    "Claude Code ke liye us folder ko `~/.claude/skills/` mein rakhein.",
-    "Phir agent se kahein: \"ICM this\"."
-   ]
-  },
-  "archived": "2026-12-10"
- },
  "Tencent/LoopForge": {
   "EN": {
    "and": [
@@ -1375,61 +1322,6 @@
    ]
   },
   "archived": "2026-11-19"
- },
- "TheAlgorithms/Java": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Students need clear examples of algorithms.\nThis open-source project lets many people write clean Java code together.",
-   "job": "Students, Java learners, interview candidates, teachers",
-   "kahan": "Colleges, coding bootcamps and interview preparation.",
-   "kya": "A big collection of famous algorithms (step-by-step ways to solve problems) written in Java, for learning.",
-   "need": "You may need to understand algorithms for college or interviews.\nExample: read a short code to see how sorting works.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk. Learning code only; the README says it may be less efficient than the standard library.",
-   "type": "Learning library (code examples)",
-   "win": [
-    "Please see the official README"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Students ko algorithms (problem solve karne ke step-by-step tareeke) ke saaf examples chahiye the.\nYe open-source project hai jahan sab milkar clean Java code likhte hain.",
-   "job": "Students, Java learners, interview candidates, teachers",
-   "kahan": "Colleges, coding bootcamps, interview preparation.",
-   "kya": "Java mein likhe famous algorithms ka bada collection, seekhne ke liye.",
-   "lang": [
-    [
-     "Java",
-     99.9
-    ],
-    [
-     "Other",
-     0.1
-    ]
-   ],
-   "need": "Interview ya college ke liye algorithms samajhne hote hain.\nExample: sorting kaise kaam karti hai, uska chhota code padhkar samajh sakte hain.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk. Sirf educational code; README kehta hai ye library se kam efficient ho sakta hai.",
-   "t": "life",
-   "type": "Learning library (code examples)",
-   "win": [
-    "Official README dekhein"
-   ]
-  },
-  "archived": "2026-11-13"
  },
  "Universidade-Livre/ciencia-da-computacao": {
   "EN": {
@@ -1839,6 +1731,75 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "andrewyng/openworker": {
+  "EN": {
+   "and": [
+    "Please see the official README: the README does not mention an Android app"
+   ],
+   "bani": "Going from a request to a brief or a reviewed pull request takes time. OpenWorker runs on your machine, uses your own model key or local Ollama, and you decide which actions need approval.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker is a desktop app for research, writing and code review, plus an SDK for building your own agent apps.",
+   "need": "If you want an AI coworker that works with your files and tools, try it. Example: a freelancer can have a client folder organized. The README says the Windows build is not code-signed yet.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "rn": "Medium risk because the Windows installer is not signed yet (question 4) and the app can reach your files and tools (question 2); the README describes approval controls.",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Download the installer from the official site: https://download.openworker.com/windows",
+    "For the SDK: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android app ka zikr README mein nahi hai"
+   ],
+   "bani": "Roz ke kaam mein request se brief ya reviewed pull request tak jaane mein time lagta hai. OpenWorker aapki machine par chalta hai, apni model key ya local Ollama leta hai, aur har action ki permission aap set karte hain.",
+   "job": "developers, AI engineers, founders, freelancers, automation builders",
+   "kahan": "Software teams, agencies, research offices",
+   "kya": "OpenWorker ek desktop app hai jo research, writing aur code review jaise kaam karta hai, aur ek SDK bhi deta hai.",
+   "lang": [
+    [
+     "Python",
+     30.9
+    ],
+    [
+     "Rust",
+     24.5
+    ],
+    [
+     "TypeScript",
+     22.8
+    ],
+    [
+     "JavaScript",
+     18.2
+    ],
+    [
+     "Other",
+     3.6
+    ]
+   ],
+   "need": "Agar aap ek AI coworker chahte hain jo files aur tools ke saath kaam kare, to try karein. Example: ek freelancer client ke liye folder organize karwa sakta hai. README ke hisaab se Windows build abhi code-signed nahi hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Web app"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki Windows installer abhi unsigned hai (sawaal 4) aur app aapki files aur tools tak pahunch sakta hai (sawaal 2); permission control README mein bataya gaya hai.",
+   "t": "agent",
+   "type": "AI desktop assistant + agent SDK",
+   "win": [
+    "Official site se installer download karein: https://download.openworker.com/windows",
+    "SDK ke liye: `npm install @openworkerai/harness-sdk`"
+   ]
+  },
+  "archived": "2026-12-14"
  },
  "anthropics/formal-math": {
   "EN": {
@@ -3481,63 +3442,6 @@
   },
   "archived": "2026-12-13"
  },
- "homeassistant-ai/ha-mcp": {
-  "EN": {
-   "and": [
-    "Please see the official README: see the README for the Home Assistant app or HACS steps."
-   ],
-   "bani": "Making automations in Home Assistant is technical. This server offers 87 tools (ways to act) so an AI can manage your devices and settings directly.",
-   "job": "Smart-home hobbyist, IoT developer, automation engineer.",
-   "kahan": "Smart homes, home labs and IoT companies.",
-   "kya": "Connects AI assistants like Claude and ChatGPT to Home Assistant so they can set up and automate your smart home.",
-   "need": "If you have smart lights or an AC, writing every rule by hand is hard. Example: you say 'turn off all lights at 11 pm' and the AI builds the automation.",
-   "plat": [
-    "Home Assistant",
-    "Claude Desktop",
-    "ChatGPT",
-    "Docker"
-   ],
-   "rn": "Medium risk because it needs a Home Assistant administrator token, so the AI gets permission to control your home (question 2).",
-   "type": "MCP server (AI connector)",
-   "win": [
-    "`uvx ha-mcp@latest`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Home Assistant app ya HACS ke steps README mein dekhein."
-   ],
-   "bani": "Home Assistant mein automations banana technical hota hai. Yeh server 87 tools (kaam karne ke raste) deta hai jisse AI aapke devices aur settings seedhe manage kar sakta hai.",
-   "job": "Smart-home hobbyist, IoT developer, automation engineer.",
-   "kahan": "Smart homes, home-lab setups aur IoT companies.",
-   "kya": "AI assistants (Claude, ChatGPT) ko Home Assistant se jodta hai taaki woh aapke smart home ko set aur automate kar sakein.",
-   "lang": [
-    [
-     "Python",
-     97.2
-    ],
-    [
-     "Other",
-     2.8
-    ]
-   ],
-   "need": "Agar aapke ghar mein smart lights ya AC hain, to har rule haath se likhna mushkil hai. Example: aap bolein 'raat 11 baje sab lights band karo', AI automation bana deta hai.",
-   "plat": [
-    "Home Assistant",
-    "Claude Desktop",
-    "ChatGPT",
-    "Docker"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki isko Home Assistant ka administrator token chahiye, yaani AI ko aapke ghar ke control ki permission milti hai (sawaal 2).",
-   "t": "agent",
-   "type": "MCP server (AI connector)",
-   "win": [
-    "`uvx ha-mcp@latest`"
-   ]
-  },
-  "archived": "2026-11-13"
- },
  "jingyaogong/minimind": {
   "EN": {
    "and": [
@@ -4420,77 +4324,6 @@
   },
   "archived": "2026-11-30"
  },
- "pingdotgg/t3code": {
-  "EN": {
-   "and": [
-    "There is a T3 Code app on Google Play (link in the README); it connects to the server (the program) running on your computer."
-   ],
-   "bani": "The makers wanted a better way to work with agents that is fast, works from far away and is fully open. The apps they found (Codex app, Conductor and others) did not meet their standard, so they built this one.",
-   "job": "Developers, freelancers who use Claude Code / Codex, and people learning AI automation.",
-   "kahan": "Software development, agencies, freelance coding.",
-   "kya": "An app that lets you control the AI coding agents running on your computer (Claude Code, Codex, Cursor, OpenCode and others) from one place, even from your phone. It uses your own subscriptions.",
-   "need": "If you use many agents, handling a separate terminal (text window for commands) for each one is tiring. For example, a freelancer can leave the computer at home and still check from the phone how far the agent's work has gone.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Android"
-   ],
-   "rn": "Medium risk. Be careful because the install uses commands like `curl ... | sh` and `irm ... | iex`, which run a script (a small program) straight from the internet; it is better to read the script before running it. The app controls your agents and your computer, so install it only from the official source.",
-   "type": "Agent control app (desktop, web and mobile app)",
-   "win": [
-    "First install one agent (like Claude Code) and log in.",
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
-    "Or: `winget install T3Tools.T3Code`",
-    "To try it without installing: `npx t3@latest`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Google Play par T3 Code app hai (README ka link); wo aapke computer wale server se judti hai."
-   ],
-   "bani": "Makers ko agents ke saath kaam karne ka behtar tareeka chahiye tha jo tez ho, door se bhi chale aur poori tarah open ho. Jo apps mile (Codex app, Conductor waghera) wo unke standard par fit nahi hue, to unhone ye banayi.",
-   "job": "Developers, freelancers jo Claude Code / Codex use karte hain, AI automation seekhne wale.",
-   "kahan": "Software development, agencies, freelance coding.",
-   "kya": "Ek app jisse aap apne computer par chal rahe AI coding agents (Claude Code, Codex, Cursor, OpenCode waghera) ko ek hi jagah se control kar sakte hain, phone se bhi. Aapki apni subscriptions hi use hoti hain.",
-   "lang": [
-    [
-     "TypeScript",
-     95.0
-    ],
-    [
-     "C",
-     2.3
-    ],
-    [
-     "MDX",
-     1.8
-    ],
-    [
-     "Other",
-     0.9
-    ]
-   ],
-   "need": "Agar aap kai agents use karte hain to har ek ka alag terminal handle karna thaka deta hai. Jaise ek freelancer computer ghar chhod kar bhi phone se dekh sakta hai ki agent ka kaam kahan tak pahuncha.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Android"
-   ],
-   "r": "med",
-   "rn": "Medium risk. Install ke liye `curl ... | sh` aur `irm ... | iex` jaise internet se seedha script chalane wale commands hain; unhe chalane se pehle script padhna behtar hai. App aapke agents aur computer ko control karti hai, isliye sirf official source se install karein.",
-   "t": "agent",
-   "type": "Agent control app (desktop, web aur mobile app)",
-   "win": [
-    "Pehle koi ek agent (jaise Claude Code) install karke login karein.",
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
-    "Ya: `winget install T3Tools.T3Code`",
-    "Bina install try karne ke liye: `npx t3@latest`"
-   ]
-  },
-  "archived": "2026-12-13"
- },
  "pookjw/HermesEnabler": {
   "EN": {
    "and": [
@@ -4888,61 +4721,6 @@
    ]
   },
   "archived": "2026-12-11"
- },
- "shadcn/improve": {
-  "EN": {
-   "and": [
-    "Agent apps on Android tablets are limited; Termux with Node.js may run `npx skills add shadcn/improve`, but please see the official README."
-   ],
-   "bani": "Smart AI models cost a lot, so using them for every small job is wasteful. This skill uses the smart model only to study the code and write the plan.\nPlans are plain text files, so a cheaper agent or a person can do the work.",
-   "job": "Developers, Claude Code users, freelancers, AI automation learners",
-   "kahan": "Software companies, startups, agencies and solo developers.",
-   "kya": "An agent skill (a add-on instruction pack for AI) that audits your code and writes plans for other agents to carry out.",
-   "need": "In a big project it is hard to know what to fix first.\nExample: your website is slow; the skill lists the problems and writes one plan file for each.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "Cursor",
-    "Any Agent Skills agent"
-   ],
-   "rn": "Low risk. It is only text instructions and does not change code itself. Your agent still gets permission to read your project files.",
-   "type": "Agent skill (Markdown)",
-   "win": [
-    "`npx skills add shadcn/improve`",
-    "Node.js is needed; then run `/improve` in your agent."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android tablet par agent apps limited hain; Termux mein Node.js se `npx skills add shadcn/improve` chal sakta hai, par official README dekhein."
-   ],
-   "bani": "Mehnga AI model sochne mein achha hota hai, par har kaam mein use karna mehnga padta hai. Isliye is skill ne audit aur plan likhna alag kiya.\nPlan simple markdown file mein banta hai, jise sasta agent ya koi person execute kar sakta hai.",
-   "job": "Developers, Claude Code users, freelancers, AI automation learners",
-   "kahan": "Software companies, startups, agencies, solo developers.",
-   "kya": "Ek agent skill jo aapke codebase ka audit karke dusre agents ke liye implementation plans likhti hai.",
-   "lang": [
-    [
-     "Markdown (sirf text)",
-     100
-    ]
-   ],
-   "need": "Bade project mein samajhna mushkil hota hai ki pehle kya theek karein.\nExample: aapki website dheemi hai; skill pehle problems ki list banayegi, phir har problem ka alag plan file likhegi.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "Cursor",
-    "Any Agent Skills agent"
-   ],
-   "r": "low",
-   "rn": "Low risk. Ye sirf text instructions hain; skill khud code implement nahi karti. Phir bhi agent ko aapke project files padhne ki permission milti hai.",
-   "t": "agent",
-   "type": "Agent skill (Markdown)",
-   "win": [
-    "`npx skills add shadcn/improve`",
-    "Node.js chahiye; phir apne agent mein `/improve` chalayein."
-   ]
-  },
-  "archived": "2026-11-13"
  },
  "sherlock-project/sherlock": {
   "EN": {
@@ -5628,6 +5406,69 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "zed-industries/gpui": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Fast desktop apps were hard to build. GPUI draws straight through the graphics system (Metal, DirectX 11, wgpu) at 120fps and lets you write layout in a Tailwind-like style.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "A GPU-powered UI framework for Rust from the makers of the Zed editor and Delta. It runs on desktop and in the browser (WebAssembly).",
+   "need": "If you want to build your own text editor or a small tool that feels smooth, GPUI handles the screen work. Like getting a ready foundation instead of digging your own. The README says it is pre-1.0, so the API can change.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "rn": "Low risk because it is an open-source library (Apache-2.0) and asks for no account or install script. Being pre-1.0, updates may break things.",
+   "type": "UI framework (a code toolkit for building app screens in Rust)",
+   "win": [
+    "Install Rust (`rustup update stable`).",
+    "To run an example, clone the repo and use: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Tez desktop apps banana mushkil tha. GPUI seedha graphics system (Metal, DirectX 11, wgpu) se 120fps par draw karta hai aur layout Tailwind jaisa likhne deta hai.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "GPU se chalne wala UI framework Rust ke liye, jo Zed editor aur Delta ke makers ne banaya. Desktop aur browser (WebAssembly) dono par chalta hai.",
+   "lang": [
+    [
+     "Rust",
+     89.0
+    ],
+    [
+     "TypeScript",
+     4.3
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Agar aap apna text editor ya chhota tool banana chahte hain jo bilkul smooth chale, to GPUI screen ka kaam sambhalta hai. Jaise ghar banate time naya plot nahi, ready neev mil jaye. README batata hai ki ye abhi pre-1.0 hai aur API badal sakti hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek open-source library hai (Apache-2.0) aur koi account ya install-script nahi maangti. Bas pre-1.0 hone se updates mein cheezein toot sakti hain.",
+   "t": "infra",
+   "type": "UI framework (Rust mein app ki screen banane ka code-toolkit)",
+   "win": [
+    "Rust install karein (`rustup update stable`).",
+    "Example chalane ke liye repo clone karke: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "archived": "2026-12-14"
  },
  "zed-industries/zed": {
   "EN": {

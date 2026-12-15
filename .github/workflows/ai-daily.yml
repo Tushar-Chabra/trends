@@ -2,14 +2,14 @@ name: AI daily story
 
 # Writes the daily text with a free AI API (Gemini, Groq as backup) and pushes ONLY to the data branch,
 # exactly like the Claude task did. pull-daily.yml then checks it with main's rules and publishes it.
-# Times are UTC: 09:20, 10:20, 11:50 India time (GitHub may delay scheduled runs; a run after a good one stops at once).
+# Times are UTC: 00:05, 01:35, 03:35 and 09:20 India time. GitHub often starts scheduled runs 5-30 min late,
+# so there are retries; a run after a good one stops at once ("ALREADY DONE").
 on:
   schedule:
-    - cron: "50 3,4 * * *"
-    - cron: "20 6 * * *"
-  # DEMO ONLY (removed before merge): a push to gemini-route runs the demo into gemini/data.
-  push:
-    branches: [gemini-route]
+    - cron: "35 18 * * *"
+    - cron: "5 20 * * *"
+    - cron: "5 22 * * *"
+    - cron: "50 3 * * *"
   workflow_dispatch:
     inputs:
       target:
@@ -34,8 +34,8 @@ jobs:
       contents: write
       actions: write
     env:
-      TARGET: ${{ github.event_name == 'push' && 'gemini/data' || inputs.target || 'claude/data' }}
-      BASE: ${{ github.event_name == 'push' && 'd1a61dab042e590be3ebb614ad8a3713e99382dd' || inputs.base || '' }}
+      TARGET: ${{ inputs.target || 'claude/data' }}
+      BASE: ${{ inputs.base || '' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -50,12 +50,16 @@ jobs:
           case "$TARGET" in claude/data|gemini/data) ;; *) echo "bad target"; exit 1;; esac
           git -c core.hooksPath=/dev/null clone -q --single-branch --branch claude/data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" trends/repo
           if [ -n "$BASE" ]; then git -C trends/repo checkout -q "$BASE"; fi
+      - name: Read today's GitHub lists (same script as collect.yml)
+        if: env.BASE == ''
+        run: python3 -I main/routine/collect.py "$GITHUB_WORKSPACE/trends/repo"
       - name: Start, lists, plan, fetch (fixed scripts, no AI)
         working-directory: trends/repo
         run: |
           python3 -I routine/tool.py start | tee ../start.txt
           if grep -q "ALREADY DONE" ../start.txt; then echo "done=1" >> "$GITHUB_ENV"; exit 0; fi
-          python3 -I routine/tool.py lists
+          python3 -I routine/tool.py lists | tee ../lists.txt
+          if grep -q "NEED WEBFETCH" ../lists.txt; then echo "A list could not be read; the next scheduled try will retry"; exit 1; fi
           python3 -I routine/tool.py plan
           timeout 600 python3 -I routine/tool.py backfill || true
           python3 -I routine/tool.py fetch

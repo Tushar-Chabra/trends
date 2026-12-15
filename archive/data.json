@@ -7944,6 +7944,196 @@
      ]
     ]
    }
+  },
+  "2026-12-15": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2026-12-15",
+    "rows": [
+     [
+      "heygen-com/hyperframes",
+      "1.9k"
+     ],
+     [
+      "mksglu/context-mode",
+      "1.5k"
+     ],
+     [
+      "abhinavxd/libredesk",
+      "773"
+     ],
+     [
+      "horizon-rust/horizon",
+      "131"
+     ],
+     [
+      "openai/skills",
+      "185"
+     ],
+     [
+      "Alishahryar1/free-claude-code",
+      "500"
+     ],
+     [
+      "twobirdsfly/Hentai-Park",
+      "3.4k"
+     ],
+     [
+      "AlexsJones/llmfit",
+      "553"
+     ],
+     [
+      "KeygraphHQ/shannon",
+      "672"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "676"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2026-12-15",
+    "rows": [
+     [
+      "magnitudedev/magnitude",
+      "8.8k"
+     ],
+     [
+      "mksglu/context-mode",
+      "3.6k"
+     ],
+     [
+      "langbot-app/LangBot",
+      "5.0k"
+     ],
+     [
+      "RinDig/icm-architect",
+      "5.3k"
+     ],
+     [
+      "BitterSecurity/Decepticon",
+      "3.9k"
+     ],
+     [
+      "jesdga95/basalt",
+      "3.4k"
+     ],
+     [
+      "koala73/worldmonitor",
+      "2.3k"
+     ],
+     [
+      "stablyai/orca",
+      "19.8k"
+     ],
+     [
+      "Niko1221/Strata",
+      "9.7k"
+     ],
+     [
+      "PurpleDoubleD/locally-uncensored",
+      "3.4k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2026-12-15",
+    "rows": [
+     [
+      "BaaRai/ARTEX",
+      "37.5k"
+     ],
+     [
+      "elementalsouls/Claude-BugHunter",
+      "32.8k"
+     ],
+     [
+      "p-e-w/heretic",
+      "6.7k"
+     ],
+     [
+      "google-labs-code/stitch-skills",
+      "9.3k"
+     ],
+     [
+      "mvanhorn/last30days-skill",
+      "16.9k"
+     ],
+     [
+      "HKUDS/CLI-Anything",
+      "14.7k"
+     ],
+     [
+      "pingdotgg/t3code",
+      "40.5k"
+     ],
+     [
+      "kajisho5/ffmpeg-skill",
+      "11.0k"
+     ],
+     [
+      "cursor/plugins",
+      "7.8k"
+     ],
+     [
+      "anthropics/skills",
+      "14.3k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2026-12-15",
+    "rows": [
+     [
+      "openclaw/openclaw",
+      "396.2k"
+     ],
+     [
+      "obra/superpowers",
+      "337.8k"
+     ],
+     [
+      "morluto/rea",
+      "499.4k"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "272.2k"
+     ],
+     [
+      "mattpocock/skills",
+      "347.1k"
+     ],
+     [
+      "affaan-m/ECC",
+      "322.9k"
+     ],
+     [
+      "anomalyco/opencode",
+      "233.1k"
+     ],
+     [
+      "anthropics/skills",
+      "208.1k"
+     ],
+     [
+      "multica-ai/andrej-karpathy-skills",
+      "241.2k"
+     ],
+     [
+      "msitarzewski/agency-agents",
+      "175.5k"
+     ]
+    ]
+   }
   }
  }
 }

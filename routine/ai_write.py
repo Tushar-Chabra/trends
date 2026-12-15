@@ -30,6 +30,8 @@ CHAIN = [
 URL = {"gemini": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
        "groq": "https://api.groq.com/openai/v1/chat/completions"}
 KEY = {"gemini": "GEMINI_API_KEY", "groq": "GROQ_API_KEY"}
+# Keys leave the environment at once: the data branch's tool.py (imported and run below) never sees them.
+SECRET = {p: os.environ.pop(v, "") for p, v in KEY.items()}
 USED = []                                            # which model wrote what (for the log only)
 
 
@@ -85,7 +87,7 @@ def jload(name, default=None):
 
 
 def call(prov, model, user, timeout=240):
-    key = os.environ.get(KEY[prov], "")
+    key = SECRET[prov]
     if not key:
         raise RuntimeError("no key")
     body = {"model": model, "temperature": 0.3, "max_tokens": 12000, "response_format": {"type": "json_object"},
@@ -260,7 +262,7 @@ def main():
                         ids.add(rid)
             if any("TAKE" in b for b in bad) or not ids:
                 ids.add("TAKE")
-            write_new(plan, redo=ids, why="; ".join(bad)[:1500])
+            write_new(plan, redo=ids, why=("; ".join(bad) or out[-1500:])[:1500])
         print("AI FAILED: apply still refuses (see above)")
         sys.exit(1)
     except RuntimeError as e:

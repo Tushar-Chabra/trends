@@ -2,14 +2,14 @@ name: AI daily story
 
 # Writes the daily text with a free AI API (Gemini, Groq as backup) and pushes ONLY to the data branch,
 # exactly like the Claude task did. pull-daily.yml then checks it with main's rules and publishes it.
-# Times are UTC: 00:05, 01:35, 03:35 and 09:20 India time. GitHub often starts scheduled runs 5-30 min late,
+# Times are UTC: 00:05, 01:35, 03:35 and 10:20 India time (last try after collect.yml ends at 09:47, so their pushes never race). GitHub often starts scheduled runs 5-30 min late,
 # so there are retries; a run after a good one stops at once ("ALREADY DONE").
 on:
   schedule:
     - cron: "35 18 * * *"
     - cron: "5 20 * * *"
     - cron: "5 22 * * *"
-    - cron: "50 3 * * *"
+    - cron: "50 4 * * *"
   workflow_dispatch:
     inputs:
       target:
@@ -30,8 +30,8 @@ jobs:
   write:
     runs-on: ubuntu-latest
     # Early night tries may fail quietly (no "Run failed" email): a later try fixes it.
-    # Only the last try (09:20 India) or a manual run shows as failed and sends the email.
-    continue-on-error: ${{ github.event_name == 'schedule' && github.event.schedule != '50 3 * * *' }}
+    # Only the last try (10:20 India) or a manual run shows as failed and sends the email.
+    continue-on-error: ${{ github.event_name == 'schedule' && github.event.schedule != '50 4 * * *' }}
     timeout-minutes: 45
     permissions:
       contents: write
@@ -51,7 +51,9 @@ jobs:
       - name: Get the data branch
         run: |
           case "$TARGET" in claude/data|gemini/data) ;; *) echo "bad target"; exit 1;; esac
-          git -c core.hooksPath=/dev/null clone -q --single-branch --branch claude/data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" trends/repo
+          if [ -n "$BASE" ] && [ "$TARGET" = "claude/data" ]; then echo "base is for demos only (target gemini/data)"; exit 1; fi
+          # no token in the clone: npm install scripts later must not find one; it is added only in the push step
+          git -c core.hooksPath=/dev/null clone -q --single-branch --branch claude/data "https://github.com/${{ github.repository }}" trends/repo
           if [ -n "$BASE" ]; then git -C trends/repo checkout -q "$BASE"; fi
       - name: Read today's GitHub lists (same script as collect.yml)
         if: env.BASE == ''
@@ -86,11 +88,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
           if [ "$TARGET" = "claude/data" ]; then
+            # the lists read at the start (collect.py) are saved as their own commit, like collect.yml does;
+            # publish allows only index.html, archive.json and history.json
+            git add -- routine/collected.json 2>/dev/null || true
+            git diff --cached --quiet || git -c core.hooksPath=/dev/null -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Morning data $(TZ=Asia/Kolkata date +%F)"
             python3 -I routine/tool.py publish
             gh workflow run pull-daily.yml --ref main -R "${{ github.repository }}"
           else
             git add -- index.html routine/archive.json routine/history.json
-            git -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Demo update $(date -u +%F)"
+            git diff --cached --quiet || git -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Demo update $(date -u +%F)"
             git push -q -f origin HEAD:refs/heads/gemini/data
           fi

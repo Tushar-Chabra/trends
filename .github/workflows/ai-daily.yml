@@ -85,5 +85,5 @@ jobs:
           else
             git add -- index.html routine/archive.json routine/history.json
             git -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Demo update $(date -u +%F)"
-            git push -q -f origin HEAD:gemini/data
+            git push -q -f origin HEAD:refs/heads/gemini/data
           fi

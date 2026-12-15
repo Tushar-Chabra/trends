@@ -1,0 +1,86 @@
+name: AI daily story
+
+# Writes the daily text with a free AI API (Gemini, Groq as backup) and pushes ONLY to the data branch,
+# exactly like the Claude task did. pull-daily.yml then checks it with main's rules and publishes it.
+# Times are UTC: 09:20, 10:20, 11:50 India time (GitHub may delay scheduled runs; a run after a good one stops at once).
+on:
+  schedule:
+    - cron: "50 3,4 * * *"
+    - cron: "20 6 * * *"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Branch to write (claude/data = live, gemini/data = demo)"
+        default: claude/data
+      base:
+        description: "Demo only: data branch commit to start from (empty = newest)"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-daily
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      actions: write
+    env:
+      TARGET: ${{ inputs.target || 'claude/data' }}
+      BASE: ${{ inputs.base || '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 1
+          path: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Get the data branch
+        run: |
+          case "$TARGET" in claude/data|gemini/data) ;; *) echo "bad target"; exit 1;; esac
+          git -c core.hooksPath=/dev/null clone -q --single-branch --branch claude/data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" trends/repo
+          if [ -n "$BASE" ]; then git -C trends/repo checkout -q "$BASE"; fi
+      - name: Start, lists, plan, fetch (fixed scripts, no AI)
+        working-directory: trends/repo
+        run: |
+          python3 -I routine/tool.py start | tee ../start.txt
+          if grep -q "ALREADY DONE" ../start.txt; then echo "done=1" >> "$GITHUB_ENV"; exit 0; fi
+          python3 -I routine/tool.py lists
+          python3 -I routine/tool.py plan
+          timeout 600 python3 -I routine/tool.py backfill || true
+          python3 -I routine/tool.py fetch
+      - name: Write the text with the AI (Gemini, Groq backup) and apply it
+        if: env.done != '1'
+        working-directory: trends/repo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python3 -I ../../main/routine/ai_write.py
+      - name: Render check and smoke test (browser)
+        if: env.done != '1'
+        working-directory: trends/repo
+        run: |
+          (cd .. && npm i --no-save --silent playwright@1 && npx playwright install --with-deps chromium > /dev/null)
+          node routine/render_check.js index.html
+          node routine/smoke.js index.html
+      - name: Push to the data branch
+        if: env.done != '1'
+        working-directory: trends/repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$TARGET" = "claude/data" ]; then
+            python3 -I routine/tool.py publish
+            gh workflow run pull-daily.yml --ref main -R "${{ github.repository }}"
+          else
+            git add -- index.html routine/archive.json routine/history.json
+            git -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Demo update $(date -u +%F)"
+            git push -q -f origin HEAD:gemini/data
+          fi

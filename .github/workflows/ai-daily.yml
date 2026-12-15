@@ -7,6 +7,9 @@ on:
   schedule:
     - cron: "50 3,4 * * *"
     - cron: "20 6 * * *"
+  # DEMO ONLY (removed before merge): a push to gemini-route runs the demo into gemini/data.
+  push:
+    branches: [gemini-route]
   workflow_dispatch:
     inputs:
       target:
@@ -31,12 +34,12 @@ jobs:
       contents: write
       actions: write
     env:
-      TARGET: ${{ inputs.target || 'claude/data' }}
-      BASE: ${{ inputs.base || '' }}
+      TARGET: ${{ github.event_name == 'push' && 'gemini/data' || inputs.target || 'claude/data' }}
+      BASE: ${{ github.event_name == 'push' && 'd1a61dab042e590be3ebb614ad8a3713e99382dd' || inputs.base || '' }}
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 1
           path: main
       - uses: actions/setup-node@v5

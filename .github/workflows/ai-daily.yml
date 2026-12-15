@@ -29,6 +29,9 @@ concurrency:
 jobs:
   write:
     runs-on: ubuntu-latest
+    # Early night tries may fail quietly (no "Run failed" email): a later try fixes it.
+    # Only the last try (09:20 India) or a manual run shows as failed and sends the email.
+    continue-on-error: ${{ github.event_name == 'schedule' && github.event.schedule != '50 3 * * *' }}
     timeout-minutes: 45
     permissions:
       contents: write

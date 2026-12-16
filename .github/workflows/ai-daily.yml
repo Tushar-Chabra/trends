@@ -12,6 +12,9 @@ on:
     - cron: "50 4 * * *"
   workflow_dispatch:
     inputs:
+      quiet:
+        description: "yes = a failed run sends no email (early alarm tries)"
+        default: ""
       target:
         description: "Branch to write (claude/data = live, gemini/data = demo)"
         default: claude/data
@@ -29,9 +32,9 @@ concurrency:
 jobs:
   write:
     runs-on: ubuntu-latest
-    # Early night tries may fail quietly (no "Run failed" email): a later try fixes it.
-    # Only the last try (10:20 India) or a manual run shows as failed and sends the email.
-    continue-on-error: ${{ github.event_name == 'schedule' && github.event.schedule != '50 4 * * *' }}
+    # One "Run failed" email a day at most: GitHub timer tries and early alarm tries (quiet=yes) fail quietly.
+    # The 10:20 India alarm try and manual runs show as failed and send the email.
+    continue-on-error: ${{ github.event_name == 'schedule' || inputs.quiet == 'yes' }}
     timeout-minutes: 45
     permissions:
       contents: write

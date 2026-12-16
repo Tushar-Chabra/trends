@@ -62,6 +62,134 @@
   },
   "archived": "2026-11-23"
  },
+ "AlexsJones/llmfit": {
+  "EN": {
+   "and": [
+    "The README has no separate Android install steps.",
+    "Python option: `uv tool install -U llmfit` (the README does not say if this works on Android)."
+   ],
+   "bani": "People download a big model and find out it will not run. llmfit checks the hardware first and ranks models, including smaller versions (quantization means a shrunk copy of a model).",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "Local AI setups, GPU clusters (Kubernetes or Ray) and picking models.",
+   "kya": "This tool checks your computer's CPU, memory (RAM) and graphics card (GPU), then tells you which open-source AI models will run well on it.",
+   "need": "Anyone who wants to run AI locally but cannot tell which model fits. Example: a student with 16 GB of RAM sees a list of suitable models with one command.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Medium risk because the README's quick install runs a script from the internet (question 3). Installing with winget, Scoop or pip/uv is safer.",
+   "type": "Command-line tool (Rust)",
+   "win": [
+    "`winget install --exact --id AlexsJones.llmfit`",
+    "Or: `scoop install llmfit`"
+   ]
+  },
+  "R": {
+   "and": [
+    "README mein Android ke liye alag install step nahi hai.",
+    "Python wala option: `uv tool install -U llmfit` (Android par chalega ya nahi, README mein nahi likha)."
+   ],
+   "bani": "Log bade model download kar lete hain aur phir pata chalta hai ki wo machine par chalta hi nahi. llmfit pehle hi hardware check karke models ko rank karta hai, alag-alag quantization (chhota size version) ke saath.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "Local AI setups, GPU clusters (Kubernetes ya Ray), model selection.",
+   "kya": "Ye tool aapke computer ka CPU, RAM aur GPU dekhkar batata hai ki kaun se open-source AI models aapke hardware par aaram se chalenge.",
+   "lang": [
+    [
+     "Rust",
+     49.5
+    ],
+    [
+     "JavaScript",
+     26.7
+    ],
+    [
+     "Python",
+     11.4
+    ],
+    [
+     "Shell",
+     5.7
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Jo apne laptop par local AI chalana chahta hai par confuse hai ki kaun sa model fit hoga. Example: 16 GB RAM wala student ek suitable model ki list ek command mein dekh leta hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ka quick install internet se script chalata hai (sawaal 3). Winget, Scoop ya pip/uv se install karna zyada safe hai.",
+   "t": "infra",
+   "type": "Command-line tool (Rust)",
+   "win": [
+    "`winget install --exact --id AlexsJones.llmfit`",
+    "Ya: `scoop install llmfit`"
+   ]
+  },
+  "archived": "2026-12-16"
+ },
+ "Alishahryar1/free-claude-code": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Each coding tool is usually tied to one provider. This project built a layer in between that keeps streaming and tool use working while sending requests to any supported model.",
+   "job": "developers, Claude Code users, AI engineers, students",
+   "kahan": "Developers and students who test several models.",
+   "kya": "A tool that connects Claude Code and up to 12 coding harnesses to models from many providers.",
+   "need": "If you want to try different models inside one coding tool, this helps. Like a universal charger that fits many phones.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the installer runs a script straight from the internet (question 3) and it routes your API keys and traffic between coding tools (question 2). The README says it is not affiliated with Anthropic.",
+   "type": "Model router for coding tools",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "After installing, open `Free Claude Code` from the Start menu."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Har coding tool aam taur par ek hi provider se bandha hota hai. Is project ne beech ka layer banaya jo streaming aur tool use ko bacha kar kisi bhi supported model tak request bhejta hai.",
+   "job": "developers, Claude Code users, AI engineers, students",
+   "kahan": "Developers aur students jo kai models test karte hain.",
+   "kya": "Tool jo Claude Code aur 12 tak coding harnesses ko alag-alag providers ke models se jodta hai.",
+   "lang": [
+    [
+     "Python",
+     98.0
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aap alag-alag models ko ek hi coding tool mein aazmana chahte hain, to ye madad karta hai. Jaise ek universal charger jo kai phones se lag jaye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki installer internet se seedhi script chalata hai (sawaal 3) aur ye coding tools ke beech aapki API keys aur traffic route karta hai (sawaal 2). README ke hisaab se ye Anthropic se juda nahi hai.",
+   "t": "agent",
+   "type": "Model router for coding tools",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Install ke baad Start menu se `Free Claude Code` kholein."
+   ]
+  },
+  "archived": "2026-12-16"
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
@@ -803,6 +931,65 @@
   },
   "archived": "2026-12-13"
  },
+ "KeygraphHQ/shannon": {
+  "EN": {
+   "and": [
+    "The README gives no Android install steps; it is a command-line tool that needs Docker and Node.js.",
+    "Please see the official README."
+   ],
+   "bani": "Security testing is slow and costly. Shannon automates reading code, finding attack paths and testing them. Its rule is 'No exploit, no report', so a finding needs proof.",
+   "job": "security researchers, developers, DevOps, founders",
+   "kahan": "Security checks of your own web apps and APIs, and CI/CD pipelines (automatic build and test steps).",
+   "kya": "An AI 'pentester' (a program that tries to break into a website to find weak spots). It reads your app's source code and runs real attacks to prove each weakness.",
+   "need": "Teams that want to check their own app before release. Example: a startup tests its login page before launch day.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows (Docker + Node.js)"
+   ],
+   "rn": "High risk because this tool runs real exploits (question 1). The README itself warns to use it only on apps you own or have written permission to test, never on production. You also need an AI provider key.",
+   "type": "AI pentest tool (command line)",
+   "win": [
+    "Install Docker and Node.js 22+ first, then run: `npx @keygraph/shannon@latest`",
+    "You need an AI provider key; test only apps you own or have permission for."
+   ]
+  },
+  "R": {
+   "and": [
+    "README mein Android install step nahi diya gaya; ye command-line tool hai jise Docker aur Node.js chahiye.",
+    "Official README dekhein."
+   ],
+   "bani": "Security testing mehengi aur dheemi hoti hai. Shannon ne source code padhkar attack paths dhoondhne aur unhe test karne ka kaam automate kiya. 'No exploit, no report' naam ka rule hai, yani proof ke bina finding nahi aati.",
+   "job": "security researchers, developers, DevOps, founders",
+   "kahan": "Apne hi web apps aur APIs ki security testing, CI/CD pipelines.",
+   "kya": "Ek AI pentester jo web app aur API ke source code ko dekhta hai aur asli exploits chalakar vulnerabilities prove karta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     98.6
+    ],
+    [
+     "Other",
+     1.4
+    ]
+   ],
+   "need": "Jin teams ko release se pehle apne hi app ki security check karni hai. Example: ek startup apna login page launch se pehle test karwana chahta hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows (Docker + Node.js)"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye exploits chalane wala security tool hai (sawaal 1). README khud warning deta hai ki ise sirf apne ya likhit permission wale systems par chalayein, production par nahi. AI provider ki key bhi chahiye.",
+   "t": "sec",
+   "type": "AI pentest tool (command line)",
+   "win": [
+    "Pehle Docker aur Node.js 22+ install karein, phir: `npx @keygraph/shannon@latest`",
+    "AI provider ki key chahiye; sirf apne ya permission wale app par chalayein."
+   ]
+  },
+  "archived": "2026-12-16"
+ },
  "MervinPraison/PraisonAI": {
   "EN": {
    "and": [
@@ -996,70 +1183,74 @@
   },
   "archived": "2026-11-20"
  },
- "NVIDIA/auto-ontology": {
+ "Niko1221/Strata": {
   "EN": {
    "and": [
-    "It does not run on a phone; it runs on a server or computer with Docker."
+    "Not for Android."
    ],
-   "bani": "An AI agent can give a wrong number because it does not know what 'revenue' means in which table. NVIDIA built a context layer that adds the meaning, the source and the proof.",
-   "job": "Data engineers, analytics teams, AI developers.",
-   "kahan": "Large companies, banks, retail analytics.",
-   "kya": "Tells the AI agent what company data (tables, metrics) really means, so it answers from the right database. It works through MCP (a way to plug tools into AI), CLI and API.",
-   "need": "A business team asks in chat, 'What were sales this month?'. The agent must know which number is official. Example: two systems write 'revenue' differently, and the tool matches their meanings.",
+   "bani": "Setting up large models is hard and few people own a big GPU. Strata made packs sized for 12, 24 or 32 GiB graphics cards.",
+   "job": "AI learners, students, developers, content creators, small business owners",
+   "kahan": "Personal AI, coding help and image work on a home or office computer.",
+   "kya": "A one-click app that runs large AI models on your own computer: chat, code and images.",
+   "need": "If you want a private AI helper with no account, this works. A shop owner could ask questions about a customer list on their own computer instead of uploading it.",
    "plat": [
-    "Linux",
+    "Windows",
     "Mac",
-    "Windows (with Docker)"
+    "Linux"
    ],
-   "rn": "Medium risk because you must connect it to your databases and give it API keys (a secret password for a service) (question 2). Try it on a test database first.",
-   "type": "A library that makes company data understandable for AI agents",
+   "rn": "Medium risk because on first start the app downloads an engine for your graphics card, and the README's terminal command runs a script from the internet (questions 3 and 4).",
+   "type": "Local AI app (installer)",
    "win": [
-    "`git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology`",
-    "`cp .env.example .env`",
-    "`docker compose up -d --build`",
-    "You must put an NVIDIA API key in `.env`."
+    "Get the Windows installer (.exe) from the official Releases page, install it and pick a model.",
+    "The terminal command is not shown here (why: if the website changes, a wrong script could run)."
    ]
   },
   "R": {
    "and": [
-    "Phone par nahi; ye server ya computer par Docker se chalta hai."
+    "Android par nahi."
    ],
-   "bani": "AI agent kabhi galat number de deta hai kyunki use pata nahi hota ki 'revenue' ka matlab kis table mein kya hai. NVIDIA ne ek context layer banayi jo meaning, source aur proof saath deti hai.",
-   "job": "Data engineers, analytics teams, AI developers.",
-   "kahan": "Enterprise companies, banks, retail analytics.",
-   "kya": "Company ke data (tables, metrics) ka matlab AI agent ko batata hai, taaki wo sawaal ka jawab sahi database se de. MCP, CLI aur API se kaam karta hai.",
+   "bani": "Bade models ka setup mushkil hota hai aur sabke paas bada GPU nahi hota. Strata ne packs banaye jo 12, 24 ya 32 GiB graphics card ke hisaab se aate hain.",
+   "job": "AI learners, students, developers, content creators, small business owners",
+   "kahan": "Personal AI, coding help aur image kaam ghar ya office ke computer par.",
+   "kya": "One-click app jo bade AI models aapke apne computer par chalata hai: chat, code aur images.",
    "lang": [
     [
      "Python",
-     52.9
+     34.0
+    ],
+    [
+     "C++",
+     31.8
+    ],
+    [
+     "JavaScript",
+     14.0
     ],
     [
      "TypeScript",
-     46.4
+     6.7
     ],
     [
      "Other",
-     0.7
+     13.5
     ]
    ],
-   "need": "Business team chat mein poochti hai 'is mahine ki sales?'. Agent ko pata hona chahiye kaunsa number official hai. Example: do systems mein 'revenue' alag likha hai, tool unka matlab milata hai.",
+   "need": "Agar aap bina account ke apna private AI helper chahte hain, to ye kaam aata hai. Jaise dukandar apni customer list upload karne ke bajay computer par hi us se sawaal poochta hai.",
    "plat": [
-    "Linux",
+    "Windows",
     "Mac",
-    "Windows (Docker ke saath)"
+    "Linux"
    ],
    "r": "med",
-   "rn": "Medium risk kyunki ise aapke databases se connect karna padta hai aur API keys chahiye (sawaal 2). Pehle test database par chalayein.",
+   "rn": "Medium risk kyunki app pehli baar chalne par graphics card ke hisaab se engine download karti hai, aur README ki terminal command internet se script chalati hai (sawaal 3 aur 4).",
    "t": "agent",
-   "type": "Data ko AI agent ke liye samajhne layak banane wala library",
+   "type": "Local AI app (installer)",
    "win": [
-    "`git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology`",
-    "`cp .env.example .env`",
-    "`docker compose up -d --build`",
-    "`.env` mein NVIDIA API key daalni hoti hai."
+    "Official Releases page se Windows installer (.exe) lein, install karein aur model chunein.",
+    "Terminal wali command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
    ]
   },
-  "archived": "2026-11-15"
+  "archived": "2026-12-16"
  },
  "Nutlope/hallmark": {
   "EN": {
@@ -1532,6 +1723,75 @@
    ]
   },
   "archived": "2026-11-20"
+ },
+ "abhinavxd/libredesk": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is server software and does not install directly on a phone. You can open your own server's page in a phone browser."
+   ],
+   "bani": "Small companies get customer messages in many places, and paid tools like Intercom or Zendesk cost a lot. This project, made by abhinavxd, does the same job on your own server for free.",
+   "job": "small business owners, founders, developers, DevOps, support teams",
+   "kahan": "Online shops, startups, software companies and agencies with a customer support team.",
+   "kya": "A free support desk. Customer messages from email, website chat and WhatsApp land in one shared inbox. It runs as a single binary (one program file).",
+   "need": "If your customers write by email, chat and WhatsApp, every message should be in one place. Example: three people in an online clothes shop answer from one inbox, and no message is missed or answered twice.",
+   "plat": [
+    "Web app",
+    "Docker",
+    "Linux",
+    "Windows"
+   ],
+   "rn": "Low risk because the install uses the official Docker files or a release download, and no internet script runs. You run the server yourself, so passwords and updates are your job.",
+   "type": "Customer support desk (self-hosted web app)",
+   "win": [
+    "Install Docker Desktop, then run the README steps: `docker compose up -d`",
+    "Set the password: `docker exec -it libredesk_app ./libredesk --set-system-user-password`",
+    "Open `http://localhost:9000` and log in as `System`."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye server software hai, phone par seedha install nahi hota. Phone ke browser se aap apne server ka page khol sakte hain."
+   ],
+   "bani": "Chhoti companies ko customer messages alag-alag jagah milte hain, aur Intercom ya Zendesk jaise paid tools mehnge padte hain. Made by abhinavxd: ye wahi kaam apne server par free mein karta hai.",
+   "job": "small business owners, founders, developers, DevOps, support teams",
+   "kahan": "E-commerce stores, startups, SaaS companies, agencies, jahan customer support team ho.",
+   "kya": "Ek free support desk jahan email, website live chat aur WhatsApp ke customer messages ek hi inbox mein aate hain. Sirf ek binary (ek single program file) se chal jata hai.",
+   "lang": [
+    [
+     "Vue",
+     40.6
+    ],
+    [
+     "JavaScript",
+     29.9
+    ],
+    [
+     "Go",
+     26.7
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "need": "Agar aapki dukaan ya startup ke customers email, chat aur WhatsApp par likhte hain, to har message ek jagah dikhna zaroori hai. Example: ek online kapde ki dukaan mein teen log ek hi inbox se reply karte hain, aur koi message do baar ya miss nahi hota.",
+   "plat": [
+    "Web app",
+    "Docker",
+    "Linux",
+    "Windows"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official Docker ya release file se hota hai aur koi internet-script nahi chalti. Server aap khud chalate hain, isliye password aur updates ka dhyan aapko rakhna hoga.",
+   "t": "life",
+   "type": "Customer support desk (self-hosted web app)",
+   "win": [
+    "Docker Desktop install karke README ke steps chalayein: `docker compose up -d`",
+    "Password set karein: `docker exec -it libredesk_app ./libredesk --set-system-user-password`",
+    "Phir `http://localhost:9000` kholein aur `System` user se login karein."
+   ]
+  },
+  "archived": "2026-12-16"
  },
  "addyosmani/agent-skills": {
   "EN": {
@@ -2125,81 +2385,6 @@
    ]
   },
   "archived": "2026-12-12"
- },
- "block/buzz": {
-  "EN": {
-   "and": [
-    "Please see the official README (for the mobile app see mobile/README.md)"
-   ],
-   "bani": "AI agents are often hidden in separate tools. Block built a workspace where an agent has its own identity, its own permissions and its own record, just like a teammate.",
-   "job": "Developers, software teams, AI automation builders, self-hosters",
-   "kahan": "Software companies, startups, open-source teams.",
-   "kya": "A team-chat style workspace where people and AI agents work together, all stored on your own server (a relay).",
-   "need": "To bring agents into team work safely. Example: an agent looks at a bug, sends a patch, and everything is recorded in one channel.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "macOS",
-    "Desktop app",
-    "Mobile app"
-   ],
-   "rn": "Medium risk because agents get permission to act on repos and workflows (question 2) and the setup downloads tools automatically.",
-   "type": "Team workspace for humans + AI agents",
-   "win": [
-    "`git clone https://github.com/block/buzz.git && cd buzz`",
-    "`. ./bin/activate-hermit`",
-    "`just setup && just build`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein (mobile app ke liye mobile/README.md)"
-   ],
-   "bani": "AI agents aksar alag tools mein chhupe hote hain. Block ne ek workspace banaya jahan agent ki apni pehchaan, apni permission aur apna record hota hai, bilkul ek teammate ki tarah.",
-   "job": "Developers, software teams, AI automation builders, self-hosters",
-   "kahan": "Software companies, startups, open-source teams.",
-   "kya": "Team chat jaisa workspace jahan log aur AI agents saath kaam karte hain, aur sab kuch aapke apne server (relay) par rehta hai.",
-   "lang": [
-    [
-     "TypeScript",
-     36.5
-    ],
-    [
-     "Rust",
-     22.3
-    ],
-    [
-     "Dart",
-     20.9
-    ],
-    [
-     "JavaScript",
-     14.4
-    ],
-    [
-     "Other",
-     5.9
-    ]
-   ],
-   "need": "Agents ko team ke kaam mein safe tareeke se jodne ke liye. Example: ek agent bug dekhta hai, patch bhejta hai, aur sab kuch ek channel mein record hota hai.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "macOS",
-    "Desktop app",
-    "Mobile app"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki agents ko repos aur workflows par kaam karne ki permission milti hai (sawaal 2) aur setup mein tools apne aap download hote hain.",
-   "t": "agent",
-   "type": "Team workspace for humans + AI agents",
-   "win": [
-    "`git clone https://github.com/block/buzz.git && cd buzz`",
-    "`. ./bin/activate-hermit`",
-    "`just setup && just build`"
-   ]
-  },
-  "archived": "2026-11-15"
  },
  "boykopovar/AnyPS5": {
   "EN": {
@@ -3304,128 +3489,6 @@
   },
   "archived": "2026-12-10"
  },
- "hindsightai/hindsight": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "AI agents often forget things or only replay old chat history. Hindsight builds a memory that helps the agent get better from experience, in a different way from RAG (searching documents) and knowledge graphs.",
-   "job": "developers, AI engineers, automation builders, researchers",
-   "kahan": "Customer support, AI assistant makers and research labs. Client libraries exist for Python and NPM.",
-   "kya": "A memory system for AI agents that does not just remember chats but learns over time.",
-   "need": "If your AI helper does different jobs every day, it should remember past mistakes and your preferences. Example: a support bot knows what problem a customer had before, so it does not ask the same questions again.",
-   "plat": [
-    "Docker",
-    "Python (pip)",
-    "Web app"
-   ],
-   "rn": "Low risk because it installs from an official Docker image or pip package and runs no internet script. Keep your own LLM API key private.",
-   "type": "Agent memory",
-   "win": [
-    "`pip install hindsight-api`",
-    "`export HINDSIGHT_API_LLM_API_KEY=sk-xxx`",
-    "A Docker way is also in the README"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "AI agents aksar purani baat bhool jate hain ya sirf chat history dohrate hain. Hindsight ek aisi memory banata hai jo experience se agent ko behtar banati hai, RAG (documents mein search) aur knowledge graph se alag tareeke se.",
-   "job": "developers, AI engineers, automation builders, researchers",
-   "kahan": "Customer support, AI assistants banane wali companies, research labs. Client libraries Python aur NPM dono ke liye hain.",
-   "kya": "Agent ke liye memory system, jo sirf baat yaad nahi rakhta balki time ke saath seekhta bhi hai.",
-   "lang": [
-    [
-     "Python",
-     60.1
-    ],
-    [
-     "TypeScript",
-     22.4
-    ],
-    [
-     "Go",
-     8.1
-    ],
-    [
-     "MDX",
-     3.6
-    ],
-    [
-     "Other",
-     5.8
-    ]
-   ],
-   "need": "Agar aapka AI assistant roz alag-alag kaam karta hai, to use pichli galtiyan aur aapki pasand yaad rakhni chahiye. Example: customer-support bot ko pata ho ki ek customer pehle kaunsi problem se guzra tha, to wo dobara wahi sawaal nahi puchega.",
-   "plat": [
-    "Docker",
-    "Python (pip)",
-    "Web app"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki install official Docker image ya pip package se hota hai aur koi internet-script nahi chalti. Bas apni LLM API key apne paas surakshit rakhein.",
-   "t": "agent",
-   "type": "Agent memory",
-   "win": [
-    "`pip install hindsight-api`",
-    "`export HINDSIGHT_API_LLM_API_KEY=sk-xxx`",
-    "Docker ka tareeka bhi README mein hai"
-   ]
-  },
-  "archived": "2026-12-13"
- },
- "jingyaogong/minimind": {
-  "EN": {
-   "and": [
-    "Please see the official README: training does not run on phones or tablets. The online demo opens in a browser on ModelScope."
-   ],
-   "bani": "Big AI models are so large that most people can neither train them nor understand them. This project writes the whole process from scratch: cleaning data, pretraining, fine-tuning (teaching the model a job), LoRA, DPO and PPO steps. The author says it takes about 2 hours and roughly 3 yuan of rented GPU time.",
-   "job": "students, AI learners, AI engineers, researchers, developers",
-   "kahan": "University AI classes, research labs, small AI startups and teams that want their own small private model.",
-   "kya": "A very small AI model (about 64 million parameters, the numbers inside a model) that you can train from zero on a single home GPU.",
-   "need": "People learning AI want to see how a chatbot works inside, but real code is huge. Example: just as opening an engine helps you understand a car, training this small model yourself shows how an AI learns.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk because it is plain Python training code and does not ask for control of your accounts or computer (all questions answered no). You only need a good GPU or a small rental fee, and you should download model files only from the official Hugging Face or ModelScope pages.",
-   "type": "Tiny AI language model (LLM) you can train yourself (Python)",
-   "win": [
-    "Please see the official README: the exact setup commands are there. You need Python 3.10 or newer, and an NVIDIA GPU works best for training."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: training phone ya tablet par nahi hoti. Online demo ModelScope par browser mein chalta hai."
-   ],
-   "bani": "Bade AI models itne bhaari hote hain ki aam log unhe na train kar pate hain na samajh pate hain. Is project mein poora process shuru se likha gaya hai: data saaf karna, pretraining, fine-tuning (model ko kaam sikhana), LoRA, DPO aur PPO jaise steps. Author ka daava hai ki lagbhag 3 rupaye jitni GPU rent aur 2 ghante mein ye ho jata hai.",
-   "job": "students, AI learners, AI engineers, researchers, developers",
-   "kahan": "Colleges aur AI ki padhai, research labs, chhote AI startups, aur wo teams jo apna chhota private model chalana chahti hain.",
-   "kya": "Sirf 64M parameters (model ke andar ke numbers) ka chhota AI model, jise aap shuru se khud train kar sakte hain, wo bhi ek personal GPU par.",
-   "lang": [
-    [
-     "Python",
-     100.0
-    ]
-   ],
-   "need": "Jo log AI seekh rahe hain, unhe ChatGPT ke andar ka kaam samajhna hota hai, par asli code bahut bada hota hai. Example: jaise engine kholkar dekhne se gaadi samajh aati hai, waise yahan chhote model ko khud train karke dekh sakte hain ki AI kaise seekhta hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye apka khud ka Python training code hai aur kisi account ya poore computer ka control nahi maangta (sab sawaal no). Bas ek achhi GPU ya rent ka kharcha lagta hai, aur model files official Hugging Face ya ModelScope se hi lein.",
-   "t": "infra",
-   "type": "Chhota AI language model (LLM) khud train karne ka project (Python)",
-   "win": [
-    "Official README dekhein: setup ke exact commands wahan hain. Python 3.10 ya usse naya chahiye, aur training ke liye NVIDIA GPU behtar hai."
-   ]
-  },
-  "archived": "2026-12-05"
- },
  "jundot/omlx": {
   "EN": {
    "and": [
@@ -3480,6 +3543,77 @@
    ]
   },
   "archived": "2026-12-13"
+ },
+ "kajisho5/ffmpeg-skill": {
+  "EN": {
+   "and": [
+    "The README gives no phone or tablet method."
+   ],
+   "bani": "Editing video often needs a cloud service or API keys. This project gives 41 local tools that run on the Python standard library only, and it measures the result (length, size, loudness).",
+   "job": "content creators, marketers, developers, automation builders, freelancers",
+   "kahan": "Social media teams, YouTube creators, training video makers, agencies.",
+   "kya": "With this skill your coding agent uses local FFmpeg (a free video tool) to edit video, then checks its own result.",
+   "need": "For people who trim, resize or fix audio on clips again and again. Example: a creator turns a long recording into a 1080x1920 reel.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because setup can install software on your computer (FFmpeg, through a package manager) and the agent works on your video files (question 2). Read the printed command before it runs.",
+   "type": "Agent skill + MCP server (video editing)",
+   "win": [
+    "You first need Node 16+ and Python 3.10+.",
+    "`npx ffmpeg-skill setup`",
+    "FFmpeg on its own: `winget install --id Gyan.FFmpeg -e`"
+   ]
+  },
+  "R": {
+   "and": [
+    "README mein phone ya tablet ka tareeka nahi diya gaya."
+   ],
+   "bani": "Video edit ke liye cloud service ya API keys chahiye hoti hain. Is project ne 41 local tools diye jo sirf Python standard library se chalte hain, aur result ko measure karte hain (length, size, loudness).",
+   "job": "content creators, marketers, developers, automation builders, freelancers",
+   "kahan": "Social media teams, YouTube creators, training video makers, agencies.",
+   "kya": "Aapka coding agent is skill se local FFmpeg (free video tool) chala kar video edit karta hai aur khud apna output check bhi karta hai.",
+   "lang": [
+    [
+     "Python",
+     93.6
+    ],
+    [
+     "Shell",
+     3.6
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "need": "Jo log baar-baar video clips trim, resize ya audio theek karte hain. Example: ek creator ek lambi recording ko 1080x1920 reel mein badalwana chahta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki setup aapke computer par software install kar sakta hai (FFmpeg, package manager se) aur agent aapki video files par kaam karta hai (sawaal 2). Install se pehle printed command padh lein.",
+   "t": "media",
+   "type": "Agent skill + MCP server (video editing)",
+   "win": [
+    "Node 16+ aur Python 3.10+ pehle se chahiye.",
+    "`npx ffmpeg-skill setup`",
+    "FFmpeg alag se: `winget install --id Gyan.FFmpeg -e`"
+   ]
+  },
+  "archived": "2026-12-16"
  },
  "kunkundi/crossdesk": {
   "EN": {
@@ -3630,77 +3764,6 @@
    ]
   },
   "archived": "2026-12-15"
- },
- "louislam/uptime-kuma": {
-  "EN": {
-   "and": [
-    "Please see the official README (Docker usually does not run on an Android tablet; run it on a server and open it in the tablet's browser)"
-   ],
-   "bani": "When a website goes down, people often learn late. Uptime Kuma pings your site every few seconds and sends an alert through Telegram, Discord or email when it stops.",
-   "job": "Developers, IT admins, small business owners, freelancers, homelab users",
-   "kahan": "Small online businesses, IT teams, agencies, self-hosting hobbyists.",
-   "kya": "A free dashboard that checks 24/7 whether your websites and servers are up or down.",
-   "need": "To know about downtime (when a site is not working) right away. Example: your online shop goes down at night; you get a message on your phone.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "Windows",
-    "macOS"
-   ],
-   "rn": "Low risk because it installs with a few official Docker (software container) steps. Note: the top Google result uptimekuma.co is not the official website.",
-   "type": "Self-hosted monitoring tool",
-   "win": [
-    "`mkdir uptime-kuma`",
-    "`cd uptime-kuma`",
-    "`curl -o compose.yaml https://raw.githubusercontent.com/louislam/uptime-kuma/master/compose.yaml`",
-    "`docker compose up -d`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein (Android tablet par Docker aam taur par nahi chalta; ise server par chalakar tablet ke browser se kholein)"
-   ],
-   "bani": "Website gir jaye to aksar pata der se chalta hai. Uptime Kuma har kuch second mein site ko ping karta hai aur band hone par Telegram, Discord ya email se alert bhejta hai.",
-   "job": "Developers, IT admins, small business owners, freelancers, homelab users",
-   "kahan": "Small online businesses, IT teams, agencies, self-hosting hobbyists.",
-   "kya": "Aapki websites aur servers chal rahe hain ya band, ye 24x7 check karne wala free dashboard.",
-   "lang": [
-    [
-     "JavaScript",
-     60.8
-    ],
-    [
-     "Vue",
-     26.6
-    ],
-    [
-     "TypeScript",
-     10.2
-    ],
-    [
-     "Other",
-     2.4
-    ]
-   ],
-   "need": "Apni site ya app ka downtime (band rehna) turant jaanne ke liye. Example: aapki dukaan ki online site raat mein band ho gayi; aapko phone par message aa jata hai.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "Windows",
-    "macOS"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki 2 official steps (Docker) se install hota hai. Dhyan rahe: Google par top result uptimekuma.co official website nahi hai.",
-   "t": "infra",
-   "type": "Self-hosted monitoring tool",
-   "win": [
-    "`mkdir uptime-kuma`",
-    "`cd uptime-kuma`",
-    "`curl -o compose.yaml https://raw.githubusercontent.com/louislam/uptime-kuma/master/compose.yaml`",
-    "`docker compose up -d`"
-   ]
-  },
-  "archived": "2026-11-15"
  },
  "lukasz-madon/awesome-remote-job": {
   "EN": {
@@ -4115,78 +4178,70 @@
   },
   "archived": "2026-11-20"
  },
- "openai/codex-security": {
+ "openai/skills": {
   "EN": {
    "and": [
-    "Mainly for computers; on Android, Termux with Node.js may run the same npm command, but please see the official README."
+    "Please see the official README: this runs inside Codex and does not install directly on a phone."
    ],
-   "bani": "Finding and fixing security bugs by hand is slow. This tool scans, checks each finding, writes patches and verifies old fixes in one place.\nIt works as a command-line tool, a TypeScript SDK (code kit) and a GitHub Action (automatic check).",
-   "job": "Developers, security teams, DevOps engineers, startup founders",
-   "kahan": "Banks, fintech, software companies and any team that ships code.",
-   "kya": "An OpenAI tool that finds, checks and fixes vulnerabilities (security weak spots) in your code.",
-   "need": "You want to know about holes in your app before it goes live.\nExample: a mistake in a login page shows up in the scan report with a suggested patch.",
+   "bani": "You had to explain every job to the agent again and again. A skill is written once and reused. The README now says this repo is deprecated (old, no longer updated) and newer examples live in the OpenAI Plugins repo.",
+   "job": "AI engineers, developers, automation builders, AI learners",
+   "kahan": "Software teams, code review and automation workflows.",
+   "kya": "A list of skills for Codex (OpenAI's coding agent): folders with instructions and scripts so the agent repeats one job the right way.",
+   "need": "If you use Codex and want the same job done the same way every day, a skill helps. Example: install a skill that answers pull request comments once, then reuse it each time.",
    "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Codex",
-    "GitHub Actions"
+    "Codex"
    ],
-   "rn": "Medium risk because it needs a login or API key and scans your whole code (question 2). It is a defensive tool.",
-   "type": "Security scanner CLI + SDK",
+   "rn": "Low risk because skills are installed from inside Codex with its own installer. Note that the repo is deprecated and each skill has its own license in its folder.",
+   "type": "Skills catalog for Codex (deprecated)",
    "win": [
-    "`npm install --global @openai/codex-security`",
-    "`cs login`",
-    "`cs scan .`",
-    "Needs Node.js 22.13+ and Python 3.10+."
+    "Install a skill inside Codex: `$skill-installer gh-address-comments`",
+    "Restart Codex after the install."
    ]
   },
   "R": {
    "and": [
-    "Android tablet par mainly nahi; Termux mein Node.js ho to same npm command try kar sakte hain, par official README dekhein."
+    "Official README dekhein: ye Codex ke andar chalta hai, phone par seedha install nahi hota."
    ],
-   "bani": "Code mein security bugs dhoondhna aur fix karna slow hota hai. Is tool mein scan, finding ki validation, patch banana aur purane fix verify karna ek jagah hai.\nCLI, TypeScript SDK aur GitHub Action teen tareeke se chalta hai.",
-   "job": "Developers, security teams, DevOps engineers, startup founders",
-   "kahan": "Banks, fintech, SaaS companies, har wo team jo apna code ship karti hai.",
-   "kya": "OpenAI ka tool jo aapke code mein vulnerabilities (suraksha ki kamiyan) dhoondhta, check karta aur fix karta hai.",
+   "bani": "Agent ko har kaam ke liye naye sire se samjhana padta tha. Skills ek baar likh kar dobara use ho jati hain. README ab saaf kehta hai ki ye repo deprecated (purana, ab update nahi) hai aur naye examples OpenAI Plugins repo mein hain.",
+   "job": "AI engineers, developers, automation builders, AI learners",
+   "kahan": "Software teams, code review aur automation workflows.",
+   "kya": "Codex (OpenAI ka coding agent) ke liye skills ki list: folders jinme instructions aur scripts hote hain taaki agent ek kaam baar-baar sahi tareeke se kare.",
    "lang": [
     [
-     "TypeScript",
-     73.3
-    ],
-    [
      "Python",
-     14.2
+     64.6
     ],
     [
      "JavaScript",
-     9.5
+     21.5
+    ],
+    [
+     "Shell",
+     6.2
+    ],
+    [
+     "Swift",
+     4.6
     ],
     [
      "Other",
-     3.0
+     3.1
     ]
    ],
-   "need": "Aap apna app live karne se pehle jaanna chahte hain ki koi chhed to nahi.\nExample: login page mein koi galti ho to scan report mein dikh jayegi aur patch ka suggestion milega.",
+   "need": "Agar aap Codex use karte hain aur ek jaisa kaam roz karwana chahte hain, to skill sahi tareeka hai. Example: pull request ke comments ka jawab dene ka skill ek baar install karein aur har baar use karein.",
    "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Codex",
-    "GitHub Actions"
+    "Codex"
    ],
-   "r": "med",
-   "rn": "Medium risk kyunki login/API key chahiye aur aapka poora code scan hota hai (sawaal 2). Ye defensive tool hai.",
-   "t": "sec",
-   "type": "Security scanner CLI + SDK",
+   "r": "low",
+   "rn": "Low risk kyunki skills Codex ke andar official installer se aati hain. Dhyan rakhein: repo deprecated hai, aur har skill ka license uske folder mein alag hai.",
+   "t": "agent",
+   "type": "Skills catalog for Codex (deprecated)",
    "win": [
-    "`npm install --global @openai/codex-security`",
-    "`cs login`",
-    "`cs scan .`",
-    "Node.js 22.13+ aur Python 3.10+ chahiye."
+    "Codex ke andar skill install karein: `$skill-installer gh-address-comments`",
+    "Install ke baad Codex restart karein."
    ]
   },
-  "archived": "2026-11-15"
+  "archived": "2026-12-16"
  },
  "openvinotoolkit/openvino": {
   "EN": {
@@ -4787,69 +4842,6 @@
   },
   "archived": "2026-11-23"
  },
- "shiyu-coder/Kronos": {
-  "EN": {
-   "and": [
-    "The README gives no Android steps; it is meant for a computer with Python 3.10+.",
-    "Please see the official README."
-   ],
-   "bani": "Market data is very noisy, and general forecasting models struggle with it. Kronos turns candle data into tokens (small coded pieces) and trains a Transformer on data from over 45 exchanges.",
-   "job": "researchers, data analysts, students, AI learners",
-   "kahan": "Finance research, trading experiments and study projects.",
-   "kya": "Kronos is an open-source AI model that reads stock-market candlestick (K-line) data like a language and predicts what may come next.",
-   "need": "Researchers and students who want to experiment with forecasting. Example: a student feeds in past candles of a stock and gets a guess for the next ones.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Low risk: it installs with normal pip packages and needs no internet script or account access. Forecasts are for research; do not base money decisions on them.",
-   "type": "AI model for market charts (Python)",
-   "win": [
-    "Install Python 3.10+, then run: `pip install -r requirements.txt`",
-    "Pre-trained models load from the Hugging Face Hub."
-   ]
-  },
-  "R": {
-   "and": [
-    "README mein Android ke liye step nahi hai; Python 3.10+ wale computer par chalane ke liye bana hai.",
-    "Official README dekhein."
-   ],
-   "bani": "Financial data bahut noisy hota hai aur general time-series models usme kamzor padte hain. Kronos ne candle data ko tokens mein todkar ek Transformer ko 45 se zyada exchanges ke data par train kiya.",
-   "job": "researchers, data analysts, students, AI learners",
-   "kahan": "Quantitative finance research, trading experiments, academic study.",
-   "kya": "Kronos ek open-source foundation model hai jo share-market ke candlestick (K-line) data ko 'bhasha' ki tarah padhta hai aur aage ka forecast banata hai.",
-   "lang": [
-    [
-     "Python",
-     93.8
-    ],
-    [
-     "Shell",
-     3.1
-    ],
-    [
-     "HTML",
-     3.1
-    ]
-   ],
-   "need": "Quant researchers aur students jo market data par forecasting experiment karna chahte hain. Example: koi student apni stock ke purane candles dekar next candles ka andaza nikalta hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk: install normal pip packages se hota hai, koi internet script ya account control nahi chahiye. Forecast sirf research ke liye hain, paise ka decision inpar na lein.",
-   "t": "agent",
-   "type": "AI model for market charts (Python)",
-   "win": [
-    "Python 3.10+ install karke: `pip install -r requirements.txt`",
-    "Pre-trained model Hugging Face Hub se load hota hai."
-   ]
-  },
-  "archived": "2026-12-15"
- },
  "storytold/artcraft": {
   "EN": {
    "and": [
@@ -4971,63 +4963,6 @@
    ]
   },
   "archived": "2026-11-20"
- },
- "tailscale/tailcat": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Sending a file or text between two machines is often hard because of routers and firewalls. Tailcat uses Tailscale's WireGuard tunnel (a secure pipe) to connect them directly.",
-   "job": "Developers, IT admins, network engineers, tech hobbyists",
-   "kahan": "IT teams, developers, remote work setups.",
-   "kya": "A tool that makes a direct, encrypted (private) connection between two computers, without a Tailscale account.",
-   "need": "To send data from one computer to another without making an account. Example: send a file from your home computer straight to an office server.",
-   "plat": [
-    "Windows",
-    "Linux",
-    "macOS",
-    "Web browser"
-   ],
-   "rn": "Low risk because it is Tailscale's official open-source repo. Note: the free relay servers are rate-limited, and anyone who gets your address can connect.",
-   "type": "Networking tool (netcat over Tailscale)",
-   "win": [
-    "Please see the official README (INSTALL.md lists prebuilt binaries)"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Do machines ke beech file ya text bhejna aksar router aur firewall ki wajah se mushkil hota hai. Tailcat Tailscale ke WireGuard tunnel ka istemal karke seedha connection banata hai.",
-   "job": "Developers, IT admins, network engineers, tech hobbyists",
-   "kahan": "IT teams, developers, remote work setups.",
-   "kya": "Do computers ke beech seedha, encrypted (surakshit) connection banane wala tool, bina Tailscale account ke.",
-   "lang": [
-    [
-     "Go",
-     93.1
-    ],
-    [
-     "Other",
-     6.9
-    ]
-   ],
-   "need": "Bina account banaye ek computer se doosre par data bhejne ke liye. Example: ghar ke computer se office ke server par ek file seedha bhejna.",
-   "plat": [
-    "Windows",
-    "Linux",
-    "macOS",
-    "Web browser"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye Tailscale ki official open-source repo hai. Dhyan rahe: free relay servers rate-limited hain aur address dusron ko dene par wo connect kar sakte hain.",
-   "t": "infra",
-   "type": "Networking tool (netcat over Tailscale)",
-   "win": [
-    "Official README dekhein (INSTALL.md mein prebuilt binaries hain)"
-   ]
-  },
-  "archived": "2026-11-15"
  },
  "thedotmack/claude-mem": {
   "EN": {

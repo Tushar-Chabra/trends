@@ -1234,6 +1234,75 @@
   },
   "archived": "2026-12-14"
  },
+ "PurpleDoubleD/locally-uncensored": {
+  "EN": {
+   "and": [
+    "Download the `.apk` from the official release page (the README lists Android)",
+    "Read the Download section of the README first"
+   ],
+   "bani": "Running AI on your own computer usually needs a terminal, Docker and config files. This app aims to let you install it, pick a model and start. In local mode everything runs on your own machine.",
+   "job": "content creators, artists, students, AI learners, developers",
+   "kahan": "Individual creators, students and small studios who want AI without the cloud.",
+   "kya": "A desktop app with local chat, images, video and a coding agent in one place.",
+   "need": "If you want to try AI but fear the command line, this gives you everything in one window. Example: a student chats, makes an image, and asks the coding agent for a small script.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android"
+   ],
+   "rn": "Medium risk because the name points to 'uncensored' models (question 5: content depends on the model), and the app is a download that may be unsigned (question 4). Download only from the official release page.",
+   "type": "Local AI studio",
+   "win": [
+    "Download `setup.exe` from the official GitHub release page (Windows 10/11)",
+    "Run it, pick a model and start"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official release page se `.apk` download karein (README mein Android listed hai)",
+    "Pehle README ka Download section dekhein"
+   ],
+   "bani": "Local AI chalane ke liye aksar terminal, Docker aur config files chahiye hoti hain. Is app ka goal hai ki aap install karo, model chuno aur seedha shuru karo. Local mode mein sab kuch aapki apni machine par chalta hai.",
+   "job": "content creators, artists, students, AI learners, developers",
+   "kahan": "Individual creators, students aur chhote studios jo cloud ke bina AI chalana chahte hain.",
+   "kya": "Ek desktop app jisme local chat, images, video aur coding agent sab ek jagah milte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     86.8
+    ],
+    [
+     "Rust",
+     4.6
+    ],
+    [
+     "HTML",
+     3.3
+    ],
+    [
+     "Other",
+     5.3
+    ]
+   ],
+   "need": "Agar aap AI try karna chahte hain par command line se darte hain, to yeh ek hi window mein sab deta hai. Example: ek student chat se poochta hai, wahi image banata hai, aur coding agent se chhota script likhwata hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Android"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki naam se 'uncensored' models ka sanket milta hai (sawaal 5: content rules model par nirbhar), aur app unsigned download ho sakti hai (sawaal 4). Sirf official release page se download karein.",
+   "t": "media",
+   "type": "Local AI studio",
+   "win": [
+    "Official GitHub release page se `setup.exe` download karein (Windows 10/11)",
+    "Install chalayein, model chunein aur shuru karein"
+   ]
+  },
+  "archived": "2026-12-18"
+ },
  "RinDig/icm-architect": {
   "EN": {
    "and": [
@@ -1294,6 +1363,81 @@
    ]
   },
   "archived": "2026-12-17"
+ },
+ "Tencent/LoopForge": {
+  "EN": {
+   "and": [
+    "Does not run on a tablet; it runs on a server. You can open the server in a browser."
+   ],
+   "bani": "When coding agents run alone, there is no record, review or approval. LoopForge adds roles, sandboxes and checkpoints, and saves a good way of working as an SOP (a standard step-by-step workflow).",
+   "job": "Software teams, engineering managers, DevOps (people who run servers) engineers, automation builders.",
+   "kahan": "Software companies, startups, IT teams that want code and data on their own servers.",
+   "kya": "A workspace where you describe the work in chat, and coding agents write code inside a sandbox (a separate safe box) and open a PR (a request to add the code change).",
+   "need": "When 5 people use agents, each one works differently. For example: make an SOP for bug fixes, and next time the same steps run, with review and approval built in.",
+   "plat": [
+    "Linux",
+    "Mac",
+    "Docker (self-hosted)"
+   ],
+   "rn": "Medium risk because it runs Docker, asks for GitHub authorization and gives your code to agents (question 2). Its install script can also install Linux packages.",
+   "type": "Self-hosted workspace (runs on your own server)",
+   "win": [
+    "The README is for Linux and Mac; on Windows you may need WSL (Linux inside Windows), so see the official README.",
+    "Install Docker and Git, then: `git clone https://github.com/Tencent/LoopForge.git`",
+    "`cd LoopForge`",
+    "`./start.sh`",
+    "After the start, set your model API keys and GitHub authorization."
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi chalta; ye server par chalta hai. Browser se aap server ko khol sakte hain."
+   ],
+   "bani": "Coding agents akele chalate time kaam ka record, review aur approval nahi hota. LoopForge roles, sandboxes aur checkpoints jodta hai, aur achha tareeka SOP (step-by-step standard workflow) ke roop mein save kar deta hai.",
+   "job": "Software teams, engineering managers, DevOps (server sambhalne wale) engineers, AI automation builders.",
+   "kahan": "Software companies, startups, IT teams jo apne servers par code aur data rakhna chahte hain.",
+   "kya": "Aisa workspace jahan aap chat mein kaam batate hain aur coding agents sandbox (alag surakshit dabba) mein code likhkar PR (code change ki request) khol dete hain.",
+   "lang": [
+    [
+     "Go",
+     61.4
+    ],
+    [
+     "JavaScript",
+     23.1
+    ],
+    [
+     "Python",
+     7.4
+    ],
+    [
+     "CSS",
+     3.6
+    ],
+    [
+     "Other",
+     4.5
+    ]
+   ],
+   "need": "Team mein jab 5 log agents se kaam karwate hain, to har kisi ka tareeka alag hota hai. Jaise: ek bug fix ka SOP bana lo, to agli baar bhi wahi steps, review aur approval ke saath chalenge.",
+   "plat": [
+    "Linux",
+    "Mac",
+    "Docker (self-hosted)"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye Docker chalata hai, GitHub authorization maangta hai aur apka code agents ko deta hai (sawaal 2). Install script alag se Linux packages bhi install kar sakti hai.",
+   "t": "agent",
+   "type": "Self-hosted workspace (aapke apne server par chalne wala)",
+   "win": [
+    "README Linux aur Mac ke liye hai; Windows par shayad WSL (Windows ke andar Linux) chahiye, official README dekhein.",
+    "Docker aur Git install karein, phir: `git clone https://github.com/Tencent/LoopForge.git`",
+    "`cd LoopForge`",
+    "`./start.sh`",
+    "Start ke baad model API keys aur GitHub authorization set karein."
+   ]
+  },
+  "archived": "2026-12-18"
  },
  "Universidade-Livre/ciencia-da-computacao": {
   "EN": {
@@ -2590,83 +2734,6 @@
   },
   "archived": "2026-11-20"
  },
- "ggml-org/ggml": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Running big AI models needed costly GPUs and heavy software. ggml wrote simple C/C++ code that runs on CPU, GPU and in the browser, and uses quantization (making a model smaller) to save memory.",
-   "job": "C/C++ developers, AI engineers, tool builders, researchers.",
-   "kahan": "AI app companies, on-device AI (AI on phones and computers), research labs.",
-   "kya": "A small, fast machine learning library that lets AI models run on normal computers and phones with no extra dependencies.",
-   "need": "Say you want to run a small AI model offline on your computer. ggml is the engine under many such local AI tools.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Android",
-    "Web (WebAssembly)"
-   ],
-   "rn": "Low risk. It is a library, not an app; you build the code on your own computer (all five questions are no).",
-   "type": "C/C++ library (a building block for developers)",
-   "win": [
-    "`git clone https://github.com/ggml-org/ggml`",
-    "`cd ggml`",
-    "`mkdir build && cd build`",
-    "`cmake ..`",
-    "`cmake --build . --config Release -j 8`",
-    "CMake and a C++ compiler must be installed first."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Bade AI models chalane ke liye mehngi GPU aur bhaari software chahiye hoti thi. ggml ne simple C/C++ mein aisa code banaya jo CPU, GPU aur browser par chalta hai aur quantization (model ko chhota karna) se memory bachata hai.",
-   "job": "C/C++ developers, AI engineers, tool builders, researchers.",
-   "kahan": "AI app companies, on-device AI (phone aur computer par AI), research labs.",
-   "kya": "Machine learning ke liye chhoti, tez library jo bina extra dependencies ke AI models ko aam computer aur phone par chalane deti hai.",
-   "lang": [
-    [
-     "C++",
-     36.5
-    ],
-    [
-     "C",
-     30.7
-    ],
-    [
-     "CUDA",
-     28.5
-    ],
-    [
-     "Other",
-     4.3
-    ]
-   ],
-   "need": "Jaise aap ek chhota AI model apne computer par offline chalana chahte hain. ggml wo engine hai jis par aise local AI tools chalte hain.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Android",
-    "Web (WebAssembly)"
-   ],
-   "r": "low",
-   "rn": "Low risk. Ye library hai, koi app nahi; apne computer par code build karna padta hai (sawaal 1-5 sab no).",
-   "t": "infra",
-   "type": "C/C++ library (developers ke liye building block)",
-   "win": [
-    "`git clone https://github.com/ggml-org/ggml`",
-    "`cd ggml`",
-    "`mkdir build && cd build`",
-    "`cmake ..`",
-    "`cmake --build . --config Release -j 8`",
-    "Pehle CMake aur C++ compiler install hona chahiye."
-   ]
-  },
-  "archived": "2026-11-17"
- },
  "ggml-org/llama.cpp": {
   "EN": {
    "and": [
@@ -2998,6 +3065,73 @@
   },
   "archived": "2026-12-10"
  },
+ "heygen-com/hyperframes": {
+  "EN": {
+   "and": [
+    "It does not run on Android (it is a computer tool)."
+   ],
+   "bani": "The HeyGen team saw that AI agents write HTML very well, but find it hard to run a video editor. So they made HTML itself the video format.",
+   "job": "Video creators, marketers, developers, AI automation learners.",
+   "kahan": "Social media videos, product demos, data chart videos, marketing teams.",
+   "kya": "You write in HTML what should appear in the video, and this tool turns it into a real video file. It is made to work with AI agents.",
+   "need": "For people who want to make videos without an editing app. For example, you tell the agent 'make a 10 second video of this chart', and it does it.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. As per the README the install is through npm and a plugin, and the desktop app is downloaded from the official website hyperframes.studio. It only works inside your project folder.",
+   "type": "A video-making framework (write HTML, render a video)",
+   "win": [
+    "You need Node.js 22 or newer. In the terminal (the text window where you type commands): `npx hyperframes skills update`",
+    "For an agent plugin: `claude plugin marketplace add heygen-com/hyperframes` then `claude plugin install hyperframes@hyperframes`",
+    "Or for separate skills: `npx skills add heygen-com/hyperframes`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi chalta (ye computer ka tool hai)."
+   ],
+   "bani": "HeyGen team ne dekha ki AI agents HTML bahut achhe se likh lete hain, par video editor chalana unke liye mushkil hai. Isliye unhone HTML ko hi video ka format bana diya.",
+   "job": "Video creators, marketers, developers, AI automation learners.",
+   "kahan": "Social media videos, product demos, data charts ke videos, marketing teams.",
+   "kya": "Aap HTML mein likhte hain ki video mein kya dikhna hai, aur ye tool use asli video file mein badal deta hai. AI agents ke saath kaam karne ke liye bana hai.",
+   "lang": [
+    [
+     "TypeScript",
+     74.6
+    ],
+    [
+     "HTML",
+     17.4
+    ],
+    [
+     "JavaScript",
+     7.2
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Un logon ke liye jo bina editing app ke video banana chahte hain. Jaise aap agent se kahein 'is chart ka 10 second ka video bana do', aur wo bana de.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. README ke hisaab se install npm aur plugin se hota hai, aur desktop app official website hyperframes.studio se download hoti hai. Ye sirf aapke project folder mein kaam karta hai.",
+   "t": "media",
+   "type": "Video banane ka framework (HTML likho, video render karo)",
+   "win": [
+    "Node.js 22 ya naya chahiye. Terminal mein: `npx hyperframes skills update`",
+    "Agent ke liye plugin: `claude plugin marketplace add heygen-com/hyperframes` phir `claude plugin install hyperframes@hyperframes`",
+    "Ya alag skills ke liye: `npx skills add heygen-com/hyperframes`"
+   ]
+  },
+  "archived": "2026-12-18"
+ },
  "hindsightai/hindsight": {
   "EN": {
    "and": [
@@ -3068,6 +3202,201 @@
    ]
   },
   "archived": "2026-12-17"
+ },
+ "horizon-rust/horizon": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "The original Java Minecraft can start slowly with mods and sometimes runs badly. This team wrote a new game engine that builds its files from the copy of Minecraft you bought.",
+   "job": "gamers, developers, content creators, students",
+   "kahan": "Gaming, Minecraft servers and mod-making communities.",
+   "kya": "Minecraft rebuilt from scratch in the Rust language. It says it opens your old worlds and joins existing servers, and the README claims better speed.",
+   "need": "If your computer is old or modded Minecraft lags, this is another option. Example: when the FPS (how smooth the screen feels) drops while you play on a friend's server, you could try it.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "High risk because this is a re-made copy of someone else's game (Minecraft), which is question 1, and Mojang's rules or legal questions may apply. The README says to download only from playhorizon.dev or the official Releases, because other sources can be fake.",
+   "type": "Game launcher / Minecraft client (written in Rust)",
+   "win": [
+    "Please see the official README: download the launcher only from playhorizon.dev or GitHub Releases. You need your own Minecraft: Java Edition."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Original Java Minecraft mods ke saath der se khulta hai aur kabhi slow chalta hai. Is team ne game ka naya engine banaya jo aapki khareedi hui Minecraft copy se files banata hai.",
+   "job": "gamers, developers, content creators, students",
+   "kahan": "Gaming, Minecraft servers aur mod communities.",
+   "kya": "Minecraft ko Rust language mein scratch se dobara banaya gaya hai. Purani worlds aur servers par khelne ka daava karta hai, aur README ke hisaab se speed zyada hai.",
+   "lang": [
+    [
+     "Rust",
+     81.2
+    ],
+    [
+     "Python",
+     14.2
+    ],
+    [
+     "Java",
+     4.0
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Agar aapka computer purana hai ya modded Minecraft lag karta hai, to ye tez chalne ka option hai. Example: dost ke saath server par khelte time FPS (screen kitni smooth chalti hai) gir jaye to isse try kar sakte hain.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye kisi aur ke game (Minecraft) ka dobara bana hua copy hai, isliye sawaal 1 par aata hai, aur Mojang ke rules ya legal sawaal ho sakte hain. README kehta hai: sirf playhorizon.dev ya official Releases se download karein, kyunki dusri jagah ki file nakli ho sakti hai.",
+   "t": "media",
+   "type": "Game launcher / Minecraft client (Rust mein likha)",
+   "win": [
+    "Official README dekhein: launcher playhorizon.dev ya GitHub Releases se hi download karein. Aapke paas apni Minecraft: Java Edition honi chahiye."
+   ]
+  },
+  "archived": "2026-12-18"
+ },
+ "jamwithai/production-agentic-rag-course": {
+  "EN": {
+   "and": [
+    "Android devices cannot natively run the full Docker and backend stack. Please see the official README for setup details.",
+    "Users can interact with the system through the Telegram app or web browser once the server is hosted on a computer or cloud."
+   ],
+   "bani": "Many basic AI tutorials only show simple vector search which breaks in real company setups. To solve this gap, this project provides a full production architecture. It builds a complete AI research assistant step-by-step using Docker, OpenSearch, FastAPI, PostgreSQL, Airflow, and Redis.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "This architecture is used in research labs, corporate knowledge bases, educational platforms, and AI product teams building document retrieval systems.",
+   "kya": "This is a hands-on learning course that teaches how to build a production-grade Retrieval-Augmented Generation (RAG: an AI method to search documents and answer questions) system. It guides you week-by-week to fetch arXiv papers, create hybrid keyword and semantic search, deploy streaming local LLM responses, and build a Telegram bot using LangGraph.",
+   "need": "If you want to master AI engineering skills and build production search systems, this course gives you real hands-on code. For example, you can query academic research papers directly through a Telegram bot interface and receive instant structured summaries.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Docker"
+   ],
+   "rn": "Low risk because this is an educational open-source code repository running locally in Docker and Python. You should verify your system has at least 8GB of RAM and sufficient disk space.",
+   "type": "Production RAG Learning Project and AI Research Assistant",
+   "win": [
+    "Prerequisites: Docker Desktop (with Docker Compose), Python 3.12+, UV package manager, at least 8GB RAM and 20GB free disk space.",
+    "Clone the repository: `git clone https://github.com/jamwithai/production-agentic-rag-course.git`",
+    "Navigate into the project folder: `cd arxiv-paper-curator`",
+    "Install dependencies: `uv sync`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android devices par Docker aur server backend directly support nahi hote. Official README dekhein: is system ka backend laptop ya cloud server par chalta hai.",
+    "User Telegram app ya web browser ke zariye running server se access connect kar sakte hain."
+   ],
+   "bani": "Bahut se AI tutorials direct basic vector search dikhate hain jo actual company use cases mein fail ho jate hain. Is problem ko solve karne ke liye yeh step-by-step hands-on course banaya gaya hai. Isme Docker, OpenSearch, FastAPI, Airflow, PostgreSQL, Redis aur LangGraph ka use karke ek real-world research assistant system ready kiya gaya hai.",
+   "job": "AI engineers, developers, AI learners, researchers",
+   "kahan": "Is system ka workflow research institutes, software companies, publishing houses aur tech education hubs mein production AI apps banane ke liye use hota hai.",
+   "kya": "Yeh ek step-by-step practical course hai jisme aap ek full production-grade Retrieval-Augmented Generation system (RAG: document se answers dhundne wala AI system) banate hain. Is project mein arXiv academic papers ko automatically fetch karne, keyword aur vector search milane (hybrid search), streaming answers dene aur LangGraph agentic RAG ke zariye Telegram bot se interact karne ka pura code aur architecture sikhaya gaya hai.",
+   "lang": [
+    [
+     "Python",
+     59.8
+    ],
+    [
+     "Jupyter Notebook",
+     39.4
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Agar aap AI engineer banna chahte hain aur real-world systems build karna sikhna chahte hain, to yeh repository aapke kaam ki hai. Jaise agar aapko kisi research topic par latest papers find karke unka quick simple answer chahiye, to aap is system se Telegram bot ke zariye chat karke exact details fetch kar sakte hain.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Docker"
+   ],
+   "r": "low",
+   "rn": "Low risk project hai kyunki yeh open-source code aur education repository hai jo local Docker aur Python environment mein chalti hai. Aapko local system par RAM (minimum 8GB) aur storage space check karni hogi.",
+   "t": "agent",
+   "type": "Production RAG Learning Project aur AI Research Assistant",
+   "win": [
+    "Prerequisites: Docker Desktop (Docker Compose ke sath), Python 3.12+, UV package manager, minimum 8GB RAM aur 20GB free storage.",
+    "Repository clone karein: `git clone https://github.com/jamwithai/production-agentic-rag-course.git`",
+    "Project folder mein jayein: `cd arxiv-paper-curator`",
+    "Dependencies install karein: `uv sync`"
+   ]
+  },
+  "archived": "2026-12-18"
+ },
+ "jesdga95/basalt": {
+  "EN": {
+   "and": [
+    "It does not run on Android (it needs a computer with an NVIDIA GPU)."
+   ],
+   "bani": "Large AI models usually run on costly cloud services. The maker built an engine for NVIDIA's new Blackwell graphics cards. Whatever does not fit in the card's memory (VRAM) goes into normal computer memory (RAM). Its server speaks the OpenAI and Anthropic APIs (the way programs talk to each other).",
+   "job": "developers, AI engineers, researchers, AI learners",
+   "kahan": "Private AI helpers, research labs, startups testing local AI, hobbyists with strong gaming PCs.",
+   "kya": "Basalt runs big AI models (like Qwen, DeepSeek and Gemma) on your own computer, with no cloud needed.",
+   "need": "For people who own a Blackwell GPU and do not want to send data to the cloud. Example: a small firm wants an AI helper for its private documents that runs on its own PC.",
+   "plat": [
+    "Windows",
+    "Linux"
+   ],
+   "rn": "Low risk (all five risk questions are no). Note that it only works with NVIDIA Blackwell cards and needs CUDA 13. Get prebuilt files only from the official GitHub releases.",
+   "type": "Local AI model engine (server + web UI)",
+   "win": [
+    "Download the Windows archive from the official releases page (needs Windows 10 1903+ x64, an NVIDIA Blackwell GPU and CUDA 13).",
+    "Or build it yourself: `git clone https://github.com/jesdga95/basalt && cd basalt`, then follow the README cmake steps from an x64 VS 2022 prompt."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi chalta (NVIDIA GPU wala computer chahiye)."
+   ],
+   "bani": "Bade AI models normally mehngi cloud service par chalte hain. Made by ek developer jisne NVIDIA ke naye Blackwell graphics card ke liye khaas engine banaya, jo model ka jo hissa card ki memory (VRAM) mein nahi aata use system RAM mein rakhta hai. Server OpenAI aur Anthropic jaisi API (programs ke beech baat karne ka tareeka) bolta hai.",
+   "job": "developers, AI engineers, researchers, AI learners",
+   "kahan": "Private AI assistants, research labs, startups jo local AI test karte hain, gaming-PC wale AI hobbyists.",
+   "kya": "Basalt aapke apne computer par bade AI models (jaise Qwen, DeepSeek, Gemma) chalata hai, internet ke cloud ke bina.",
+   "lang": [
+    [
+     "C++",
+     66.6
+    ],
+    [
+     "Python",
+     18.4
+    ],
+    [
+     "CUDA",
+     13.9
+    ],
+    [
+     "Other",
+     1.1
+    ]
+   ],
+   "need": "Jin logon ke paas Blackwell GPU wala PC hai aur jo apna data cloud par nahi bhejna chahte, unke liye. Example: ek chhoti company apne internal documents ka AI assistant apne hi PC par chalana chahti hai.",
+   "plat": [
+    "Windows",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk (sawaal 1-5 sab no). Dhyan rahe: sirf NVIDIA Blackwell GPU par chalta hai aur CUDA 13 chahiye. Prebuilt files official GitHub releases se hi lein.",
+   "t": "infra",
+   "type": "Local AI model engine (server + web UI)",
+   "win": [
+    "Official releases page se Windows archive download karein (Windows 10 1903+ x64, NVIDIA Blackwell GPU aur CUDA 13 chahiye).",
+    "Ya source se build: `git clone https://github.com/jesdga95/basalt && cd basalt`, phir x64 VS 2022 prompt se README ke cmake steps chalayein."
+   ]
+  },
+  "archived": "2026-12-18"
  },
  "jingyaogong/minimind": {
   "EN": {
@@ -4911,6 +5240,63 @@
    ]
   },
   "archived": "2026-11-19"
+ },
+ "vllm-project/vllm-ascend": {
+  "EN": {
+   "and": [
+    "This project requires Huawei Ascend NPU server hardware and a Linux environment. It does not run on Android phones or tablets."
+   ],
+   "bani": "Running AI models efficiently across different hardware accelerators requires dedicated hardware support. This project was built to connect the vLLM serving engine with Huawei Ascend NPU hardware (such as Atlas 800I A2/A3 series and Atlas 300I Duo) for high-throughput model serving.",
+   "job": "developers, AI engineers, DevOps, infrastructure engineers, researchers",
+   "kahan": "Enterprise data centers, cloud infrastructure providers, AI research labs, and teams deploying AI models on Huawei Ascend hardware.",
+   "kya": "This is a community-maintained hardware plugin designed to run vLLM on Huawei Ascend hardware. vLLM is a fast system for serving large language models, and this plugin enables high-speed model inference on Huawei Ascend chips.",
+   "need": "AI engineers and infrastructure operators using Huawei Ascend servers need this plugin to host large language models. For example, if you manage an Atlas 800I server cluster and want to offer a fast LLM API endpoint, this plugin brings vLLM capabilities to your Ascend chips.",
+   "plat": [
+    "Linux",
+    "Huawei Ascend NPU"
+   ],
+   "rn": "Low risk because it is an open-source hardware plugin. Note that running it requires a Linux environment, Python 3.12, Huawei CANN 9.2.1 drivers, TorchNPU, and supported Huawei Ascend NPU hardware.",
+   "type": "vLLM Hardware Plugin for Huawei Ascend NPU",
+   "win": [
+    "This project requires Linux OS and Huawei Ascend NPU hardware (such as Atlas series). It does not run natively on standard Windows laptops."
+   ]
+  },
+  "R": {
+   "and": [
+    "Is project ko chalane ke liye Huawei Ascend NPU server hardware aur Linux environment ki zaroorat hai. Android phones ya tablets par yeh nahi chal sakta."
+   ],
+   "bani": "AI models ko alag-alag hardware accelerators par efficiently run karne ke liye direct hardware integration ki zaroorat hoti hai. Is project ko vLLM engine aur Huawei Ascend NPU hardware (jaise Atlas 800I A2/A3 series aur Atlas 300I Duo) ke beech link banane ke liye banaya gaya hai taaki open-source LLMs ko fast speed par serve kiya ja sake.",
+   "job": "developers, AI engineers, DevOps, infrastructure engineers, researchers",
+   "kahan": "Enterprise data centers, cloud hosting platforms, AI research labs, aur Huawei Ascend hardware par AI deploy karne wali companies.",
+   "kya": "Yeh Huawei Ascend hardware par vLLM ko chalane ke liye ek community hardware plugin hai. vLLM ek fast Large Language Model serving engine (models ko high speed par run karne ka system) hai. Is plugin ke zariye aap Huawei Ascend chips par fast AI inference chala sakte hain.",
+   "lang": [
+    [
+     "Python",
+     68.5
+    ],
+    [
+     "C++",
+     28.7
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "need": "Un AI engineers aur infrastructure managers ko iski zaroorat hai jo Huawei Ascend hardware par LLMs ko deploy karna chahte hain. Ek daily example: agar aapke paas Atlas 800I server hai aur aap multiple users ke liye low latency waala LLM API server setup karna chahte hain, to yeh plugin vLLM engine ko Ascend chip par enable karta hai.",
+   "plat": [
+    "Linux",
+    "Huawei Ascend NPU"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh ek open-source hardware integration library hai. Isko setup karne ke liye compatible Linux OS, Python 3.12, Huawei CANN (9.2.1), TorchNPU, aur Huawei Ascend NPU hardware hona zaroori hai.",
+   "t": "infra",
+   "type": "vLLM Hardware Plugin for Huawei Ascend NPU",
+   "win": [
+    "Is project ko chalane ke liye Linux OS aur Huawei Ascend NPU hardware (jaise Atlas series) ki zaroorat hoti hai. Standard Windows laptop par yeh native support nahi karta."
+   ]
+  },
+  "archived": "2026-12-18"
  },
  "we-promise/sure": {
   "EN": {

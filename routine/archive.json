@@ -328,69 +328,6 @@
   },
   "archived": "2026-12-14"
  },
- "DeanChensj/jiangshan-map": {
-  "EN": {
-   "and": [
-    "Open the live demo link from the README in your phone or tablet browser.",
-    "The agent skill step is not for Android, only for a computer."
-   ],
-   "bani": "Small maps in textbooks make history hard to follow. This project puts 18 historical periods, ancient cities, battle sites and rulers on one map. It also has an agent skill (a small add-on for AI helpers) that opens the right year and place from a link.",
-   "job": "students, teachers, history lovers, researchers, content creators",
-   "kahan": "Schools, history blogs, museum projects, history YouTube channels.",
-   "kya": "A map-style atlas of 2,400 years of Chinese history: drag the timeline and watch cities, mountain passes and borders change.",
-   "need": "Say you read a poem from the Tang era and wonder where that place is today. Type the year and the place, and a pin drops on the map, like a Google Maps for the past.",
-   "plat": [
-    "Web app",
-    "Claude Code",
-    "Gemini CLI"
-   ],
-   "rn": "Low risk. It is mostly a website that runs in your browser. Only the optional skill command copies files into your own skills folder.",
-   "type": "Web app (an interactive history map)",
-   "win": [
-    "Open the live demo link from the README in a browser; no install needed.",
-    "For the agent skill (in a Linux/Mac-style shell): `mkdir -p ~/.claude/skills ~/.gemini/config/skills && cp -r skills/jiangshan-atlas ~/.claude/skills/ && cp -r skills/jiangshan-atlas ~/.gemini/config/skills/`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Phone ya tablet ke browser mein README ka live demo link kholein.",
-    "Agent skill wala step Android par nahi hai, sirf computer par."
-   ],
-   "bani": "Kitaabon ke chhote maps se itihas samajhna mushkil tha. Is project mein 18 dauron ke territory snapshots, purane shahar, jung ke maidan aur raja-mahraja ek hi map par jode gaye hain. Ek agent skill bhi hai jo URL se sahi saal aur jagah kholti hai.",
-   "job": "students, teachers, history lovers, researchers, content creators",
-   "kahan": "Schools, history blogs, museum projects, YouTube history channels.",
-   "kya": "China ke 2,400 saal ke itihas ka interactive nakshe jaisa atlas: timeline khiskao aur shahar, darre aur raaste dekho.",
-   "lang": [
-    [
-     "JavaScript",
-     53.6
-    ],
-    [
-     "HTML",
-     42.9
-    ],
-    [
-     "Other",
-     3.5
-    ]
-   ],
-   "need": "Maan lijiye aap Tang kaal ki ek kavita padh rahe hain aur jaanna chahte hain ki wo jagah aaj ke map par kahan hai. Yahan saal aur jagah ka naam daalte hi pin lag jata hai, bilkul Google Maps jaisa lekin purane zamane ka.",
-   "plat": [
-    "Web app",
-    "Claude Code",
-    "Gemini CLI"
-   ],
-   "r": "low",
-   "rn": "Low risk. Ye mostly ek website hai jo browser mein chalti hai. Sirf optional skill copy karne wali command aapki skills folder mein files rakhti hai.",
-   "t": "life",
-   "type": "Web app (interactive history map)",
-   "win": [
-    "Browser mein README ka live demo link kholein, install ki zaroorat nahi.",
-    "Agent skill ke liye (Linux/Mac jaisi shell mein): `mkdir -p ~/.claude/skills ~/.gemini/config/skills && cp -r skills/jiangshan-atlas ~/.claude/skills/ && cp -r skills/jiangshan-atlas ~/.gemini/config/skills/`"
-   ]
-  },
-  "archived": "2026-11-18"
- },
  "DietrichGebert/ponytail": {
   "EN": {
    "and": [
@@ -856,6 +793,81 @@
   },
   "archived": "2026-12-07"
  },
+ "KKKKhazix/khazix-skills": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "A well-known Chinese AI writer used these skills in his own projects for a long time. When they proved useful, he shared them openly. One skill scans your disk and suggests cleanup, one lets several AI helpers work together, and one writes a long research report.",
+   "job": "AI learners, Claude Code users, content creators, researchers, automation builders",
+   "kahan": "Content writing, market research, computer cleanup, AI agent teams.",
+   "kya": "A set of 7 everyday AI skills from one creator. A skill is a ready-made set of instructions you give to an AI agent.",
+   "need": "If you ask an AI for the same kind of job again and again, rewriting the prompt gets tiring. For example, a blogger could ask the same skill for a topic research report each week. The README is mostly in Chinese.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because a skill like storage-analyzer reads the whole disk and can remove files, so the agent needs file permission (question 2). Read each skill's folder yourself before installing.",
+   "type": "Collection of 7 AI skills",
+   "win": [
+    "In Claude Code, run: `/plugin marketplace add KKKKhazix/khazix-skills`",
+    "Then: `/plugin install khazix-skills@khazix-skills`",
+    "Keep the whole skill folder together; the SKILL.md file alone is not enough."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Made by ek Chinese AI creator, jo apne projects mein ye skills kaafi time se chala raha tha. Jab kaam kar gaye, to open-source kar diye. Ek skill disk scan karke safai batata hai, ek AI agents ko aapas mein milakar kaam karwata hai, ek lambi research report banata hai.",
+   "job": "AI learners, Claude Code users, content creators, researchers, automation builders",
+   "kahan": "Content writing, market research, computer ki safai, AI agent teams.",
+   "kya": "Ek creator ke 7 roz ke kaam aane wale AI Skills ka set. Skill matlab AI agent ko diye jaane wale ready-made instructions.",
+   "lang": [
+    [
+     "Python",
+     48.4
+    ],
+    [
+     "JavaScript",
+     19.4
+    ],
+    [
+     "TypeScript",
+     16.1
+    ],
+    [
+     "Shell",
+     9.7
+    ],
+    [
+     "Other",
+     6.4
+    ]
+   ],
+   "need": "Agar aap bar-bar AI se ek hi tarah ka kaam karwate ho, to har baar prompt likhna thaka deta hai. Example: ek blogger har hafte topic research ke liye ek hi skill se report mangwa sakta hai. README zyada tar Chinese mein hai.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki storage-analyzer jaisa skill poori disk padhta hai aur files hata sakta hai, to agent ko files ki permission deni padti hai (sawaal 2). Install se pehle har skill ka folder khud padh lein.",
+   "t": "agent",
+   "type": "AI Skills collection (7 skills)",
+   "win": [
+    "Claude Code mein ye command chalayein: `/plugin marketplace add KKKKhazix/khazix-skills`",
+    "Phir: `/plugin install khazix-skills@khazix-skills`",
+    "Skill ka poora folder ek saath rakhein, sirf SKILL.md kaafi nahi."
+   ]
+  },
+  "archived": "2026-12-19"
+ },
  "KeygraphHQ/shannon": {
   "EN": {
    "and": [
@@ -977,6 +989,69 @@
    ]
   },
   "archived": "2026-12-15"
+ },
+ "MiniMax-AI/minimax-code": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "In long coding sessions agents forgot earlier work. This project added the Bunny coordinator (preview) with a working-state ledger, and compacts context so the thread of work is not lost.",
+   "job": "developers, AI engineers, automation builders, DevOps",
+   "kahan": "Software teams, CI pipelines, companies building editor plugins.",
+   "kya": "Open-source coding agent `mcode`: a terminal screen (TUI), a headless CLI (for CI), TypeScript and Python SDKs, and an ACP server for editors. Works with a MiniMax account or your own API key.",
+   "need": "If you add something new to a big project every day, you do not have to explain everything again. Like an assistant who keeps a diary. It can also run with OpenAI, Anthropic and Gemini protocols.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Terminal"
+   ],
+   "rn": "Medium risk because the agent works on your computer's files and commands (question 2), and the official installers in the README run a script from the internet (question 3).",
+   "type": "Coding agent (an AI programmer that runs in the terminal)",
+   "win": [
+    "Install Node.js 22.19 or newer.",
+    "In Command Prompt run: `npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3`",
+    "Reopen the terminal and run `mcode --version`.",
+    "For the PowerShell installer: Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Lambi coding sessions mein agent purani baatein bhool jata tha. Is project ne Bunny coordinator (preview) banaya jo working-state ledger rakhta hai, aur context ko compact karta hai taaki kaam ka thread na toote.",
+   "job": "developers, AI engineers, automation builders, DevOps",
+   "kahan": "Software teams, CI pipelines, editor plugins banane wali companies.",
+   "kya": "Open-source coding agent `mcode`: terminal TUI, headless CLI (CI ke liye), TypeScript aur Python SDKs, aur editors ke liye ACP server. MiniMax account ya apni API key se chalta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     95.3
+    ],
+    [
+     "Other",
+     4.7
+    ]
+   ],
+   "need": "Agar aap ek bade project mein roz kuch naya jodte hain, to agent ko har baar sab samjhana nahi padta. Jaise ek assistant jiske paas diary ho. Ye OpenAI, Anthropic aur Gemini protocols ke saath bhi chal sakta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Terminal"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke computer ki files aur commands par kaam karta hai (sawaal 2), aur README ke official installers internet se script chalate hain (sawaal 3).",
+   "t": "agent",
+   "type": "Coding agent (terminal mein chalne wala AI programmer)",
+   "win": [
+    "Node.js 22.19+ install karein.",
+    "Command Prompt mein: `npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3`",
+    "Terminal dobara kholkar `mcode --version` chalayein.",
+    "PowerShell installer ke liye: Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-19"
  },
  "NVIDIA/SkillEvaluator": {
   "EN": {
@@ -1180,59 +1255,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-  "EN": {
-   "and": [
-    "Please see the official README: it does not mention an Android version."
-   ],
-   "bani": "Path of Exile 2 has thousands of passive nodes (small points on a skill tree), gems and items. Working out how they combine by hand was very hard. The community built one program that shows the result at once.",
-   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
-   "kahan": "Gaming communities, guide writers, streamers and YouTube creators who share builds.",
-   "kya": "An offline build planner for the game Path of Exile 2. You plan your character, skills and items, and the program works out your damage and defence numbers.",
-   "need": "Useful for a player who wants a strong character without having to restart the game after a mistake. For example, you paste a new item (a piece of game gear) and instantly see whether your damage goes up or down.",
-   "plat": [
-    "Windows"
-   ],
-   "rn": "Low risk because it is only an offline planner and the download comes from the official Releases page on GitHub. It does not hack or change the game; items arrive by copy and paste (questions 1 to 5 are all no).",
-   "type": "Game helper program (offline build planner, desktop)",
-   "win": [
-    "From this repo's Releases page on GitHub, download the install wizard or the portable zip (as the README says).",
-    "Run the install wizard, or unzip the file and open the program; it updates itself."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android ke liye koi version README mein nahi bataya gaya."
-   ],
-   "bani": "Path of Exile 2 mein hazaaron passive nodes (skill tree ke chhote points), gems aur items hain. Inka asar haath se hisaab lagana bahut mushkil tha. Community ne ek aisa program banaya jo sab combination ka result turant dikhata hai.",
-   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
-   "kahan": "Gaming community, game guide aur build share karne wale streamers, YouTube creators.",
-   "kya": "Path of Exile 2 game ke liye offline build planner: aap apna character, skills aur items plan karte ho aur program damage aur defence ke numbers nikaal deta hai.",
-   "lang": [
-    [
-     "Lua",
-     99.7
-    ],
-    [
-     "Other",
-     0.3
-    ]
-   ],
-   "need": "Jo player apna character sahi banana chahta hai, par game ke andar galti karke dubara shuru nahi karna chahta, use ye kaam aata hai. Jaise: aap ek naya item (game ka saaman) paste karte ho aur turant dekh lete ho ki damage badhega ya ghatega.",
-   "plat": [
-    "Windows"
-   ],
-   "r": "low",
-   "rn": "Low risk: ye sirf ek offline planner hai aur download GitHub ke official Releases page se aata hai. Game ko hack ya change nahi karta; items copy-paste se aate hain (sawaal 1 se 5 sab no).",
-   "t": "life",
-   "type": "Game helper program (offline build planner, desktop)",
-   "win": [
-    "GitHub par is repo ke Releases page se install wizard ya portable zip download karein (README ke anusaar).",
-    "Install wizard chalayein ya zip ko extract karke program kholein; update khud ho jata hai."
-   ]
-  },
-  "archived": "2026-12-14"
  },
  "PurpleDoubleD/locally-uncensored": {
   "EN": {
@@ -1581,6 +1603,67 @@
    ]
   },
   "archived": "2026-12-12"
+ },
+ "Zaneris/passenger": {
+  "EN": {
+   "and": [
+    "Android is not supported: this is a desktop app made for Windows, macOS, and Linux."
+   ],
+   "bani": "Advanced debugging and profiling features are often locked behind expensive commercial IDE subscriptions. Passenger was built to give C# developers a fully featured, free, and open-source alternative without license keys or background data tracking.",
+   "job": "developers, C# developers, .NET developers, AI engineers, DevOps",
+   "kahan": "Software development studios, enterprise backend teams, desktop software companies, and open-source project maintenance.",
+   "kya": "Passenger is a free and open-source code editor (IDE) built specifically for C# and .NET projects. It comes with built-in tools like step-back debugging, CPU and memory profiling, live UI previews, database management, and an MCP server so AI agents can work with your code.",
+   "need": "If you build apps in C# or .NET and want pro-level tools without paying for proprietary software, this project is ideal. For example, when your program encounters a crash (exception), you can step back line-by-line to inspect past variable values and find the exact root cause.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it is an open-source desktop application that runs locally without analytics or user tracking. Always download from official channels such as WinGet or the project release page.",
+   "type": "Open-source IDE (integrated development environment) for C# and .NET",
+   "win": [
+    "Run command in Windows terminal: `winget install PassengerIDE.Passenger`",
+    "You can also download the portable zip file from the official website."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android supported nahi hai: ye desktop app hai jo Windows, macOS aur Linux ke liye hai."
+   ],
+   "bani": "Paid IDE tools mein step-back debugging aur memory profiling jaisi features ke liye alag se paise dene padte hain ya heavy software install karna padta hai. Is issue ko resolve karne ke liye Passenger ko banaya gaya taaki C# developers ko bina kisi subscription ya account ke sabhi zaruri features ek hi place par milein.",
+   "job": "developers, C# developers, .NET developers, AI engineers, DevOps",
+   "kahan": "Software development companies, enterprise app development, backend service teams aur desktop app projects mein.",
+   "kya": "Passenger ek free aur open-source coding software (IDE) hai jo C# aur .NET projects ke liye banaya gaya hai. Isme code editor ke sath advance debugger, profiler (performance checker), database editor (DB Deck), aur UI preview tools pehle se built-in aate hain. Iske alawa isme AI coding agents ke liye ek MCP server bhi hai.",
+   "lang": [
+    [
+     "C#",
+     92.1
+    ],
+    [
+     "HTML",
+     5.7
+    ],
+    [
+     "Other",
+     2.2
+    ]
+   ],
+   "need": "Agar aap C# ya .NET par kaam karte hain aur paid IDE setup ke bina powerful debugging aur profiling chahte hain, to ye tool aapke liye kaam ka hai. Example ke taur par, jab aapka program kisi error (exception) par crash hota hai, to aap code mein peeche step-back karke dekh sakte hain ki kaun si values ki wajah se error aaya.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek open-source desktop software hai jo offline run hota hai aur koi tracking ya subscription requirement nahi rakhta. Official sources (jaise WinGet ya direct installer) se hi setup karein.",
+   "t": "infra",
+   "type": "C# aur .NET ke liye open-source IDE (integrated development environment)",
+   "win": [
+    "Windows terminal mein command chalayein: `winget install PassengerIDE.Passenger`",
+    "Portable zip file official website se download karke bhi use kar sakte hain."
+   ]
+  },
+  "archived": "2026-12-19"
  },
  "ZhuLinsen/daily_stock_analysis": {
   "EN": {
@@ -1978,6 +2061,71 @@
   },
   "archived": "2026-12-10"
  },
+ "aquasecurity/trivy": {
+  "EN": {
+   "and": [
+    "Please see the official README: this tool is not designed to run on mobile phones or tablets"
+   ],
+   "bani": "This project was built to help developers and security teams keep their software safe. Often, small mistakes made while writing code or setting up servers can be used by hackers. Trivy catches these mistakes before they are put online (deployed). For example, if you accidentally leave a private key in your code, it will find it immediately (detect).",
+   "job": "developers, DevOps, security researchers, QA testers, AI engineers, cloud security engineers",
+   "kahan": "Tech companies, cloud hosting providers, automated software testing systems, and security audit teams.",
+   "kya": "Trivy is a complete security tool that looks for weak spots (vulnerabilities) and leaked passwords (secrets) in your software. It can scan your code files, packaged apps (container images), and cloud setups (Kubernetes clusters). It helps you find old software parts (packages) that might have bugs (CVEs) or settings that are not safe (misconfigurations).",
+   "need": "Anyone building apps or managing servers should use this. If you use Docker, you can check if your app's package (image) is safe. For example, you can run a scan on a basic Python image by typing `trivy image python:3.4-alpine` to see if it has any known security issues.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions"
+   ],
+   "rn": "Low risk because it is a well-known and trusted (open-source) security tool used by many companies. It only reads your files to find problems and does not change them. Always download it from the official GitHub page to stay safe.",
+   "type": "Security Scanner",
+   "win": [
+    "Download the binary from the GitHub releases page",
+    "Run `trivy image python:3.4-alpine` in your terminal to scan an image",
+    "To scan a local folder, use `trivy fs --scanners vuln,secret,misconfig myproject/`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye tool mobile devices ke liye nahi banaya gaya hai"
+   ],
+   "bani": "Is project ko isliye banaya gaya hai taaki developers aur security teams apne software ko safe rakh sakein. Often code likhte time ya server setup karte time chhoti galtiyan ho jati hain jo hackers use kar sakte hain. Trivy in galtiyon ko live karne (deploy) se pehle hi pakad leta hai. Jaise agar aapne galti se koi private key code mein chhod di hai, to ye use turant dhoond lega (detect).",
+   "job": "developers, DevOps, security researchers, QA testers, AI engineers, cloud security engineers",
+   "kahan": "Software development teams, cloud infrastructure management, automated security testing (CI/CD pipelines), aur IT auditing mein.",
+   "kya": "Trivy ek all-in-one security scanner hai jo aapke software mein vulnerabilities aur galti se chhute hue passwords (secrets) dhoondta hai. Ye aapke code, pack kiye hue apps (container images), aur cloud setups (Kubernetes clusters) ko scan karke batata hai ki kahan par security risk hai. Iska use karke aap ye check kar sakte hain ki aapke software mein koi purana hissa to nahi hai jisme koi bug ho (CVEs) ya phir koi setting ki galti to nahi hai (misconfigurations).",
+   "lang": [
+    [
+     "Go",
+     99.5
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "need": "Ye un logon ke liye hai jo apps banate hain ya servers manage karte hain. Agar aap Docker use karte hain, to aap apni image ko scan karke dekh sakte hain ki wo safe hai ya nahi. Ek simple example: `trivy image python:3.4-alpine` command chala kar aap dekh sakte hain ki us specific Python image mein kitne security holes hain.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek open-source aur trusted security tool hai jo sirf files ko read karke report banata hai. Iska kaam security badhana hai, na ki computer ko loss pahunchana. Hamesha official GitHub page se hi download karein.",
+   "t": "sec",
+   "type": "Security Scanner",
+   "win": [
+    "GitHub releases page se binary download karein",
+    "Terminal mein `trivy image python:3.4-alpine` type karke scan karein",
+    "Local folder scan karne ke liye `trivy fs --scanners vuln,secret,misconfig myproject/` use karein"
+   ]
+  },
+  "archived": "2026-12-19"
+ },
  "astral-sh/uv": {
   "EN": {
    "and": [
@@ -2280,6 +2428,63 @@
    ]
   },
   "archived": "2026-12-15"
+ },
+ "danieldaeschle/rusty-teams": {
+  "EN": {
+   "and": [
+    "This app is not available for Android phones or tablets (only Windows, macOS, and Linux are supported)."
+   ],
+   "bani": "Official Teams desktop apps can be slow and use high computer memory (RAM). This project was created in Rust using GPUI to provide a lightweight, responsive client with minimal resource usage. It features offline message search, scheduled sending, and local data caching.",
+   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
+   "kahan": "Corporate offices, IT companies, remote work teams, and software organizations using Microsoft Teams for daily collaboration.",
+   "kya": "An unofficial Microsoft Teams desktop app built in Rust using the GPUI user interface framework for fast performance. It lets you sign in with your work account to manage chats, channels, video calls, screen sharing, and Outlook calendar integration.",
+   "need": "If you use Microsoft Teams daily and want a fast, lightweight desktop experience that opens quickly, this app is useful. For example, you can join meetings, share your screen, send scheduled messages, or search past messages offline using keyboard shortcuts like `Ctrl+K`.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "High risk because this is an unofficial app built on internal Microsoft Teams web APIs that Microsoft could change without notice (question 1). Downloads are provided as unsigned binaries on GitHub releases. Verify that your organization's IT security policy permits third-party Teams apps before using it.",
+   "type": "Unofficial Microsoft Teams desktop app",
+   "win": [
+    "Check the official README and download the Windows build from the Releases page.",
+    "Run the downloaded binary and sign in with your work account."
+   ]
+  },
+  "R": {
+   "and": [
+    "Yeh app Android phones ya tablets ke liye available nahi hai (sirf Windows, macOS aur Linux support hai)."
+   ],
+   "bani": "Official Teams app bohot heavy hoti hai aur computer ki memory (RAM) zyada leti hai. Is problem ko solve karne ke liye is project ko Rust aur GPUI se banaya gaya hai taaki fast load time aur low memory usage mile. Isme offline message search, scheduled messages aur local cache features shamil hain.",
+   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
+   "kahan": "Corporate offices, IT companies, remote teams aur software development teams jahan daily Microsoft Teams par communication hota hai.",
+   "kya": "Rust mein likha gaya ek unofficial Microsoft Teams desktop client jo fast performance ke liye GPUI interface use karta hai. Isme aap apne work account se sign in karke chats, channels, video calls, meeting screen sharing, aur Outlook calendar features use kar sakte hain.",
+   "lang": [
+    [
+     "Rust",
+     98.2
+    ],
+    [
+     "Other",
+     1.8
+    ]
+   ],
+   "need": "Agar aap daily Microsoft Teams use karte hain aur ek light, fast desktop client chahte hain, to yeh aapke kaam ka hai. Example ke liye, aap meeting join karke screen share kar sakte hain, `:thumbsup:` type karke emojis bhej sakte hain, ya bina internet ke purani chats mein keywords search kar sakte hain.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh Microsoft ka official app nahi hai aur internal web APIs ka use karta hai jo Microsoft bina kisi warning ke badal sakta hai (sawaal 1). Iske alawa is app ko Releases page se binary ki tarah download karna hota hai. Hamesha check karein ki aapke workplace ki IT policy third-party clients allow karti hai.",
+   "t": "life",
+   "type": "Unofficial Microsoft Teams desktop client",
+   "win": [
+    "Official README dekhein aur Releases page se Windows binary download karein.",
+    "Downloaded file ko run karke apne work account se sign in karein."
+   ]
+  },
+  "archived": "2026-12-19"
  },
  "dream-num/univer": {
   "EN": {
@@ -2801,76 +3006,62 @@
   },
   "archived": "2026-12-07"
  },
- "google-deepmind/mujoco": {
+ "gofiber/fiber": {
   "EN": {
    "and": [
-    "There is no separate Android app; the browser version may also open on a phone."
+    "Set up Go version 1.26 or higher inside the Termux environment on your Android phone or tablet, then initialize modules: `go mod init github.com/your/repo`",
+    "Fetch and add the Fiber framework to your Go project dependencies using: `go get -u github.com/gofiber/fiber/v3`"
    ],
-   "bani": "Testing a robot in the real world is costly and risky. Researchers needed a fast and accurate simulation.",
-   "job": "Robotics researchers, ML engineers, game and animation developers.",
-   "kahan": "Universities, robotics labs, AI research.",
-   "kya": "Google DeepMind's physics engine: it simulates robots and things with joints inside a computer, fast and accurately.",
-   "need": "A robot or AI first has to learn inside a computer. Example: teaching a robot hand to pick up an object without breaking a real machine.",
+   "bani": "Fiber was created to simplify web development in Go while delivering top-notch execution speed. It provides an intuitive routing syntax similar to Express coupled with the ultra-fast Fasthttp engine.",
+   "job": "developers, web developers, AI engineers, DevOps, backend engineers",
+   "kahan": "Software companies, backend cloud API services, microservices architecture, web development teams",
+   "kya": "Fiber is an Express-inspired web framework (software foundation) built for the Go programming language. It runs on Fasthttp, focusing on extreme speed and zero memory allocation.",
+   "need": "If you want to build high-performance web servers or REST APIs (data transfer services) using Go, Fiber provides a clean framework. For example, you can initialize a server and handle incoming HTTP requests with just a few lines of code.",
    "plat": [
-    "Windows",
-    "Mac",
+    "Go",
     "Linux",
-    "Web (browser)"
+    "Windows",
+    "macOS"
    ],
-   "rn": "Low risk. It is an official Google DeepMind project. It needs no account or computer control; install is through pip (Python's package tool).",
-   "type": "Physics simulator (for robots)",
+   "rn": "Low risk because this is a standard open-source Go package. It installs using standard Go package manager commands without running unverified external scripts.",
+   "type": "Express-inspired high performance Go web framework",
    "win": [
-    "`pip install mujoco`",
-    "Or try it in the browser on the official website, with no install."
+    "Ensure Go version 1.26 or higher is installed on your Windows laptop, then initialize Go modules in your project directory: `go mod init github.com/your/repo`",
+    "Install the Fiber package into your project dependencies by running: `go get -u github.com/gofiber/fiber/v3`"
    ]
   },
   "R": {
    "and": [
-    "Android ke liye alag app nahi; browser version mobile par bhi khul sakta hai."
+    "Android device par Termux app ke andar Go 1.26+ setup karein, phir new folder mein modules start karein: `go mod init github.com/your/repo`",
+    "Phir Fiber framework ko project dependencies mein add karne ke liye Termux mein chalayein: `go get -u github.com/gofiber/fiber/v3`"
    ],
-   "bani": "Robot ko asli duniya mein test karna mehnga aur risky hai. Researchers ko ek tez aur sahi simulation chahiye tha.",
-   "job": "Robotics researchers, ML engineers, game aur animation developers.",
-   "kahan": "Universities, robotics labs, AI research.",
-   "kya": "Google DeepMind ka physics engine: robot aur jodon (joints) wali cheezon ko computer mein tezi se aur sahi tarah simulate karta hai.",
+   "bani": "Go language mein fast web backend aur APIs banane ke kaam ko simple banane ke liye ise develop kiya gaya. Express jaisa clean routing system aur Fasthttp ki speed combine karke developers ke liye web server development easy banaya gaya hai.",
+   "job": "developers, web developers, AI engineers, DevOps, backend engineers",
+   "kahan": "Web development projects, backend API services, microservices infrastructure, tech startups",
+   "kya": "Fiber ek fast aur lightweight web framework hai jo Go programming language ke liye banaya gaya hai. Yeh Node.js ke Express framework se inspired hai aur Fasthttp engine par chalta hai, jisse yeh zero memory allocation aur high performance deliver karta hai.",
    "lang": [
     [
-     "C++",
-     30.5
-    ],
-    [
-     "C",
-     27.1
-    ],
-    [
-     "Python",
-     24.9
-    ],
-    [
-     "C#",
-     13.0
-    ],
-    [
-     "Other",
-     4.5
+     "Go",
+     100.0
     ]
    ],
-   "need": "Robot ya AI ko pehle computer mein seekhna hota hai. Example: robot haath ko cheez uthana sikhana, bina asli machine toote.",
+   "need": "Agar aap Go mein high-speed web services ya backend APIs (data processing systems) create karna chahte hain, to is framework ko use kar sakte hain. Real-life example: Ek simple web server start karne ke liye aap project mein HTTP GET route `/` set karke response bhej sakte hain.",
    "plat": [
-    "Windows",
-    "Mac",
+    "Go",
     "Linux",
-    "Web (browser)"
+    "Windows",
+    "macOS"
    ],
    "r": "low",
-   "rn": "Low risk. Official Google DeepMind project hai. Koi account ya computer control nahi chahiye; install pip se hota hai.",
+   "rn": "Low risk kyunki yeh ek open-source Go library framework hai. Isme koi dangerous installer script nahi hai aur ise standard Go package manager se import kiya jata hai.",
    "t": "infra",
-   "type": "Physics simulator (robots ke liye)",
+   "type": "Go web framework inspired by Express",
    "win": [
-    "`pip install mujoco`",
-    "Ya official website par browser mein bina install ke try karein."
+    "Pehle Go version 1.26 ya usse naya apne Windows laptop par install karein, phir terminal mein new project folder banakar modules initialize karein: `go mod init github.com/your/repo`",
+    "Iske baad Fiber package install karne ke liye terminal mein yeh command chalayein: `go get -u github.com/gofiber/fiber/v3`"
    ]
   },
-  "archived": "2026-11-18"
+  "archived": "2026-12-19"
  },
  "google-research/paper-orchestra": {
   "EN": {
@@ -2932,75 +3123,6 @@
    ]
   },
   "archived": "2026-11-20"
- },
- "google/elephant-goldfish-model": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "When an AI works through a long chat, it cannot see its own mistakes. Google made two roles: Elephant (remembers everything and writes the draft) and Goldfish (reviews with fresh eyes, without the earlier chat).",
-   "job": "Developers, AI coding agent users, software architects, AI learners",
-   "kahan": "Software teams, startups, product teams, students who build with AI.",
-   "kya": "An AI plugin that writes a project plan (specification) first and then asks fresh 'forgetful' reviewers to check it.",
-   "need": "To make a plan solid before writing code. Example: you plan a booking app; the Goldfish reviewer finds things you assumed but never wrote down.",
-   "plat": [
-    "Claude Code",
-    "Codex CLI",
-    "Antigravity"
-   ],
-   "rn": "Low risk because it is an official Google plugin installed with official commands. Still, a plugin lets an AI agent act on your files, so check what it does.",
-   "type": "AI plugin (design + review)",
-   "win": [
-    "`claude plugin marketplace add google/elephant-goldfish-model`",
-    "`claude plugin install egm@egm`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "AI jab lambi baat ke baad kuch likhta hai to apni galtiyan nahi dekh pata. Google ne do roles banaye: Elephant (sab yaad rakhta hai aur draft likhta hai) aur Goldfish (bina purani baat ke fresh nazar se review karta hai).",
-   "job": "Developers, AI coding agent users, software architects, AI learners",
-   "kahan": "Software teams, startups, product teams, students jo AI se build karte hain.",
-   "kya": "AI plugin jo pehle project ka design (specification) likhta hai aur phir naye 'bhoolne wale' reviewers se check karwata hai.",
-   "lang": [
-    [
-     "Python",
-     63.3
-    ],
-    [
-     "JavaScript",
-     20.4
-    ],
-    [
-     "CSS",
-     8.2
-    ],
-    [
-     "TypeScript",
-     6.1
-    ],
-    [
-     "Other",
-     2.0
-    ]
-   ],
-   "need": "Code likhne se pehle plan ko pakka karne ke liye. Example: aap ek booking app plan kar rahe hain; Goldfish reviewer wo cheezein pakadta hai jo aapne maan li thi par likhi nahi.",
-   "plat": [
-    "Claude Code",
-    "Codex CLI",
-    "Antigravity"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki Google ka official plugin hai aur install official commands se hota hai. Phir bhi plugin AI agent ko kaam karne ki permission deta hai, isliye check karein.",
-   "t": "agent",
-   "type": "AI plugin (design + review)",
-   "win": [
-    "`claude plugin marketplace add google/elephant-goldfish-model`",
-    "`claude plugin install egm@egm`"
-   ]
-  },
-  "archived": "2026-11-18"
  },
  "helm/helm": {
   "EN": {
@@ -3574,6 +3696,77 @@
    ]
   },
   "archived": "2026-12-16"
+ },
+ "koala73/worldmonitor": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "World news is scattered across many sites. World Monitor joins it into one situational awareness (a picture of what is going on) screen, with variants for tech, finance, commodity, energy and happy news.",
+   "job": "researchers, data analysts, founders, developers, marketers",
+   "kahan": "Finance and commodity teams, news and research desks, energy companies.",
+   "kya": "A real-time global intelligence dashboard: AI gathers news and shows geopolitical events and infrastructure on one screen. Works as a web app or self-hosted.",
+   "need": "Say you are a trader who wants news that can move oil prices. News and a map sit on one screen. The official site is worldmonitor.app; the README asks people not to present a fork as the official one.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the README's one-line installer runs a script from the internet (question 3). When self-hosting, API keys and secrets live on your server.",
+   "type": "Dashboard (a live screen of world news and infrastructure)",
+   "win": [
+    "Install Node.js 24 and Git.",
+    "In Command Prompt run: `git clone https://github.com/koala73/worldmonitor.git` then `cd worldmonitor`, `npm install`, `npm run dev`",
+    "Open localhost:3000 in your browser.",
+    "For the one-line installer: Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Duniya ki khabrein kai sites par bikhri hoti hain. World Monitor unhe ek situational awareness (halaat ki tasveer) screen mein jodta hai, alag variants (tech, finance, commodity, energy, happy) ke saath.",
+   "job": "researchers, data analysts, founders, developers, marketers",
+   "kahan": "Finance aur commodity teams, news aur research desks, energy companies.",
+   "kya": "Real-time global intelligence dashboard: AI se news ikatthi karta hai, geopolitical events aur infrastructure ko ek screen par dikhata hai. Web app aur self-host dono.",
+   "lang": [
+    [
+     "JavaScript",
+     47.7
+    ],
+    [
+     "TypeScript",
+     43.8
+    ],
+    [
+     "MDX",
+     5.8
+    ],
+    [
+     "Other",
+     2.7
+    ]
+   ],
+   "need": "Maan lijiye aap ek trader hain aur tel ke dam par asar daalne wali khabar dekhna chahte hain. Ek hi screen par news aur map mil jata hai. Official site worldmonitor.app hai; fork ko official na batayein.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki README ka one-line installer internet se script chalata hai (sawaal 3). Self-host mein API keys aur secrets aapke server par rehte hain.",
+   "t": "infra",
+   "type": "Dashboard (duniya ki khabron aur infrastructure ka live screen)",
+   "win": [
+    "Node.js 24 aur Git install karein.",
+    "Command Prompt mein: `git clone https://github.com/koala73/worldmonitor.git` phir `cd worldmonitor`, `npm install`, `npm run dev`",
+    "Browser mein localhost:3000 kholein.",
+    "One-line installer ke liye: Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-19"
  },
  "kunkundi/crossdesk": {
   "EN": {
@@ -5427,69 +5620,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "zed-industries/gpui": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Fast desktop apps were hard to build. GPUI draws straight through the graphics system (Metal, DirectX 11, wgpu) at 120fps and lets you write layout in a Tailwind-like style.",
-   "job": "developers, students, AI learners",
-   "kahan": "Code editors, desktop software companies, Rust developers.",
-   "kya": "A GPU-powered UI framework for Rust from the makers of the Zed editor and Delta. It runs on desktop and in the browser (WebAssembly).",
-   "need": "If you want to build your own text editor or a small tool that feels smooth, GPUI handles the screen work. Like getting a ready foundation instead of digging your own. The README says it is pre-1.0, so the API can change.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "rn": "Low risk because it is an open-source library (Apache-2.0) and asks for no account or install script. Being pre-1.0, updates may break things.",
-   "type": "UI framework (a code toolkit for building app screens in Rust)",
-   "win": [
-    "Install Rust (`rustup update stable`).",
-    "To run an example, clone the repo and use: `cargo run -p gpui --example hello_world`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Tez desktop apps banana mushkil tha. GPUI seedha graphics system (Metal, DirectX 11, wgpu) se 120fps par draw karta hai aur layout Tailwind jaisa likhne deta hai.",
-   "job": "developers, students, AI learners",
-   "kahan": "Code editors, desktop software companies, Rust developers.",
-   "kya": "GPU se chalne wala UI framework Rust ke liye, jo Zed editor aur Delta ke makers ne banaya. Desktop aur browser (WebAssembly) dono par chalta hai.",
-   "lang": [
-    [
-     "Rust",
-     89.0
-    ],
-    [
-     "TypeScript",
-     4.3
-    ],
-    [
-     "Other",
-     6.7
-    ]
-   ],
-   "need": "Agar aap apna text editor ya chhota tool banana chahte hain jo bilkul smooth chale, to GPUI screen ka kaam sambhalta hai. Jaise ghar banate time naya plot nahi, ready neev mil jaye. README batata hai ki ye abhi pre-1.0 hai aur API badal sakti hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye ek open-source library hai (Apache-2.0) aur koi account ya install-script nahi maangti. Bas pre-1.0 hone se updates mein cheezein toot sakti hain.",
-   "t": "infra",
-   "type": "UI framework (Rust mein app ki screen banane ka code-toolkit)",
-   "win": [
-    "Rust install karein (`rustup update stable`).",
-    "Example chalane ke liye repo clone karke: `cargo run -p gpui --example hello_world`"
-   ]
-  },
-  "archived": "2026-12-14"
  },
  "zhouxiaoka/autoclip": {
   "EN": {
